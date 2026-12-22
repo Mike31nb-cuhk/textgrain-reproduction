@@ -1,0 +1,17 @@
+{
+  "rule": "strict score > threshold; maximum of separate generated/reference empirical cutoffs",
+  "values": {
+    "64": {
+      "textgrain": 5.2695257977695595,
+      "kgw": 4.7869333830657705,
+      "mcmark": 4.436025897144841,
+      "gumbel": 5.0563848569955265
+    },
+    "0": {
+      "textgrain": 4.225327306253719,
+      "kgw": 4.322695437801591,
+      "mcmark": 3.762489203231063,
+      "gumbel": 5.098889222320339
+    }
+  }
+}

@@ -1,0 +1,3938 @@
+[
+  {
+    "condition": "control",
+    "kind": "control",
+    "value": 0.0,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.01,
+    "tpr_ci": [
+      0.0,
+      0.03
+    ],
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_seconds": 3.182052161640313,
+    "mean_scored": 59.87,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.5,
+    "generated_auc_ci": [
+      0.5,
+      0.5
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.429,
+    "reference_auc_ci": [
+      0.3512925,
+      0.5097
+    ]
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "value": 0.0,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.06
+    ],
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_seconds": 3.5181646996803466,
+    "mean_scored": 60.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.5,
+    "generated_auc_ci": [
+      0.5,
+      0.5
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.4036,
+    "reference_auc_ci": [
+      0.29797999999999997,
+      0.51921
+    ]
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "value": 0.0,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.0,
+    "tpr_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_seconds": 2.8459396236002794,
+    "mean_scored": 59.74,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.5,
+    "generated_auc_ci": [
+      0.5,
+      0.5
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.4632,
+    "reference_auc_ci": [
+      0.3592,
+      0.5828
+    ]
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "value": 0.0,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.05
+    ],
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_seconds": 3.182052161640313,
+    "mean_scored": 123.53,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.5,
+    "generated_auc_ci": [
+      0.5,
+      0.5
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.4264,
+    "reference_auc_ci": [
+      0.34797999999999996,
+      0.5049075
+    ]
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "value": 0.0,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.06
+    ],
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_seconds": 3.5181646996803466,
+    "mean_scored": 123.74,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.5,
+    "generated_auc_ci": [
+      0.5,
+      0.5
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.3988,
+    "reference_auc_ci": [
+      0.2936,
+      0.506
+    ]
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "value": 0.0,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.06
+    ],
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_seconds": 2.8459396236002794,
+    "mean_scored": 123.32,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.5,
+    "generated_auc_ci": [
+      0.5,
+      0.5
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.456,
+    "reference_auc_ci": [
+      0.34199,
+      0.578
+    ]
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "value": 0.01,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.0,
+    "tpr_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_token_kl": 0.009458847056147284,
+    "kl_ci": [
+      0.009016589628055838,
+      0.009920290413001586
+    ],
+    "mean_seconds": 2.9527842020086243,
+    "mean_scored": 59.89,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.68555,
+    "generated_auc_ci": [
+      0.6126975,
+      0.7534099999999999
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.6172,
+    "reference_auc_ci": [
+      0.5331975,
+      0.6929
+    ]
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "value": 0.01,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.0,
+    "tpr_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_token_kl": 0.010381849388398267,
+    "kl_ci": [
+      0.009855904229600547,
+      0.010950934994604854
+    ],
+    "mean_seconds": 2.9371153649993356,
+    "mean_scored": 59.94,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.7052,
+    "generated_auc_ci": [
+      0.6092,
+      0.79921
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.6252,
+    "reference_auc_ci": [
+      0.504,
+      0.73361
+    ]
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "value": 0.01,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.0,
+    "tpr_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_token_kl": 0.0085358447238963,
+    "kl_ci": [
+      0.007927001658944744,
+      0.009134841067642
+    ],
+    "mean_seconds": 2.9684530390179136,
+    "mean_scored": 59.84,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.6646,
+    "generated_auc_ci": [
+      0.560185,
+      0.7630049999999999
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.6068,
+    "reference_auc_ci": [
+      0.49119,
+      0.7232199999999999
+    ]
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "value": 0.01,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.11,
+    "tpr_ci": [
+      0.05,
+      0.18
+    ],
+    "mean_token_kl": 0.009458847056147284,
+    "kl_ci": [
+      0.009016589628055838,
+      0.009920290413001586
+    ],
+    "mean_seconds": 2.9527842020086243,
+    "mean_scored": 123.61,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.7624,
+    "generated_auc_ci": [
+      0.6893975,
+      0.8270074999999999
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.6944,
+    "reference_auc_ci": [
+      0.6175875000000001,
+      0.767
+    ]
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "value": 0.01,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.12,
+    "tpr_ci": [
+      0.04,
+      0.22
+    ],
+    "mean_token_kl": 0.010381849388398267,
+    "kl_ci": [
+      0.009855904229600547,
+      0.010950934994604854
+    ],
+    "mean_seconds": 2.9371153649993356,
+    "mean_scored": 123.76,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.81,
+    "generated_auc_ci": [
+      0.7235900000000001,
+      0.88881
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.7304,
+    "reference_auc_ci": [
+      0.62517,
+      0.82761
+    ]
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "value": 0.01,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.1,
+    "tpr_ci": [
+      0.02,
+      0.2
+    ],
+    "mean_token_kl": 0.0085358447238963,
+    "kl_ci": [
+      0.007927001658944744,
+      0.009134841067642
+    ],
+    "mean_seconds": 2.9684530390179136,
+    "mean_scored": 123.46,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.7096,
+    "generated_auc_ci": [
+      0.596,
+      0.8136199999999999
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.6616,
+    "reference_auc_ci": [
+      0.54879,
+      0.7716199999999999
+    ]
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "value": 0.025,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.05
+    ],
+    "mean_token_kl": 0.023700390408560295,
+    "kl_ci": [
+      0.02253957171512105,
+      0.024850140834528685
+    ],
+    "mean_seconds": 3.0032797057312566,
+    "mean_scored": 59.94,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.7511,
+    "generated_auc_ci": [
+      0.6822925,
+      0.8202
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.6876,
+    "reference_auc_ci": [
+      0.6105975,
+      0.7619049999999999
+    ]
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "value": 0.025,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.06
+    ],
+    "mean_token_kl": 0.026650316501749618,
+    "kl_ci": [
+      0.02516076350638918,
+      0.02821676905194945
+    ],
+    "mean_seconds": 3.0309883101616286,
+    "mean_scored": 59.98,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.7724,
+    "generated_auc_ci": [
+      0.6827799999999999,
+      0.8620299999999999
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.7068,
+    "reference_auc_ci": [
+      0.598,
+      0.8080299999999999
+    ]
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "value": 0.025,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.02,
+    "tpr_ci": [
+      0.0,
+      0.06
+    ],
+    "mean_token_kl": 0.02075046431537098,
+    "kl_ci": [
+      0.019369205312999307,
+      0.022084769573790613
+    ],
+    "mean_seconds": 2.975571101300884,
+    "mean_scored": 59.9,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.7276,
+    "generated_auc_ci": [
+      0.62592,
+      0.8228099999999999
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.6764,
+    "reference_auc_ci": [
+      0.5656,
+      0.78481
+    ]
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "value": 0.025,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.12,
+    "tpr_ci": [
+      0.06,
+      0.18
+    ],
+    "mean_token_kl": 0.023700390408560295,
+    "kl_ci": [
+      0.02253957171512105,
+      0.024850140834528685
+    ],
+    "mean_seconds": 3.0032797057312566,
+    "mean_scored": 123.73,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.8208,
+    "generated_auc_ci": [
+      0.7539925,
+      0.8821049999999999
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.7649,
+    "reference_auc_ci": [
+      0.6957774999999999,
+      0.8301099999999999
+    ]
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "value": 0.025,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.12,
+    "tpr_ci": [
+      0.04,
+      0.22
+    ],
+    "mean_token_kl": 0.026650316501749618,
+    "kl_ci": [
+      0.02516076350638918,
+      0.02821676905194945
+    ],
+    "mean_seconds": 3.0309883101616286,
+    "mean_scored": 123.84,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.862,
+    "generated_auc_ci": [
+      0.7856,
+      0.9288099999999999
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.7888,
+    "reference_auc_ci": [
+      0.69199,
+      0.8684
+    ]
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "value": 0.025,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.12,
+    "tpr_ci": [
+      0.04,
+      0.22
+    ],
+    "mean_token_kl": 0.02075046431537098,
+    "kl_ci": [
+      0.019369205312999307,
+      0.022084769573790613
+    ],
+    "mean_seconds": 2.975571101300884,
+    "mean_scored": 123.62,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.7796,
+    "generated_auc_ci": [
+      0.6719900000000001,
+      0.87401
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.7448,
+    "reference_auc_ci": [
+      0.63839,
+      0.8452199999999999
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "value": 0.05,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.08,
+    "tpr_ci": [
+      0.03,
+      0.13
+    ],
+    "mean_token_kl": 0.046908196273688134,
+    "kl_ci": [
+      0.04464282723996956,
+      0.04890547306339201
+    ],
+    "mean_seconds": 3.0282109642509023,
+    "mean_scored": 59.91,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.8284,
+    "generated_auc_ci": [
+      0.7659925,
+      0.8839
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.7654,
+    "reference_auc_ci": [
+      0.6927949999999999,
+      0.8330025
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "value": 0.05,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.12,
+    "tpr_ci": [
+      0.04,
+      0.22
+    ],
+    "mean_token_kl": 0.05222133230569806,
+    "kl_ci": [
+      0.04983389180371929,
+      0.054826880359979
+    ],
+    "mean_seconds": 2.994414392501058,
+    "mean_scored": 60.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.8432,
+    "generated_auc_ci": [
+      0.75878,
+      0.9156099999999999
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.7896,
+    "reference_auc_ci": [
+      0.6864,
+      0.882
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "value": 0.05,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.04,
+    "tpr_ci": [
+      0.0,
+      0.1
+    ],
+    "mean_token_kl": 0.04159506024167818,
+    "kl_ci": [
+      0.03877530937902249,
+      0.04455011552173463
+    ],
+    "mean_seconds": 3.062007536000747,
+    "mean_scored": 59.82,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.8164,
+    "generated_auc_ci": [
+      0.7184,
+      0.9024
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.744,
+    "reference_auc_ci": [
+      0.6423599999999999,
+      0.8456199999999999
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "value": 0.05,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.31,
+    "tpr_ci": [
+      0.22,
+      0.4
+    ],
+    "mean_token_kl": 0.046908196273688134,
+    "kl_ci": [
+      0.04464282723996956,
+      0.04890547306339201
+    ],
+    "mean_seconds": 3.0282109642509023,
+    "mean_scored": 123.57,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9162,
+    "generated_auc_ci": [
+      0.872495,
+      0.9546049999999999
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.8688,
+    "reference_auc_ci": [
+      0.8136975,
+      0.9183049999999999
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "value": 0.05,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.38,
+    "tpr_ci": [
+      0.24,
+      0.5
+    ],
+    "mean_token_kl": 0.05222133230569806,
+    "kl_ci": [
+      0.04983389180371929,
+      0.054826880359979
+    ],
+    "mean_seconds": 2.994414392501058,
+    "mean_scored": 123.66,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9464,
+    "generated_auc_ci": [
+      0.90039,
+      0.9836
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.8952,
+    "reference_auc_ci": [
+      0.81479,
+      0.952
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "value": 0.05,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.24,
+    "tpr_ci": [
+      0.12,
+      0.36
+    ],
+    "mean_token_kl": 0.04159506024167818,
+    "kl_ci": [
+      0.03877530937902249,
+      0.04455011552173463
+    ],
+    "mean_seconds": 3.062007536000747,
+    "mean_scored": 123.48,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.884,
+    "generated_auc_ci": [
+      0.8039900000000001,
+      0.9476
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.8456,
+    "reference_auc_ci": [
+      0.7575900000000001,
+      0.9228
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "value": 0.1,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.28,
+    "tpr_ci": [
+      0.2,
+      0.37
+    ],
+    "mean_token_kl": 0.09772956953580784,
+    "kl_ci": [
+      0.0933737623798232,
+      0.10258343295418237
+    ],
+    "mean_seconds": 3.1184853654596374,
+    "mean_scored": 59.95,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.9169,
+    "generated_auc_ci": [
+      0.8743924999999999,
+      0.9533025
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.8766,
+    "reference_auc_ci": [
+      0.8209924999999999,
+      0.9217049999999999
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "value": 0.1,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.36,
+    "tpr_ci": [
+      0.24,
+      0.5
+    ],
+    "mean_token_kl": 0.10635862467802096,
+    "kl_ci": [
+      0.10032579862258557,
+      0.11285426030716642
+    ],
+    "mean_seconds": 3.10708057375974,
+    "mean_scored": 59.94,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9116,
+    "generated_auc_ci": [
+      0.8448,
+      0.964
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.8908,
+    "reference_auc_ci": [
+      0.81037,
+      0.9520099999999999
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "value": 0.1,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.2,
+    "tpr_ci": [
+      0.1,
+      0.32
+    ],
+    "mean_token_kl": 0.08910051439359475,
+    "kl_ci": [
+      0.0831591694072254,
+      0.09475735843065086
+    ],
+    "mean_seconds": 3.1298901571595343,
+    "mean_scored": 59.96,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9224,
+    "generated_auc_ci": [
+      0.8608,
+      0.9712
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.8636,
+    "reference_auc_ci": [
+      0.7796,
+      0.9308
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "value": 0.1,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.7,
+    "tpr_ci": [
+      0.61,
+      0.79
+    ],
+    "mean_token_kl": 0.09772956953580784,
+    "kl_ci": [
+      0.0933737623798232,
+      0.10258343295418237
+    ],
+    "mean_seconds": 3.1184853654596374,
+    "mean_scored": 123.74,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9745,
+    "generated_auc_ci": [
+      0.9492975,
+      0.9930025
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.957,
+    "reference_auc_ci": [
+      0.9258974999999999,
+      0.9802025
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "value": 0.1,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.74,
+    "tpr_ci": [
+      0.62,
+      0.86
+    ],
+    "mean_token_kl": 0.10635862467802096,
+    "kl_ci": [
+      0.10032579862258557,
+      0.11285426030716642
+    ],
+    "mean_seconds": 3.10708057375974,
+    "mean_scored": 123.8,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9868,
+    "generated_auc_ci": [
+      0.96719,
+      0.9996
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9712,
+    "reference_auc_ci": [
+      0.934,
+      0.9912
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "value": 0.1,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.66,
+    "tpr_ci": [
+      0.52,
+      0.8
+    ],
+    "mean_token_kl": 0.08910051439359475,
+    "kl_ci": [
+      0.0831591694072254,
+      0.09475735843065086
+    ],
+    "mean_seconds": 3.1298901571595343,
+    "mean_scored": 123.68,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9604,
+    "generated_auc_ci": [
+      0.90759,
+      0.9944
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.944,
+    "reference_auc_ci": [
+      0.88839,
+      0.9848
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "value": 0.2,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.46,
+    "tpr_ci": [
+      0.37,
+      0.5502499999999987
+    ],
+    "mean_token_kl": 0.19926885049463258,
+    "kl_ci": [
+      0.19044666098814456,
+      0.20840255294600998
+    ],
+    "mean_seconds": 3.451177298130351,
+    "mean_scored": 59.9,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.9758,
+    "generated_auc_ci": [
+      0.9542,
+      0.9923025
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.9584,
+    "reference_auc_ci": [
+      0.932095,
+      0.9789
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "value": 0.2,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.56,
+    "tpr_ci": [
+      0.42,
+      0.7
+    ],
+    "mean_token_kl": 0.22216839102705907,
+    "kl_ci": [
+      0.2105525630747831,
+      0.23385476634217076
+    ],
+    "mean_seconds": 3.383635487059946,
+    "mean_scored": 59.84,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.98,
+    "generated_auc_ci": [
+      0.954,
+      0.9988
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9848,
+    "reference_auc_ci": [
+      0.96399,
+      0.9984099999999999
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "value": 0.2,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.36,
+    "tpr_ci": [
+      0.22,
+      0.5
+    ],
+    "mean_token_kl": 0.17636930996220607,
+    "kl_ci": [
+      0.16486766004345157,
+      0.18745502428641378
+    ],
+    "mean_seconds": 3.518719109200756,
+    "mean_scored": 59.96,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9736,
+    "generated_auc_ci": [
+      0.944,
+      0.9964
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9272,
+    "reference_auc_ci": [
+      0.8756,
+      0.968
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "value": 0.2,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.89,
+    "tpr_ci": [
+      0.83,
+      0.95
+    ],
+    "mean_token_kl": 0.19926885049463258,
+    "kl_ci": [
+      0.19044666098814456,
+      0.20840255294600998
+    ],
+    "mean_seconds": 3.451177298130351,
+    "mean_scored": 123.66,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9946,
+    "generated_auc_ci": [
+      0.9872,
+      0.9992
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.9895,
+    "reference_auc_ci": [
+      0.9785975,
+      0.9965
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "value": 0.2,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.96,
+    "tpr_ci": [
+      0.9,
+      1.0
+    ],
+    "mean_token_kl": 0.22216839102705907,
+    "kl_ci": [
+      0.2105525630747831,
+      0.23385476634217076
+    ],
+    "mean_seconds": 3.383635487059946,
+    "mean_scored": 123.62,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.998,
+    "generated_auc_ci": [
+      0.9912,
+      1.0
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.996,
+    "reference_auc_ci": [
+      0.9872,
+      1.0
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "value": 0.2,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.82,
+    "tpr_ci": [
+      0.7,
+      0.92
+    ],
+    "mean_token_kl": 0.17636930996220607,
+    "kl_ci": [
+      0.16486766004345157,
+      0.18745502428641378
+    ],
+    "mean_seconds": 3.518719109200756,
+    "mean_scored": 123.7,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.99,
+    "generated_auc_ci": [
+      0.9708,
+      1.0
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9816,
+    "reference_auc_ci": [
+      0.9524,
+      0.9984
+    ]
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "value": 0.4,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.7,
+    "tpr_ci": [
+      0.61,
+      0.79
+    ],
+    "mean_token_kl": 0.38607035745940854,
+    "kl_ci": [
+      0.365659985731579,
+      0.40585875369172636
+    ],
+    "mean_seconds": 4.196854927700042,
+    "mean_scored": 59.92,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.9821,
+    "generated_auc_ci": [
+      0.9652,
+      0.9949
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.9712,
+    "reference_auc_ci": [
+      0.9471975,
+      0.9889025
+    ]
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "value": 0.4,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.92,
+    "tpr_ci": [
+      0.84,
+      0.98
+    ],
+    "mean_token_kl": 0.4374242866582112,
+    "kl_ci": [
+      0.41593928425560106,
+      0.46070158083366813
+    ],
+    "mean_seconds": 4.047515239541536,
+    "mean_scored": 59.96,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9956,
+    "generated_auc_ci": [
+      0.9868,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9968,
+    "reference_auc_ci": [
+      0.9868,
+      1.0
+    ]
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "value": 0.4,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.48,
+    "tpr_ci": [
+      0.34,
+      0.62
+    ],
+    "mean_token_kl": 0.3347164282606058,
+    "kl_ci": [
+      0.3087976809204998,
+      0.3606311137451948
+    ],
+    "mean_seconds": 4.346194615858549,
+    "mean_scored": 59.88,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9768,
+    "generated_auc_ci": [
+      0.9488,
+      0.9968
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.946,
+    "reference_auc_ci": [
+      0.8916,
+      0.9836
+    ]
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "value": 0.4,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.97,
+    "tpr_ci": [
+      0.93,
+      1.0
+    ],
+    "mean_token_kl": 0.38607035745940854,
+    "kl_ci": [
+      0.365659985731579,
+      0.40585875369172636
+    ],
+    "mean_seconds": 4.196854927700042,
+    "mean_scored": 123.51,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9976,
+    "generated_auc_ci": [
+      0.9934,
+      1.0
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.9949,
+    "reference_auc_ci": [
+      0.9864,
+      0.9996
+    ]
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "value": 0.4,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 1.0,
+    "tpr_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_token_kl": 0.4374242866582112,
+    "kl_ci": [
+      0.41593928425560106,
+      0.46070158083366813
+    ],
+    "mean_seconds": 4.047515239541536,
+    "mean_scored": 123.66,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 1.0,
+    "reference_auc_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "value": 0.4,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.94,
+    "tpr_ci": [
+      0.86,
+      1.0
+    ],
+    "mean_token_kl": 0.3347164282606058,
+    "kl_ci": [
+      0.3087976809204998,
+      0.3606311137451948
+    ],
+    "mean_seconds": 4.346194615858549,
+    "mean_scored": 123.36,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9956,
+    "generated_auc_ci": [
+      0.9864,
+      1.0
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.99,
+    "reference_auc_ci": [
+      0.9744,
+      1.0
+    ]
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "value": 1.0425567626953125,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.15,
+    "tpr_ci": [
+      0.08,
+      0.23
+    ],
+    "mean_token_kl": 0.0519414389440608,
+    "kl_ci": [
+      0.05006984634536052,
+      0.05377836499231481
+    ],
+    "mean_seconds": 2.4724737031999395,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.8516,
+    "generated_auc_ci": [
+      0.8015875,
+      0.89895
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.78565,
+    "reference_auc_ci": [
+      0.7232,
+      0.84080375
+    ]
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "value": 1.0425567626953125,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.14,
+    "tpr_ci": [
+      0.06,
+      0.24
+    ],
+    "mean_token_kl": 0.05617308997335206,
+    "kl_ci": [
+      0.05414363879169816,
+      0.058312827518410534
+    ],
+    "mean_seconds": 2.480931388559111,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.8628,
+    "generated_auc_ci": [
+      0.7894,
+      0.927205
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.8502,
+    "reference_auc_ci": [
+      0.774395,
+      0.9156049999999999
+    ]
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "value": 1.0425567626953125,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.16,
+    "tpr_ci": [
+      0.06,
+      0.26
+    ],
+    "mean_token_kl": 0.04770978791476955,
+    "kl_ci": [
+      0.04525347931574931,
+      0.04994365427941685
+    ],
+    "mean_seconds": 2.464016017840768,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.8412,
+    "generated_auc_ci": [
+      0.770195,
+      0.9092
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.7144,
+    "reference_auc_ci": [
+      0.626195,
+      0.7966
+    ]
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "value": 1.0425567626953125,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.322695437801591,
+    "tpr": 0.35,
+    "tpr_ci": [
+      0.26,
+      0.45
+    ],
+    "mean_token_kl": 0.0519414389440608,
+    "kl_ci": [
+      0.05006984634536052,
+      0.05377836499231481
+    ],
+    "mean_seconds": 2.4724737031999395,
+    "mean_scored": 127.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.93135,
+    "generated_auc_ci": [
+      0.900945,
+      0.95925
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.015663303991548,
+      0.09837071435887702
+    ],
+    "reference_auc": 0.89185,
+    "reference_auc_ci": [
+      0.8450949999999999,
+      0.9329037499999999
+    ]
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "value": 1.0425567626953125,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.322695437801591,
+    "tpr": 0.36,
+    "tpr_ci": [
+      0.24,
+      0.48
+    ],
+    "mean_token_kl": 0.05617308997335206,
+    "kl_ci": [
+      0.05414363879169816,
+      0.058312827518410534
+    ],
+    "mean_seconds": 2.480931388559111,
+    "mean_scored": 127.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9622,
+    "generated_auc_ci": [
+      0.9227949999999999,
+      0.99
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9386,
+    "reference_auc_ci": [
+      0.889985,
+      0.9780049999999999
+    ]
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "value": 1.0425567626953125,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.322695437801591,
+    "tpr": 0.34,
+    "tpr_ci": [
+      0.22,
+      0.48
+    ],
+    "mean_token_kl": 0.04770978791476955,
+    "kl_ci": [
+      0.04525347931574931,
+      0.04994365427941685
+    ],
+    "mean_seconds": 2.464016017840768,
+    "mean_scored": 127.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9112,
+    "generated_auc_ci": [
+      0.8618,
+      0.9576049999999999
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.837,
+    "reference_auc_ci": [
+      0.750775,
+      0.90801
+    ]
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "value": 1.4895172119140625,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.36,
+    "tpr_ci": [
+      0.26,
+      0.45
+    ],
+    "mean_token_kl": 0.10136146693186773,
+    "kl_ci": [
+      0.09764523607968087,
+      0.10491097873035658
+    ],
+    "mean_seconds": 2.4246443422493758,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.91725,
+    "generated_auc_ci": [
+      0.88249375,
+      0.9509537499999999
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.8753,
+    "reference_auc_ci": [
+      0.82559875,
+      0.92
+    ]
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "value": 1.4895172119140625,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.44,
+    "tpr_ci": [
+      0.3,
+      0.58
+    ],
+    "mean_token_kl": 0.10957901420525971,
+    "kl_ci": [
+      0.10572399511074554,
+      0.11348598057994563
+    ],
+    "mean_seconds": 2.418336264239333,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9092,
+    "generated_auc_ci": [
+      0.852995,
+      0.9582
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9054,
+    "reference_auc_ci": [
+      0.8396,
+      0.9570049999999999
+    ]
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "value": 1.4895172119140625,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.28,
+    "tpr_ci": [
+      0.16,
+      0.42
+    ],
+    "mean_token_kl": 0.09314391965847577,
+    "kl_ci": [
+      0.08795938954025763,
+      0.09809723614325445
+    ],
+    "mean_seconds": 2.4309524202594184,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9342,
+    "generated_auc_ci": [
+      0.8886,
+      0.97281
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.8368,
+    "reference_auc_ci": [
+      0.7613949999999999,
+      0.9028
+    ]
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "value": 1.4895172119140625,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.322695437801591,
+    "tpr": 0.75,
+    "tpr_ci": [
+      0.66,
+      0.83
+    ],
+    "mean_token_kl": 0.10136146693186773,
+    "kl_ci": [
+      0.09764523607968087,
+      0.10491097873035658
+    ],
+    "mean_seconds": 2.4246443422493758,
+    "mean_scored": 126.99,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.98175,
+    "generated_auc_ci": [
+      0.96734125,
+      0.99335
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.015663303991548,
+      0.09837071435887702
+    ],
+    "reference_auc": 0.96965,
+    "reference_auc_ci": [
+      0.9495475,
+      0.98605375
+    ]
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "value": 1.4895172119140625,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.322695437801591,
+    "tpr": 0.8,
+    "tpr_ci": [
+      0.68,
+      0.9
+    ],
+    "mean_token_kl": 0.10957901420525971,
+    "kl_ci": [
+      0.10572399511074554,
+      0.11348598057994563
+    ],
+    "mean_seconds": 2.418336264239333,
+    "mean_scored": 127.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9904,
+    "generated_auc_ci": [
+      0.9763900000000001,
+      0.9994
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9844,
+    "reference_auc_ci": [
+      0.96599,
+      0.9968
+    ]
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "value": 1.4895172119140625,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.322695437801591,
+    "tpr": 0.7,
+    "tpr_ci": [
+      0.56,
+      0.82
+    ],
+    "mean_token_kl": 0.09314391965847577,
+    "kl_ci": [
+      0.08795938954025763,
+      0.09809723614325445
+    ],
+    "mean_seconds": 2.4309524202594184,
+    "mean_scored": 126.98,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9736,
+    "generated_auc_ci": [
+      0.9462,
+      0.9942
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9512,
+    "reference_auc_ci": [
+      0.911795,
+      0.9812049999999999
+    ]
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "value": 2.1714019775390625,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.65,
+    "tpr_ci": [
+      0.5597500000000001,
+      0.74
+    ],
+    "mean_token_kl": 0.20974647548649902,
+    "kl_ci": [
+      0.2025503095458221,
+      0.2165891838714614
+    ],
+    "mean_seconds": 2.5607514552594512,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.97865,
+    "generated_auc_ci": [
+      0.9621,
+      0.9914
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.9702,
+    "reference_auc_ci": [
+      0.9471975,
+      0.98690125
+    ]
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "value": 2.1714019775390625,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.8,
+    "tpr_ci": [
+      0.68,
+      0.9
+    ],
+    "mean_token_kl": 0.22379122519885716,
+    "kl_ci": [
+      0.21601792343828247,
+      0.2317973143091298
+    ],
+    "mean_seconds": 2.5847548461594854,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9898,
+    "generated_auc_ci": [
+      0.9716,
+      0.9992
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9918,
+    "reference_auc_ci": [
+      0.9792,
+      0.9998
+    ]
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "value": 2.1714019775390625,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.7869333830657705,
+    "tpr": 0.5,
+    "tpr_ci": [
+      0.36,
+      0.64
+    ],
+    "mean_token_kl": 0.19570172577414094,
+    "kl_ci": [
+      0.18576254108974039,
+      0.20515802345507636
+    ],
+    "mean_seconds": 2.536748064359417,
+    "mean_scored": 63.0,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9746,
+    "generated_auc_ci": [
+      0.9487949999999999,
+      0.9948
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9428,
+    "reference_auc_ci": [
+      0.9005949999999999,
+      0.9778049999999999
+    ]
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "value": 2.1714019775390625,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.322695437801591,
+    "tpr": 0.96,
+    "tpr_ci": [
+      0.92,
+      0.99
+    ],
+    "mean_token_kl": 0.20974647548649902,
+    "kl_ci": [
+      0.2025503095458221,
+      0.2165891838714614
+    ],
+    "mean_seconds": 2.5607514552594512,
+    "mean_scored": 126.99,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.99575,
+    "generated_auc_ci": [
+      0.9895487500000001,
+      0.9998
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.015663303991548,
+      0.09837071435887702
+    ],
+    "reference_auc": 0.99395,
+    "reference_auc_ci": [
+      0.98494875,
+      0.9991512499999999
+    ]
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "value": 2.1714019775390625,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.322695437801591,
+    "tpr": 1.0,
+    "tpr_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_token_kl": 0.22379122519885716,
+    "kl_ci": [
+      0.21601792343828247,
+      0.2317973143091298
+    ],
+    "mean_seconds": 2.5847548461594854,
+    "mean_scored": 126.98,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 1.0,
+    "reference_auc_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "value": 2.1714019775390625,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.322695437801591,
+    "tpr": 0.92,
+    "tpr_ci": [
+      0.84,
+      0.98
+    ],
+    "mean_token_kl": 0.19570172577414094,
+    "kl_ci": [
+      0.18576254108974039,
+      0.20515802345507636
+    ],
+    "mean_seconds": 2.536748064359417,
+    "mean_scored": 127.0,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.991,
+    "generated_auc_ci": [
+      0.9778,
+      1.0
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9864,
+    "reference_auc_ci": [
+      0.9682,
+      0.9988
+    ]
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "value": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 4.436025897144841,
+    "tpr": 0.79,
+    "tpr_ci": [
+      0.71,
+      0.87
+    ],
+    "mean_token_kl": 0.38422421570191256,
+    "kl_ci": [
+      0.3648123828857102,
+      0.4031664107177654
+    ],
+    "mean_seconds": 2.6459008864703355,
+    "mean_scored": 59.94,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "generated_auc": 0.9798,
+    "generated_auc_ci": [
+      0.9636425,
+      0.9928
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "reference_auc": 0.98275,
+    "reference_auc_ci": [
+      0.9653475,
+      0.99555125
+    ]
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "value": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.436025897144841,
+    "tpr": 0.88,
+    "tpr_ci": [
+      0.78,
+      0.96
+    ],
+    "mean_token_kl": 0.4124132081664109,
+    "kl_ci": [
+      0.38879556541316473,
+      0.4359581901001199
+    ],
+    "mean_seconds": 2.6516552076401423,
+    "mean_scored": 59.9,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9818,
+    "generated_auc_ci": [
+      0.9546,
+      0.9986
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9834,
+    "reference_auc_ci": [
+      0.9576,
+      0.999
+    ]
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "value": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 4.436025897144841,
+    "tpr": 0.7,
+    "tpr_ci": [
+      0.58,
+      0.82
+    ],
+    "mean_token_kl": 0.3560352232374144,
+    "kl_ci": [
+      0.3270513752673394,
+      0.38541884188194375
+    ],
+    "mean_seconds": 2.6401465653005287,
+    "mean_scored": 59.98,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9742,
+    "generated_auc_ci": [
+      0.9454,
+      0.9934
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9826,
+    "reference_auc_ci": [
+      0.954795,
+      0.9998
+    ]
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "value": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 3.762489203231063,
+    "tpr": 0.97,
+    "tpr_ci": [
+      0.93,
+      1.0
+    ],
+    "mean_token_kl": 0.38422421570191256,
+    "kl_ci": [
+      0.3648123828857102,
+      0.4031664107177654
+    ],
+    "mean_seconds": 2.6459008864703355,
+    "mean_scored": 123.68,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "generated_auc": 0.9995,
+    "generated_auc_ci": [
+      0.9984,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "reference_auc": 0.99885,
+    "reference_auc_ci": [
+      0.99675,
+      1.0
+    ]
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "value": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 3.762489203231063,
+    "tpr": 0.98,
+    "tpr_ci": [
+      0.94,
+      1.0
+    ],
+    "mean_token_kl": 0.4124132081664109,
+    "kl_ci": [
+      0.38879556541316473,
+      0.4359581901001199
+    ],
+    "mean_seconds": 2.6516552076401423,
+    "mean_scored": 123.58,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9998,
+    "generated_auc_ci": [
+      0.9988,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9992,
+    "reference_auc_ci": [
+      0.9964,
+      1.0
+    ]
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "value": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 3.762489203231063,
+    "tpr": 0.96,
+    "tpr_ci": [
+      0.9,
+      1.0
+    ],
+    "mean_token_kl": 0.3560352232374144,
+    "kl_ci": [
+      0.3270513752673394,
+      0.38541884188194375
+    ],
+    "mean_seconds": 2.6401465653005287,
+    "mean_scored": 123.78,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9992,
+    "generated_auc_ci": [
+      0.9964,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9984,
+    "reference_auc_ci": [
+      0.9944,
+      1.0
+    ]
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "value": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.0563848569955265,
+    "tpr": 0.96,
+    "tpr_ci": [
+      0.91,
+      0.99
+    ],
+    "mean_token_kl": 0.9446364569092186,
+    "kl_ci": [
+      0.9004175064439194,
+      0.990130857704722
+    ],
+    "mean_seconds": 2.513514512209513,
+    "mean_scored": 59.95,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9986,
+    "generated_auc_ci": [
+      0.9961,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "reference_auc": 0.9989,
+    "reference_auc_ci": [
+      0.9967975,
+      1.0
+    ]
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "value": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.0563848569955265,
+    "tpr": 0.96,
+    "tpr_ci": [
+      0.9,
+      1.0
+    ],
+    "mean_token_kl": 1.0171068489935018,
+    "kl_ci": [
+      0.9661221484557546,
+      1.0720898175449753
+    ],
+    "mean_seconds": 2.5419424071797403,
+    "mean_scored": 59.98,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9992,
+    "reference_auc_ci": [
+      0.99639,
+      1.0
+    ]
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "value": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.0563848569955265,
+    "tpr": 0.96,
+    "tpr_ci": [
+      0.9,
+      1.0
+    ],
+    "mean_token_kl": 0.8721660648249352,
+    "kl_ci": [
+      0.8067835532804535,
+      0.9375764105509301
+    ],
+    "mean_seconds": 2.4850866172392854,
+    "mean_scored": 59.92,
+    "generated_fpr": 0.04,
+    "generated_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "generated_auc": 0.9972,
+    "generated_auc_ci": [
+      0.9912,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9988,
+    "reference_auc_ci": [
+      0.9952,
+      1.0
+    ]
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "value": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 5.098889222320339,
+    "tpr": 1.0,
+    "tpr_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_token_kl": 0.9446364569092186,
+    "kl_ci": [
+      0.9004175064439194,
+      0.990130857704722
+    ],
+    "mean_seconds": 2.513514512209513,
+    "mean_scored": 123.52,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.036993498206983715
+    ],
+    "reference_auc": 1.0,
+    "reference_auc_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "value": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 5.098889222320339,
+    "tpr": 1.0,
+    "tpr_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_token_kl": 1.0171068489935018,
+    "kl_ci": [
+      0.9661221484557546,
+      1.0720898175449753
+    ],
+    "mean_seconds": 2.5419424071797403,
+    "mean_scored": 123.44,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 1.0,
+    "reference_auc_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "value": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 5.098889222320339,
+    "tpr": 1.0,
+    "tpr_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_token_kl": 0.8721660648249352,
+    "kl_ci": [
+      0.8067835532804535,
+      0.9375764105509301
+    ],
+    "mean_seconds": 2.4850866172392854,
+    "mean_scored": 123.6,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 1.0,
+    "reference_auc_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "value": 1.2948837280273438,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.24,
+    "tpr_ci": [
+      0.16,
+      0.32
+    ],
+    "mean_token_kl": 0.09389343677429524,
+    "kl_ci": [
+      0.08954755209142004,
+      0.09805449566051062
+    ],
+    "mean_seconds": 2.8415281519487325,
+    "mean_scored": 59.88,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.9403,
+    "generated_auc_ci": [
+      0.9063,
+      0.9694
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.8966,
+    "reference_auc_ci": [
+      0.8493,
+      0.9364049999999999
+    ]
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "value": 1.2948837280273438,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.38,
+    "tpr_ci": [
+      0.24,
+      0.52
+    ],
+    "mean_token_kl": 0.10267529632917206,
+    "kl_ci": [
+      0.09717583880795098,
+      0.10764325669174928
+    ],
+    "mean_seconds": 2.847595654298784,
+    "mean_scored": 59.92,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9472,
+    "generated_auc_ci": [
+      0.8988,
+      0.9844
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.9256,
+    "reference_auc_ci": [
+      0.8643799999999999,
+      0.96681
+    ]
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "value": 1.2948837280273438,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.1,
+    "tpr_ci": [
+      0.02,
+      0.18
+    ],
+    "mean_token_kl": 0.08511157721941842,
+    "kl_ci": [
+      0.07902807927306832,
+      0.0913152780190017
+    ],
+    "mean_seconds": 2.835460649598681,
+    "mean_scored": 59.84,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.93,
+    "generated_auc_ci": [
+      0.884,
+      0.97241
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.8672,
+    "reference_auc_ci": [
+      0.79117,
+      0.93601
+    ]
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "value": 1.2948837280273438,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.69,
+    "tpr_ci": [
+      0.6,
+      0.78
+    ],
+    "mean_token_kl": 0.09389343677429524,
+    "kl_ci": [
+      0.08954755209142004,
+      0.09805449566051062
+    ],
+    "mean_seconds": 2.8415281519487325,
+    "mean_scored": 123.4,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9732,
+    "generated_auc_ci": [
+      0.9518,
+      0.9901
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.9517,
+    "reference_auc_ci": [
+      0.9183975,
+      0.9775
+    ]
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "value": 1.2948837280273438,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.76,
+    "tpr_ci": [
+      0.64,
+      0.88
+    ],
+    "mean_token_kl": 0.10267529632917206,
+    "kl_ci": [
+      0.09717583880795098,
+      0.10764325669174928
+    ],
+    "mean_seconds": 2.847595654298784,
+    "mean_scored": 123.38,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9872,
+    "generated_auc_ci": [
+      0.9688,
+      0.9988
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.974,
+    "reference_auc_ci": [
+      0.93479,
+      0.9948
+    ]
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "value": 1.2948837280273438,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.62,
+    "tpr_ci": [
+      0.48,
+      0.76
+    ],
+    "mean_token_kl": 0.08511157721941842,
+    "kl_ci": [
+      0.07902807927306832,
+      0.0913152780190017
+    ],
+    "mean_seconds": 2.835460649598681,
+    "mean_scored": 123.42,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9588,
+    "generated_auc_ci": [
+      0.9188,
+      0.988
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9336,
+    "reference_auc_ci": [
+      0.87958,
+      0.9764
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "value": 0,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.77,
+    "tpr_ci": [
+      0.68,
+      0.85
+    ],
+    "mean_token_kl": 0.6552241668156087,
+    "kl_ci": [
+      0.6296481140374078,
+      0.6805473826193822
+    ],
+    "mean_seconds": 3.2327473793693935,
+    "mean_scored": 59.89,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.9922,
+    "generated_auc_ci": [
+      0.9807,
+      0.9994
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.9913,
+    "reference_auc_ci": [
+      0.977,
+      0.9993
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "value": 0,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.84,
+    "tpr_ci": [
+      0.74,
+      0.94
+    ],
+    "mean_token_kl": 0.7183480308500123,
+    "kl_ci": [
+      0.6927612208684396,
+      0.7451221958198943
+    ],
+    "mean_seconds": 3.124187405538978,
+    "mean_scored": 59.96,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.992,
+    "generated_auc_ci": [
+      0.9776,
+      1.0
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.998,
+    "reference_auc_ci": [
+      0.9932,
+      1.0
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "value": 0,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.7,
+    "tpr_ci": [
+      0.56,
+      0.82
+    ],
+    "mean_token_kl": 0.5921003027812054,
+    "kl_ci": [
+      0.553625662664337,
+      0.6305578956972928
+    ],
+    "mean_seconds": 3.341307353199809,
+    "mean_scored": 59.82,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9956,
+    "generated_auc_ci": [
+      0.986,
+      1.0
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9844,
+    "reference_auc_ci": [
+      0.9528,
+      1.0
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "value": 0,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.97,
+    "tpr_ci": [
+      0.93,
+      1.0
+    ],
+    "mean_token_kl": 0.6552241668156087,
+    "kl_ci": [
+      0.6296481140374078,
+      0.6805473826193822
+    ],
+    "mean_seconds": 3.2327473793693935,
+    "mean_scored": 123.61,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9984,
+    "generated_auc_ci": [
+      0.995,
+      1.0
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.9967,
+    "reference_auc_ci": [
+      0.9915,
+      0.9996025000000001
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "value": 0,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 1.0,
+    "tpr_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_token_kl": 0.7183480308500123,
+    "kl_ci": [
+      0.6927612208684396,
+      0.7451221958198943
+    ],
+    "mean_seconds": 3.124187405538978,
+    "mean_scored": 123.78,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 1.0,
+    "generated_auc_ci": [
+      1.0,
+      1.0
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 1.0,
+    "reference_auc_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "value": 0,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.94,
+    "tpr_ci": [
+      0.86,
+      1.0
+    ],
+    "mean_token_kl": 0.5921003027812054,
+    "kl_ci": [
+      0.553625662664337,
+      0.6305578956972928
+    ],
+    "mean_seconds": 3.341307353199809,
+    "mean_scored": 123.44,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9964,
+    "generated_auc_ci": [
+      0.9856,
+      1.0
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9932,
+    "reference_auc_ci": [
+      0.9796,
+      1.0
+    ]
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "value": 0.371246337890625,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.16,
+    "tpr_ci": [
+      0.09,
+      0.24
+    ],
+    "mean_token_kl": 0.09148848775398769,
+    "kl_ci": [
+      0.08743356253201182,
+      0.09570923629296864
+    ],
+    "mean_seconds": 3.1363591106003152,
+    "mean_scored": 59.85,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.8573,
+    "generated_auc_ci": [
+      0.7987974999999999,
+      0.9082125
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.7969,
+    "reference_auc_ci": [
+      0.73229,
+      0.8582025
+    ]
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "value": 0.371246337890625,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.24,
+    "tpr_ci": [
+      0.12,
+      0.36
+    ],
+    "mean_token_kl": 0.10134571593363764,
+    "kl_ci": [
+      0.09711589788374303,
+      0.10599530286878521
+    ],
+    "mean_seconds": 3.1307821823804987,
+    "mean_scored": 59.9,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9104,
+    "generated_auc_ci": [
+      0.8435900000000001,
+      0.9604
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.87,
+    "reference_auc_ci": [
+      0.7884,
+      0.9308099999999999
+    ]
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "value": 0.371246337890625,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.08,
+    "tpr_ci": [
+      0.02,
+      0.16
+    ],
+    "mean_token_kl": 0.08163125957433774,
+    "kl_ci": [
+      0.07596510386406208,
+      0.08722844689376968
+    ],
+    "mean_seconds": 3.1419360388201314,
+    "mean_scored": 59.8,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.7992,
+    "generated_auc_ci": [
+      0.7079799999999999,
+      0.8824099999999999
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.73,
+    "reference_auc_ci": [
+      0.61958,
+      0.8280299999999998
+    ]
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "value": 0.371246337890625,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.37,
+    "tpr_ci": [
+      0.28,
+      0.46024999999999866
+    ],
+    "mean_token_kl": 0.09148848775398769,
+    "kl_ci": [
+      0.08743356253201182,
+      0.09570923629296864
+    ],
+    "mean_seconds": 3.1363591106003152,
+    "mean_scored": 123.42,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9229,
+    "generated_auc_ci": [
+      0.8812975,
+      0.958205
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.8874,
+    "reference_auc_ci": [
+      0.8391974999999999,
+      0.9276025
+    ]
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "value": 0.371246337890625,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.48,
+    "tpr_ci": [
+      0.34,
+      0.62
+    ],
+    "mean_token_kl": 0.10134571593363764,
+    "kl_ci": [
+      0.09711589788374303,
+      0.10599530286878521
+    ],
+    "mean_seconds": 3.1307821823804987,
+    "mean_scored": 123.76,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9644,
+    "generated_auc_ci": [
+      0.9192,
+      0.99681
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9368,
+    "reference_auc_ci": [
+      0.88478,
+      0.9736
+    ]
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "value": 0.371246337890625,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.26,
+    "tpr_ci": [
+      0.14,
+      0.38
+    ],
+    "mean_token_kl": 0.08163125957433774,
+    "kl_ci": [
+      0.07596510386406208,
+      0.08722844689376968
+    ],
+    "mean_seconds": 3.1419360388201314,
+    "mean_scored": 123.08,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.8772,
+    "generated_auc_ci": [
+      0.8108,
+      0.9364
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.8448,
+    "reference_auc_ci": [
+      0.7647700000000001,
+      0.918
+    ]
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "value": 0.6474609375,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.27,
+    "tpr_ci": [
+      0.18,
+      0.35
+    ],
+    "mean_token_kl": 0.08923683721699777,
+    "kl_ci": [
+      0.0851676509065384,
+      0.09330332258474686
+    ],
+    "mean_seconds": 2.8792477522793343,
+    "mean_scored": 59.95,
+    "generated_fpr": 0.01,
+    "generated_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generated_auc": 0.9307,
+    "generated_auc_ci": [
+      0.8963975,
+      0.9623
+    ],
+    "reference_fpr": 0.01,
+    "reference_fpr_ci": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "reference_auc": 0.8957,
+    "reference_auc_ci": [
+      0.847895,
+      0.9354
+    ]
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "value": 0.6474609375,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.3,
+    "tpr_ci": [
+      0.18,
+      0.44
+    ],
+    "mean_token_kl": 0.09922683052830368,
+    "kl_ci": [
+      0.09435848925552566,
+      0.10422998660540007
+    ],
+    "mean_seconds": 2.9070571347794614,
+    "mean_scored": 59.98,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9248,
+    "generated_auc_ci": [
+      0.8776,
+      0.9676
+    ],
+    "reference_fpr": 0.0,
+    "reference_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "reference_auc": 0.904,
+    "reference_auc_ci": [
+      0.82799,
+      0.9588
+    ]
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "value": 0.6474609375,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "threshold": 5.2695257977695595,
+    "tpr": 0.24,
+    "tpr_ci": [
+      0.13950000000000004,
+      0.36
+    ],
+    "mean_token_kl": 0.07924684390569185,
+    "kl_ci": [
+      0.07412989138143115,
+      0.08433635317158622
+    ],
+    "mean_seconds": 2.851438369779207,
+    "mean_scored": 59.92,
+    "generated_fpr": 0.0,
+    "generated_fpr_ci": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generated_auc": 0.9348,
+    "generated_auc_ci": [
+      0.886,
+      0.9752
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.8916,
+    "reference_auc_ci": [
+      0.82959,
+      0.9468
+    ]
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "value": 0.6474609375,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "threshold": 4.225327306253719,
+    "tpr": 0.7,
+    "tpr_ci": [
+      0.61,
+      0.79
+    ],
+    "mean_token_kl": 0.08923683721699777,
+    "kl_ci": [
+      0.0851676509065384,
+      0.09330332258474686
+    ],
+    "mean_seconds": 2.8792477522793343,
+    "mean_scored": 123.7,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generated_auc": 0.9832,
+    "generated_auc_ci": [
+      0.9674,
+      0.995
+    ],
+    "reference_fpr": 0.03,
+    "reference_fpr_ci": [
+      0.010254524024039209,
+      0.08451936429052548
+    ],
+    "reference_auc": 0.9669,
+    "reference_auc_ci": [
+      0.9418924999999999,
+      0.9857
+    ]
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "value": 0.6474609375,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.72,
+    "tpr_ci": [
+      0.58,
+      0.84
+    ],
+    "mean_token_kl": 0.09922683052830368,
+    "kl_ci": [
+      0.09435848925552566,
+      0.10422998660540007
+    ],
+    "mean_seconds": 2.9070571347794614,
+    "mean_scored": 123.74,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.988,
+    "generated_auc_ci": [
+      0.9708,
+      1.0
+    ],
+    "reference_fpr": 0.02,
+    "reference_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "reference_auc": 0.9744,
+    "reference_auc_ci": [
+      0.94679,
+      0.9928
+    ]
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "value": 0.6474609375,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "threshold": 4.225327306253719,
+    "tpr": 0.68,
+    "tpr_ci": [
+      0.54,
+      0.8
+    ],
+    "mean_token_kl": 0.07924684390569185,
+    "kl_ci": [
+      0.07412989138143115,
+      0.08433635317158622
+    ],
+    "mean_seconds": 2.851438369779207,
+    "mean_scored": 123.66,
+    "generated_fpr": 0.02,
+    "generated_fpr_ci": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generated_auc": 0.9788,
+    "generated_auc_ci": [
+      0.94999,
+      0.9968
+    ],
+    "reference_fpr": 0.04,
+    "reference_fpr_ci": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "reference_auc": 0.9608,
+    "reference_auc_ci": [
+      0.9176,
+      0.99201
+    ]
+  }
+]

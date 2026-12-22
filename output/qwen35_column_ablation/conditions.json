@@ -1,0 +1,23 @@
+[
+  {
+    "id": "columns_32_beta_0.2",
+    "kind": "column_ot",
+    "family": "textgrain",
+    "value": 0.2,
+    "columns": 32
+  },
+  {
+    "id": "columns_64_beta_0.2",
+    "kind": "column_ot",
+    "family": "textgrain",
+    "value": 0.2,
+    "columns": 64
+  },
+  {
+    "id": "columns_128_beta_0.2",
+    "kind": "column_ot",
+    "family": "textgrain",
+    "value": 0.2,
+    "columns": 128
+  }
+]

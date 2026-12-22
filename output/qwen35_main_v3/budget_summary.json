@@ -1,0 +1,74 @@
+[
+  {
+    "condition": "tg_0.01",
+    "positions": 12761,
+    "requested_beta": 0.01,
+    "mean_target_beta": 0.009994853370250483,
+    "mean_achieved_beta": 0.009983980960293794,
+    "nonconverged": 39,
+    "over_requested": 0,
+    "over_clipped_target": 0,
+    "under_clipped_target": 39,
+    "mean_column_kl": 0.00951136024124283
+  },
+  {
+    "condition": "tg_0.025",
+    "positions": 12776,
+    "requested_beta": 0.025,
+    "mean_target_beta": 0.024975119853640284,
+    "mean_achieved_beta": 0.024939454185724474,
+    "nonconverged": 56,
+    "over_requested": 0,
+    "over_clipped_target": 0,
+    "under_clipped_target": 56,
+    "mean_column_kl": 0.023784218218157203
+  },
+  {
+    "condition": "tg_0.05",
+    "positions": 12758,
+    "requested_beta": 0.05,
+    "mean_target_beta": 0.049954145147857024,
+    "mean_achieved_beta": 0.04983715027548612,
+    "nonconverged": 80,
+    "over_requested": 0,
+    "over_clipped_target": 0,
+    "under_clipped_target": 80,
+    "mean_column_kl": 0.047443769505658505
+  },
+  {
+    "condition": "tg_0.1",
+    "positions": 12774,
+    "requested_beta": 0.1,
+    "mean_target_beta": 0.09975388967559796,
+    "mean_achieved_beta": 0.09938103150450424,
+    "nonconverged": 164,
+    "over_requested": 0,
+    "over_clipped_target": 0,
+    "under_clipped_target": 164,
+    "mean_column_kl": 0.09679276657833835
+  },
+  {
+    "condition": "tg_0.2",
+    "positions": 12766,
+    "requested_beta": 0.2,
+    "mean_target_beta": 0.1990688721328471,
+    "mean_achieved_beta": 0.1964948790451855,
+    "nonconverged": 872,
+    "over_requested": 0,
+    "over_clipped_target": 0,
+    "under_clipped_target": 872,
+    "mean_column_kl": 0.1966653514409662
+  },
+  {
+    "condition": "tg_0.4",
+    "positions": 12751,
+    "requested_beta": 0.4,
+    "mean_target_beta": 0.396611340048487,
+    "mean_achieved_beta": 0.36740570577144266,
+    "nonconverged": 3097,
+    "over_requested": 23,
+    "over_clipped_target": 23,
+    "under_clipped_target": 3074,
+    "mean_column_kl": 0.3848660188993349
+  }
+]

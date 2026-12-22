@@ -1,0 +1,86 @@
+[
+  {
+    "condition": "control",
+    "n_prompts": 10,
+    "unique_ratio": 1.0,
+    "unique_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_jaccard": 0.05316012775771313,
+    "jaccard_ci": [
+      0.04438295223250428,
+      0.061461285926326756
+    ]
+  },
+  {
+    "condition": "mixture",
+    "n_prompts": 10,
+    "unique_ratio": 1.0,
+    "unique_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_jaccard": 0.053166718266280596,
+    "jaccard_ci": [
+      0.04309856945943017,
+      0.06300915497468991
+    ]
+  },
+  {
+    "condition": "tg_0.05",
+    "n_prompts": 10,
+    "unique_ratio": 1.0,
+    "unique_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_jaccard": 0.048990466110672974,
+    "jaccard_ci": [
+      0.04161776982945072,
+      0.05549379973351047
+    ]
+  },
+  {
+    "condition": "tg_0.1",
+    "n_prompts": 10,
+    "unique_ratio": 1.0,
+    "unique_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_jaccard": 0.05208566616293834,
+    "jaccard_ci": [
+      0.04010861495456317,
+      0.06573480037244073
+    ]
+  },
+  {
+    "condition": "tg_0.2",
+    "n_prompts": 10,
+    "unique_ratio": 1.0,
+    "unique_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_jaccard": 0.052969863930862046,
+    "jaccard_ci": [
+      0.039875876104446754,
+      0.06904003209702966
+    ]
+  },
+  {
+    "condition": "unregularized",
+    "n_prompts": 10,
+    "unique_ratio": 1.0,
+    "unique_ci": [
+      1.0,
+      1.0
+    ],
+    "mean_jaccard": 0.06580715440122749,
+    "jaccard_ci": [
+      0.05091825485482076,
+      0.08082388785495476
+    ]
+  }
+]

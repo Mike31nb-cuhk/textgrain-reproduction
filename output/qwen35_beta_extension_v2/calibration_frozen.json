@@ -1,0 +1,160 @@
+{
+  "values": {
+    "64": {
+      "textgrain": 5.2695257977695595,
+      "kgw": 4.7869333830657705,
+      "mcmark": 4.436025897144841,
+      "gumbel": 5.0563848569955265
+    },
+    "0": {
+      "textgrain": 4.225327306253719,
+      "kgw": 4.322695437801591,
+      "mcmark": 3.762489203231063,
+      "gumbel": 5.098889222320339
+    }
+  },
+  "calibration_summary": {
+    "64": {
+      "textgrain": {
+        "generated_empirical_fpr": 0.01,
+        "reference_empirical_fpr": 0.0
+      },
+      "kgw": {
+        "generated_empirical_fpr": 0.01,
+        "reference_empirical_fpr": 0.0
+      },
+      "mcmark": {
+        "generated_empirical_fpr": 0.0,
+        "reference_empirical_fpr": 0.0
+      },
+      "gumbel": {
+        "generated_empirical_fpr": 0.01,
+        "reference_empirical_fpr": 0.01
+      }
+    },
+    "0": {
+      "textgrain": {
+        "generated_empirical_fpr": 0.01,
+        "reference_empirical_fpr": 0.01
+      },
+      "kgw": {
+        "generated_empirical_fpr": 0.0,
+        "reference_empirical_fpr": 0.01
+      },
+      "mcmark": {
+        "generated_empirical_fpr": 0.01,
+        "reference_empirical_fpr": 0.01
+      },
+      "gumbel": {
+        "generated_empirical_fpr": 0.01,
+        "reference_empirical_fpr": 0.01
+      }
+    }
+  },
+  "rule": "Strict score > threshold; maximum of generated/reference empirical cutoffs; target FPR=.01",
+  "calibration_ids": [
+    "finance_103",
+    "finance_106",
+    "finance_11",
+    "finance_113",
+    "finance_114",
+    "finance_123",
+    "finance_124",
+    "finance_131",
+    "finance_132",
+    "finance_138",
+    "finance_139",
+    "finance_14",
+    "finance_140",
+    "finance_144",
+    "finance_147",
+    "finance_151",
+    "finance_157",
+    "finance_158",
+    "finance_16",
+    "finance_163",
+    "finance_168",
+    "finance_169",
+    "finance_17",
+    "finance_172",
+    "finance_174",
+    "finance_178",
+    "finance_179",
+    "finance_18",
+    "finance_180",
+    "finance_181",
+    "finance_182",
+    "finance_184",
+    "finance_197",
+    "finance_24",
+    "finance_31",
+    "finance_35",
+    "finance_40",
+    "finance_52",
+    "finance_56",
+    "finance_58",
+    "finance_59",
+    "finance_6",
+    "finance_60",
+    "finance_62",
+    "finance_64",
+    "finance_67",
+    "finance_76",
+    "finance_85",
+    "finance_92",
+    "finance_95",
+    "longform_0",
+    "longform_10",
+    "longform_104",
+    "longform_105",
+    "longform_107",
+    "longform_108",
+    "longform_114",
+    "longform_117",
+    "longform_118",
+    "longform_119",
+    "longform_124",
+    "longform_130",
+    "longform_131",
+    "longform_139",
+    "longform_141",
+    "longform_144",
+    "longform_145",
+    "longform_148",
+    "longform_157",
+    "longform_158",
+    "longform_164",
+    "longform_171",
+    "longform_173",
+    "longform_174",
+    "longform_177",
+    "longform_178",
+    "longform_181",
+    "longform_188",
+    "longform_195",
+    "longform_199",
+    "longform_22",
+    "longform_25",
+    "longform_34",
+    "longform_40",
+    "longform_42",
+    "longform_47",
+    "longform_49",
+    "longform_50",
+    "longform_61",
+    "longform_62",
+    "longform_64",
+    "longform_7",
+    "longform_70",
+    "longform_74",
+    "longform_76",
+    "longform_78",
+    "longform_80",
+    "longform_81",
+    "longform_87",
+    "longform_91"
+  ],
+  "calibration_file_sha256": "c913e3731068f17c5b5bffb347d00e9574aaccd94f7c44fd6775cd5684eb0285",
+  "config_sha256": "609b99a864e638622ebbba788099b44def2488996fb92749fde44cd27d8513db",
+  "code_manifest_sha256": "b6586d2e143d818ef6e2b5ce5e016b64652a2a63a0bd9689cb2437d2c222f63e"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "budget_ot_0.2",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.2
+  },
+  {
+    "id": "budget_ot_0.4",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.4
+  },
+  {
+    "id": "budget_ot_0.6",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.6
+  },
+  {
+    "id": "budget_ot_0.8",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.8
+  },
+  {
+    "id": "budget_ot_1",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 1.0
+  },
+  {
+    "id": "budget_ot_0.01",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.01
+  },
+  {
+    "id": "budget_ot_0.025",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.025
+  },
+  {
+    "id": "budget_ot_0.05",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.05
+  },
+  {
+    "id": "budget_ot_0.1",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.1
+  },
+  {
+    "id": "budget_ot_0.3",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.3
+  },
+  {
+    "id": "budget_ot_0.5",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.5
+  },
+  {
+    "id": "budget_ot_0.65",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.65
+  },
+  {
+    "id": "budget_ot_0.7",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.7
+  },
+  {
+    "id": "budget_ot_0.85",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.85
+  },
+  {
+    "id": "budget_ot_0.9",
+    "kind": "budget_ot",
+    "family": "textgrain",
+    "value": 0.9
+  }
+]

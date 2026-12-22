@@ -1,0 +1,604 @@
+\documentclass{article}
+
+\PassOptionsToPackage{numbers,compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{float}
+\usepackage[font=small,skip=7pt]{caption}
+\captionsetup[table]{position=bottom}
+\usepackage[colorlinks=true,linkcolor=tglink,citecolor=tglink,urlcolor=tglink]{hyperref}
+\usepackage{url}
+\hypersetup{pdftitle={Understanding and Reproducing textGrain for LLM Watermarking},
+  pdfauthor={Feifan Yang, Qiwan Li}}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+
+% Footer of the first page: this is a course report, not a preprint.
+\makeatletter
+\renewcommand{\@noticestring}{ESTR2018 Probability for Engineers, The Chinese University of Hong Kong. Project report, December 2026.}
+% \input inside a tabular must be the primitive, or \bottomrule fails after it.
+\newcommand{\tabinput}[1]{\@@input #1 }
+\makeatother
+
+% No single line of a paragraph alone at the top or bottom of a page, also not before
+% a displayed equation.
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+
+% A bold run-in term that starts its own sentence, e.g. \lead{Blocks} are ...
+\newcommand{\lead}[1]{\par\addvspace{1.5ex plus 0.5ex minus 0.2ex}\noindent\textbf{#1}}
+
+% ---- notation ----------------------------------------------------------------
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\Qtok}{Q^{\mathrm{tok}}}
+\newcommand{\Hbar}{\bar H}
+\newcommand{\Qbar}{\bar Q}
+\newcommand{\cstar}{{\color{tgaccent}\bigstar}}
+\DeclareMathOperator{\softmax}{softmax}
+
+% ---- colours and drawing helpers for Figure 1 ----------------------------------
+\definecolor{tglink}{HTML}{0071BC}
+\definecolor{tgteal}{HTML}{008F97}
+\definecolor{tgaccent}{HTML}{EB6834}
+\tikzset{arr/.style={-{Stealth[length=1.6mm]}, line width=.5pt, color=black}}
+% \drawmat{colour}{left x}{top y}{cell width}{cell height}{rows of tint percentages}
+\newcommand{\drawmat}[6]{%
+  \foreach \row [count=\i] in {#6}{%
+    \foreach \v [count=\j] in \row{%
+      \fill[#1!\v!white] ({#2+(\j-1)*#4},{#3-\i*#5}) rectangle ++(#4,#5);
+      \draw[black, line width=.25pt] ({#2+(\j-1)*#4},{#3-\i*#5}) rectangle ++(#4,#5);
+    }}}
+% \colvec{left x}{fill}{first entry}{second entry}: one tall column
+\newcommand{\colvec}[4]{%
+  \draw[black, line width=.4pt, fill=#2] (#1,-31) rectangle ++(9,-11.5);
+  \draw[black, line width=.25pt] (#1,-34.6) -- ++(9,0) (#1,-38.2) -- ++(9,0);
+  \node[font=\footnotesize] at ({#1+4.5},-32.8) {#3};
+  \node[font=\footnotesize] at ({#1+4.5},-36.4) {#4};
+  \node[font=\footnotesize] at ({#1+4.5},-40.1) {$\vdots$};}
+
+\title{Understanding and Reproducing textGrain\\ for LLM Watermarking}
+
+\author{%
+  Feifan Yang\\
+  The Chinese University of Hong Kong\\
+  \texttt{1155251739@link.cuhk.edu.hk}
+  \And
+  Qiwan Li\\
+  The Chinese University of Hong Kong\\
+  \texttt{1155256960@link.cuhk.edu.hk}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+textGrain is a novel watermark framework for language-model text, introduced in a
+technical report by OpenAI in October 2026. The original report explains the method
+with couplings, mutual information and regularized optimal transport; since this
+machinery is beyond our background, we re-derive it with the tools of a first
+probability course. We implement it on Qwen3.5-9B (to our knowledge, there is no
+public implementation) and test it on a subset of WaterBench (100 prompts). We
+perform a hyperparameter sweep on the entropy budget $\beta$, which takes the
+watermark from invisible to strong, and observe the KL-detection dynamics: the mean
+token KL goes from 0.01 to 0.65 nats and the detection rate from 10\% to 97\%. We
+show that at equal KL, textGrain is on par with MCMark and close to KGW, and that it
+reaches 97\% detection at less than half the KL of Gumbel-max. Finally, we perform an
+ablation on the reward distribution and find that replacing the Gumbel reward with a
+uniform one costs up to 17 points of detection at small budgets.
+\end{abstract}
+
+\section{Introduction}
+
+Large language models (LLMs) are increasingly used to generate text, which raises the
+question of how to tell whether a given text was written by an LLM. Watermarking is
+one approach: the model embeds a statistical pattern into the text while it decodes,
+so that a detector holding a secret key can later identify the text without access to
+the model. textGrain~\cite{textgrain} is a recent watermark from OpenAI, published as
+a blog post with an accompanying technical report on 5~October 2026. It is
+\emph{unbiased}, it retains part of the sampling randomness of the model, and its
+strength is controlled by a single parameter, the \emph{entropy budget}.
+
+The report addresses readers familiar with information theory and optimal transport:
+it defines the watermark as a coupling regularized by a Kullback--Leibler (KL)
+divergence and measures its cost as a mutual information, beyond a first course in
+probability. We explain and reproduce textGrain with more elementary tools. Starting
+from the softmax of an LLM, we formulate watermarking as a problem about one sampling
+step and derive textGrain with conditional probability, the law of total probability,
+entropy, and sums of exponential random variables (Sections~\ref{sec:background}
+and~\ref{sec:method}). We then implement its generator and detector on
+\mbox{Qwen3.5-9B}~\cite{qwen}, with a solver that certifies the budget at every token
+(Section~\ref{sec:impl}), and study its budget, column count and reward distribution
+with KGW, MCMark and Gumbel-max as baselines \mbox{(Section~\ref{sec:exp})}.
+
+\section{Problem formulation}
+\label{sec:background}
+
+\paragraph{The output head of an LLM.}
+Given a prefix $w_{1:t-1}$, the LM head of an LLM returns a logit $\ell_w$ for every
+token $w$ in the vocabulary $\mathcal V$, which a softmax turns into the next-token
+distribution
+\begin{equation}
+  P_t(w)=\frac{\exp(\ell_w/T)}{\sum_{v\in\mathcal V}\exp(\ell_v/T)},
+  \label{eq:softmax}
+\end{equation}
+where $T$ is the temperature. The model then draws $w_t\sim P_t$, appends it to the
+prefix, and repeats. Since this draw is the only random step of generation, it is
+where a watermark can be hidden.
+
+\paragraph{Watermarking as key coupling.}
+A watermark is defined by a secret key. At step $t$, a pseudorandom function of the
+key and of the last $L$ tokens (the \emph{context window}) returns a keyed value
+$\xi_t$, and the generator samples from a modified distribution
+$Q_t(\cdot\mid\xi_t)$, or $Q_t$ for short, instead of $P_t$, so that the token is
+coupled to the key. A detector that knows the key can recompute every $\xi_t$ from the text
+alone, and tests the null hypothesis $H_0$ that the text does not depend on the key
+against the alternative $H_1$ that it was generated with the key. Three quantities
+characterize such a scheme: its \emph{detection} power, i.e., the probability of
+rejecting $H_0$ on watermarked text at a fixed false-positive rate; its
+\emph{distortion}, measured by
+$\KL(Q_t\,\|\,P_t)=\sum_w Q_t(w)\ln\frac{Q_t(w)}{P_t(w)}$; and its
+\emph{randomness}, i.e., the entropy $H(Q_t)=-\sum_w Q_t(w)\ln Q_t(w)$ that remains
+once the key is fixed, which decides whether the model can still answer the same
+prompt differently. A watermark is \emph{unbiased} if averaging over the key recovers
+the model, $\mathbb E_{\xi}[Q_t(w\mid\xi)]=P_t(w)$~\cite{hu}.
+
+\paragraph{Earlier approaches.}
+\emph{KGW}~\cite{kgw} uses $\xi_t$ to mark half of $\mathcal V$ as a green list
+$\mathcal G$ and adds a constant $\delta$ to the green logits before the softmax
+in~\eqref{eq:softmax}, so that
+$Q_t(w)\propto P_t(w)\,e^{\delta\mathbf 1[w\in\mathcal G]}$ and the detector
+counts green tokens; the strength is set by $\delta$, but the watermark is biased. \emph{Gumbel-max}~\cite{aaronson}, developed earlier at OpenAI, draws a keyed
+uniform $U_w$ for every token and outputs $\arg\max_w\,[\ln P_t(w)+G_w]$ with
+$G_w=-\ln(-\ln U_w)$. Over a random key the output follows $P_t$ exactly, so the scheme
+is unbiased, but for a fixed key and context the output is a single fixed
+token, so that $H(Q_t)=0$ and the same prompt always receives the same
+answer~\cite{kuditipudi}. \emph{MCMark}~\cite{mcmark} splits $\mathcal V$ into $m$
+keyed channels, lets the key select one, and raises its probability by a
+factor chosen such that the average over channels is again $P_t$; it is unbiased and
+retains randomness, but its strength is fixed by $m$. A watermark is thus either
+tunable at the price of a bias (KGW) or unbiased at one fixed strength (Gumbel-max at
+the extreme, MCMark in between), whereas textGrain is both unbiased and tunable.
+
+\paragraph{Watermarking as optimal transport.}
+Suppose that $\xi_t$ takes $m$ equally likely values $j=1,\dots,m$. An unbiased
+watermark is then a table with one distribution $Q_t(\cdot\mid j)$ per column $j$
+whose columns average to $P_t$. Dividing this table by $m$ gives a joint distribution
+$\pi(w,j)$ of the token and the keyed value with two fixed marginals, $P_t$ for the
+token and the uniform distribution for $j$; such a joint distribution is called a
+\emph{coupling}. If each pair is assigned a reward $R(w,j)$, the evidence that the
+detector collects when it observes $w$ under keyed value $j$, then the most
+detectable unbiased watermark is the coupling with the largest expected reward
+$\sum_{w,j}\pi(w,j)R(w,j)$. This is an optimal transport (OT) problem~\cite{peyre},
+in which the mass of $P_t$ is moved onto $m$ columns so that it lands where the
+reward is high. Without further constraints the optimal table is almost deterministic
+in every column, as in Gumbel-max. textGrain therefore adds two ingredients: it
+transports blocks of tokens, which keeps the problem small, and it limits how much
+randomness the table may remove.
+
+\section{textGrain}
+\label{sec:method}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1mm, y=1mm,
+    lbl/.style={font=\sffamily\footnotesize, inner sep=.5pt}]
+
+% =========================== (a) one column ==================================
+\node[lbl, anchor=base west, inner sep=0pt] at (6.3,-10.2) {(a) A column};
+\node[lbl, anchor=base east] at (57.5,-10.2) {LM head $\rightarrow$ softmax};
+\foreach \k/\x in {1/9.05,2/14.15,3/19.25,4/24.35}{\node[lbl] at (\x,-14.9) {$w_\k$};}
+\node[lbl] at (42,-14.9) {$\cdots$};
+\draw[black, line width=.4pt] (6.5,-16.4) rectangle (57.5,-19.6);
+\foreach \k in {1,...,9}{\draw[black, line width=.25pt] ({6.5+5.1*\k},-16.4) -- ({6.5+5.1*\k},-19.6);}
+\node[lbl, anchor=west] at (58.3,-18) {$P(w)$};
+\foreach \b/\x in {1/15,2/32,3/49}{\node[lbl] (B\b) at (\x,-25.2) {$B_\b$};}
+\foreach \k/\b in {1/2,2/1,3/1,4/2,5/3,6/1,7/2,8/3,9/3,10/2}
+  {\draw[black!60, line width=.3pt] ({6.5+5.1*(\k-0.5)},-19.6) -- (B\b.north);}
+
+\node[lbl, anchor=base] at (12,-29.9)   {$\rho$};
+\node[lbl, anchor=base] at (24.5,-29.9) {$R_{\cdot j}$};
+\node[lbl, anchor=base] at (51.5,-29.9) {$Q_{\cdot j}$};
+\draw[black, line width=.4pt] (6.3,-30.7) to[bend right=20] (6.3,-42.8);
+\colvec{7.5}{tgteal!18}{$P(B_1)$}{$P(B_2)$}
+\node[lbl] at (18.3,-41.8) {,};
+\colvec{20}{black!7}{$0.60$}{$0.21$}
+\draw[black, line width=.4pt] (30.2,-30.7) to[bend left=20] (30.2,-42.8);
+\draw[arr] (33,-36.75) -- (45,-36.75);
+\node[lbl, anchor=south, inner sep=1pt] at (39,-36.5) {OT};
+\colvec{47}{tgteal!18}{$Q_{1j}$}{$Q_{2j}$}
+\node[lbl, anchor=north, align=center] at (12,-43.6)   {native\\column};
+\node[lbl, anchor=north, align=center] at (24.5,-43.6) {reward\\column};
+\node[lbl, anchor=north, align=center] at (51.5,-43.6) {key-coupled\\column};
+
+\draw[black!20, line width=.5pt] (69.5,-9) -- (69.5,-50);
+
+% =========================== (b) all m columns ===============================
+\begin{scope}[shift={(67.5,29.6)}]
+\node[lbl, anchor=base west, inner sep=0pt] at (6.3,-39.8) {(b) The table of $m$ columns};
+% the two constraints of the transport problem
+\node[lbl, anchor=west] at (9.5,-45.4)
+  {$\cstar$\enspace $\tfrac1m\sum_{j}Q_{ij}=\rho_i$\quad (unbiased)};
+\node[lbl, anchor=west] (bud) at (9.5,-51.2)
+  {\phantom{$\cstar$}\enspace $\tfrac1m\sum_{j}\KL\big(Q_{\cdot j}\,\|\,\rho\big)\le\beta\,H(P)$\quad (budget)};
+\draw[arr] (39.5,-54.2) -- (39.5,-62.0);
+
+\node[lbl, anchor=base] at (9.5,-59.3) {$\rho$};
+\node[lbl, anchor=base] at (22.8,-59.3) {$R=(R_{ij})$};
+\node[lbl, anchor=base] at (54.3,-59.3) {$Q=(Q_{ij})$};
+\draw[black, line width=.4pt] (6.3,-60.3) to[bend right=20] (6.3,-72.1);
+\draw[black, line width=.4pt, fill=tgteal!18] (7.5,-60.6) rectangle (11.5,-71.8);
+\node[lbl] at (13,-71.1) {,};
+\drawmat{black}{14.5}{-60.6}{3.3}{2.8}{{70,15,45,58,22},{22,65,18,30,54},{10,34,50,15,42},{6,26,22,46,6}}
+\draw[black, line width=.4pt] (32.7,-60.3) to[bend left=20] (32.7,-72.1);
+\draw[arr] (35,-66.2) -- (44,-66.2);
+\node[lbl, anchor=south, inner sep=1pt] at (39.5,-66) {OT};
+\drawmat{tgteal}{46}{-60.6}{3.3}{2.8}{{88,25,44,56,38},{19,69,25,31,44},{13,19,44,13,38},{6,13,13,25,6}}
+% the column that the key selects
+\draw[tgaccent, line width=.9pt] (49.3,-60.6) rectangle (52.6,-71.8);
+\node[lbl, anchor=north, align=center] at (9.5,-73.2)  {native\\column};
+\node[lbl, anchor=north, align=center] at (22.8,-73.2) {reward\\matrix};
+\node[lbl, anchor=north, align=center] at (54.3,-73.2) {the key selects\\column $j$};
+\end{scope}
+\end{tikzpicture}
+\caption{textGrain at one position. \textbf{(a)}~The softmax output $P(w)$ is summed
+over keyed blocks to give the native column $\rho$, which OT combines with a keyed
+reward column into a key-coupled column $Q_{\cdot j}$; to generate, a block
+$B_i\sim Q_{\cdot j}$ is drawn first and then a token $w\sim P(\cdot\mid B_i)$.
+\textbf{(b)}~All $m$ columns are computed together, so that they average to $\rho$
+and remove at most a fraction $\beta$ of the entropy, and the key then selects one
+column.}
+\label{fig:method}
+\end{figure}
+
+\lead{Blocks} are the units that textGrain transports. Dropping the position $t$,
+the key and the context window split $\mathcal V$ at random into $B$ blocks
+$B_1,\dots,B_B$ of equal size, where $g(w)$ denotes the block of token $w$ and block
+$i$ has probability $\rho_i=P(B_i)=\sum_{w\in B_i}P(w)$. The watermark only decides
+between blocks and keeps the proportions of the model inside each block, so that once
+block $i$ is chosen the token is drawn from $P(w\mid B_i)=P(w)/\rho_i$. For
+Qwen3.5-9B, a table with 248{,}320 rows thus shrinks to 16.
+
+\lead{A column} is a vector with one entry per block (Figure~\ref{fig:method}a). The
+block probabilities form the \emph{native column} $\rho$, and the key and the context
+select a column index $j$ and assign every block a reward $R_{ij}$, which form the
+\emph{reward column} $R_{\cdot j}$. textGrain uses a standardized Gumbel variable
+$R_{ij}=(G_{ij}-\gamma)/(\pi/\sqrt6)$ with $G_{ij}=-\ln(-\ln U_{ij})$, where $U_{ij}$
+is a keyed $\mathrm{Uniform}(0,1)$ number and $\gamma$ is Euler's constant. OT then
+turns $\rho$ into the \emph{key-coupled column} $Q_{\cdot j}$, a distribution over
+blocks that leans toward the blocks with a high reward in $R_{\cdot j}$, and
+generation draws a block from it and then a token within that block:
+\begin{equation}
+  B_i\sim Q_{\cdot j},\quad w\sim P(\cdot\mid B_i),
+  \qquad\text{so the token distribution is}\qquad
+  \Qtok_{\cdot j}(w)=Q_{g(w)j}\,\frac{P(w)}{\rho_{g(w)}} .
+  \label{eq:lift}
+\end{equation}
+
+\lead{The table} $Q=(Q_{ij})$ holds $m$ key-coupled columns, of which the key selects
+one (Figure~\ref{fig:method}b). The columns are constructed together, because
+unbiasedness is a statement about their average and cannot be decided for one column
+in isolation: the rewards form a $B\times m$ matrix $R$, and the columns of $Q$ are
+required to average to the native column,
+\begin{equation*}
+  \frac1m\sum_{j=1}^{m}Q_{ij}=\rho_i\quad\text{for every block } i.
+  \tag{$\cstar$}\label{eq:star}
+\end{equation*}
+By the law of total probability, a column chosen uniformly at random then outputs
+token $w$ with probability
+$\frac1m\sum_j\Qtok_{\cdot j}(w)=\frac{P(w)}{\rho_{g(w)}}\cdot\frac1m\sum_jQ_{g(w)j}=P(w)$,
+so the watermark is unbiased. Among all such tables, textGrain chooses the one that
+\begin{equation}
+  \text{maximizes}\quad \frac1m\sum_{j=1}^{m}\sum_{i=1}^{B}Q_{ij}R_{ij}
+  \quad\text{subject to \eqref{eq:star} and the entropy budget \eqref{eq:budget}.}
+  \label{eq:ot}
+\end{equation}
+
+\lead{The entropy budget} limits how far columns may lean. With
+$\Qbar_i=\frac1m\sum_jQ_{ij}$ the average column, $\Hbar(Q)=\frac1m\sum_jH(Q_{\cdot j})$
+their mean entropy and $H_i=H(P(\cdot\mid B_i))$, every table satisfies
+\begin{align}
+  \tfrac1m\textstyle\sum_j\KL\big(\Qtok_{\cdot j}\,\|\,P\big)
+     &=\tfrac1m\textstyle\sum_j\KL\big(Q_{\cdot j}\,\|\,\Qbar\big)+\KL\big(\Qbar\,\|\,\rho\big),
+     \label{eq:id1}\\
+  \tfrac1m\textstyle\sum_j\KL\big(Q_{\cdot j}\,\|\,\Qbar\big)&=H(\Qbar)-\Hbar(Q),
+     \label{eq:id2}\\
+  H(P)-\Hbar\big(\Qtok\big)&=H(\rho)-\Hbar(Q)+\textstyle\sum_i(\rho_i-\Qbar_i)\,H_i .
+     \label{eq:id3}
+\end{align}
+Under \eqref{eq:star} we have $\Qbar=\rho$, so that the last term of \eqref{eq:id1}
+and the last sum of \eqref{eq:id3} vanish; the three quantities then coincide, and
+textGrain bounds them by a fraction of the entropy of the model:
+\begin{equation}
+  \underbrace{\tfrac1m\textstyle\sum_j\KL\big(Q_{\cdot j}\,\|\,\Qbar\big)}_{\text{spread of the columns}}
+  \;\overset{\cstar}{=}\;
+  \underbrace{\tfrac1m\textstyle\sum_j\KL\big(\Qtok_{\cdot j}\,\|\,P\big)}_{\text{mean distortion}}
+  \;\overset{\cstar}{=}\;
+  \underbrace{H(P)-\Hbar\big(\Qtok\big)}_{\text{entropy removed}}
+  \;\le\;\beta\,H(P).
+  \label{eq:budget}
+\end{equation}
+The spread of the columns is what a detector can pick up, and for an unbiased block
+watermark it equals both the mean distortion of the token distribution and the
+sampling entropy that it consumes, so that $\beta\in[0,1]$ caps all three at once. With $\beta=0$ every column equals $\rho$ and there is no watermark, whereas
+with $\beta=1$ the budget never binds, since the left side is at most
+$H(\rho)\le H(P)$. Because the budget scales with $H(P)$, a position where the model
+is almost certain receives almost no watermark. The bound holds on average over
+columns, so the column that the key selects may lose more or less. For example, with $P=(0.4,0.2,0.3,0.1)$, blocks $\{w_1,w_2\}$ and $\{w_3,w_4\}$,
+and two columns $Q_{\cdot1}=(0.8,0.2)$ and $Q_{\cdot2}=(0.4,0.6)$, which average to
+$\rho=(0.6,0.4)$, each of the three quantities in \eqref{eq:budget} equals 0.086
+nats, i.e., 6.7\% of $H(P)=1.280$.
+
+Each identity follows in a few lines. By \eqref{eq:lift} the ratio
+$\Qtok_{\cdot j}(w)/P(w)$ equals $Q_{ij}/\rho_i$ for every $w\in B_i$, hence
+$\KL(\Qtok_{\cdot j}\,\|\,P)=\KL(Q_{\cdot j}\,\|\,\rho)$, and writing
+$\ln\frac{Q_{ij}}{\rho_i}=\ln\frac{Q_{ij}}{\Qbar_i}+\ln\frac{\Qbar_i}{\rho_i}$ and
+averaging over $j$ gives \eqref{eq:id1}. Expanding the KL divergence and using
+$\frac1m\sum_jQ_{ij}=\Qbar_i$ gives \eqref{eq:id2}, while \eqref{eq:id3} follows from
+applying the chain rule, by which the entropy of the token is the entropy of its
+block plus the mean entropy inside the block, to $P$ and to each $\Qtok_{\cdot j}$.
+The report obtains \eqref{eq:budget} as a mutual information between the token and
+the column~\cite{textgrain,cover}, which the lines above avoid.
+
+The solution of \eqref{eq:ot} is a second softmax. With multipliers
+$\lambda\ge0$ for the budget and $a_i$ for \eqref{eq:star}, setting the derivative of
+the Lagrangian to zero and normalizing each column gives
+\begin{equation}
+  Q_{ij}=\softmax_i\!\Big(\ln\rho_i+\frac{R_{ij}-a_i}{\lambda}\Big),
+  \qquad\text{that is,}\qquad
+  \Qtok_{\cdot j}(w)\;\propto\;P(w)\,e^{(R_{g(w)j}-a_{g(w)})/\lambda},
+  \label{eq:softmax2}
+\end{equation}
+so that textGrain adds $(R_{ij}-a_i)/\lambda$ to the log-probability of every token
+in block $i$ and renormalizes. This is the logit boost of KGW with two
+changes: the boost is graded rather than $0$ or $\delta$, and the offsets $a_i$ are
+set such that the columns still average to $\rho$, which removes the bias. As
+$\lambda\to\infty$ every column returns to $\rho$, and as $\lambda\to0$ every column
+concentrates on its best blocks, as Gumbel-max does with tokens. The multiplier
+$\lambda$ is solved for at every position, as the value at which \eqref{eq:budget} holds with equality
+unless the budget is slack.
+
+The detector requires the key and the text, but neither the model nor $\beta$. For
+each position $t$, it rebuilds the blocks, the uniforms $U_{ij}$ and the selected
+column $j_t$ from the key and the context window, finds the block $i_t$ that contains
+the observed token, and reads $X_t=U_{i_tj_t}\in[0,1]$, its reward percentile. Under $H_0$ the token does not depend on
+the table, so that $X_t\sim\mathrm{Uniform}(0,1)$ and $-\ln(1-X_t)$ is exponential
+with mean~1, because $\Pr[-\ln(1-X_t)>y]=\Pr[X_t>1-e^{-y}]=e^{-y}$. As distinct
+context windows use independent table entries, under $H_0$
+\begin{equation}
+  S_n=\sum_{t=1}^{n}-\ln(1-X_t)\;\sim\;\mathrm{Gamma}(n,1),
+  \qquad \mathbb E[S_n]=n,\quad \sigma(S_n)=\sqrt n .
+  \label{eq:detect}
+\end{equation}
+This is Fisher's method for combining the $n$ $p$-values $1-X_t$~\cite{fisher}: the
+$p$-value of the text is $p=\Pr[\mathrm{Gamma}(n,1)\ge S_n]$, and
+$Z=(S_n-n)/\sqrt n$ gives a quick reading. Under $H_1$ the generator has favored
+high-reward blocks in the selected column, so the $X_t$ concentrate near 1 and
+$S_n$ becomes large. A context window that appears twice is scored once, which keeps
+the terms independent.
+
+\section{Implementation}
+\label{sec:impl}
+
+We implement the generator and the detector in Python, using NumPy and SciPy for the
+watermark and PyTorch for the model. At each generation step, a forward pass with the
+key-value cache returns the logits of the last position, a vector of length
+$|\mathcal V|=248{,}320$ computed with bfloat16 (BF16) weights. We cast them to
+32-bit floats, divide by $T$, mask the 260 special and unused token ids
+(including end-of-text), apply the softmax \eqref{eq:softmax}, and renormalize in
+64-bit floats to obtain $P_t$.
+
+The watermark then acts on $P_t$ in three steps. First, an HMAC-SHA256 of the key and
+the last $L$ token ids seeds three separate random generators, of which the first
+permutes $\mathcal V$ and assigns the token of rank $r$ to block $r \bmod B$, the
+second draws the $B\times m$ uniforms $U_{ij}$, and the third draws the column $j_t$.
+Second, we sum $P_t$ over each block to obtain $\rho$, compute $H(P_t)$, and solve
+\eqref{eq:ot} for the table $Q$ with budget $\beta H(P_t)$. Third, we multiply
+$P_t(w)$ by $Q_{g(w)j_t}/\rho_{g(w)}$ as in \eqref{eq:lift}, draw $w_t$ from the
+result with a random generator independent of the key, and record the
+full-vocabulary $\KL(\Qtok_{\cdot j_t}\|P_t)$. If the context window has already
+occurred in the response, these steps are skipped and $w_t\sim P_t$, since the
+detector would not score that position either.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_tradeoff.pdf}
+\caption{Detection against distortion on Qwen3.5-9B (100 responses per point,
+thresholds calibrated for 1\% false positives, 95\% intervals). \emph{Left:} the
+budget $\beta$ alone moves textGrain along the whole curve, on par with MCMark,
+close to KGW, and near Gumbel-max at less than half its KL. \emph{Right:} more
+columns at $\beta=0.2$ keep detection between 86\% and 93\%, with overlapping
+intervals.}
+\label{fig:tradeoff}
+\end{figure}
+
+The second step is where our implementation departs from the report, whose
+Algorithm~A.1 alternates Sinkhorn updates~\cite{cuturi} for \eqref{eq:softmax2} at
+the current $\lambda$ with a multiplicative correction of $\lambda$, up to an
+iteration limit. We first implemented it with a limit of 200 iterations and found
+that it leaves the budget unverified: at $\beta=0.4$, 23 of 12{,}751 positions
+exceeded the budget, by up to 0.03 nats, and 3{,}074 ended below it, where a slack
+budget cannot be told from an unfinished iteration. We therefore solve \eqref{eq:ot}
+through its dual. For fixed $(a,\lambda)$ the best
+table is \eqref{eq:softmax2}, and the dual function
+\begin{equation}
+  D(a,\lambda)=\sum_i a_i\rho_i+\lambda\Big[\frac1m\sum_j\ln Z_j+\beta H(P_t)\Big],
+  \qquad Z_j=\sum_i\rho_i\exp\!\big((R_{ij}-a_i)/\lambda\big),
+\end{equation}
+is convex, with the violations of \eqref{eq:star} and of the budget as its gradient.
+We minimize $D$ with L-BFGS, repair the marginals, mix the table toward $\rho$ if it
+still exceeds the budget, and accept it only if its reward is within $10^{-5}$ of
+$D$, which bounds the distance to the optimum; when the linear program without a
+budget already meets it, we use its optimum directly. With this solver no
+position in any run exceeds its budget and the largest gap is $7.6\times10^{-6}$,
+while both solvers give nearly the same curve (Table~\ref{tab:sweep}). At $m=16$ the
+watermark adds 5 to 13~ms per token, on top of 25~ms without it.
+
+Detection operates on text: we decode the generated tokens, tokenize the resulting
+string again, and score it without the prompt, so that the first $L$ tokens only
+supply context and on average 124 of the 128 positions are scored. We report the
+evidence $-\ln p$ and flag a text when it exceeds a threshold calibrated for a 1\%
+false-positive rate (FPR), namely the 99th percentile of the evidence over held-out
+unwatermarked texts (100 unwatermarked responses to calibration prompts and 100
+reference answers, taking the larger of the two percentiles). Each detector has its
+own threshold, fixed before any test text is generated; the appendix repeats the
+results under the theoretical rule $p<0.01$.
+
+\section{Experiments}
+\label{sec:exp}
+
+We use Qwen3.5-9B~\cite{qwen} in BF16 on a single RTX~5090~D, with thinking mode off,
+$T=1$, and no top-$k$ or top-$p$ truncation, and every response has exactly 128 new
+tokens. Prompts are taken from the long-form and finance question-answering tasks of
+WaterBench~\cite{waterbench}, from each of which we draw 20 development, 50
+calibration and 50 test prompts. All results are reported on the 100 test prompts
+with one response per prompt and setting, using the same key and the same sampling
+seeds in every setting, and the defaults are $B=16$ blocks, $m=16$ columns and
+$L=4$. We measure \emph{distortion} as the token-level $\KL(Q_t\|P_t)$ in nats,
+averaged over the positions of a response and then over responses; for scale, the
+entropy of $P_t$ averages 0.96~nats on these prompts. The \emph{detection rate} is
+the share of the 100 responses that are flagged, and all intervals are 95\% Wilson
+intervals.
+
+We first sweep the entropy budget over 13 values from $\beta=0.01$ to $1$
+(Figure~\ref{fig:tradeoff}, left). The budget alone moves the watermark across the
+whole range, with the KL going from 0.009
+to 0.655 and the detection rate from 10\% to 97\%. Up to $\beta\approx0.6$ the KL
+stays close to $\beta$ times the mean entropy (0.098, 0.199 and 0.389 at
+$\beta=0.1$, $0.2$ and $0.4$), as the budget is almost fully used. Beyond that, the
+KL saturates: at $\beta=0.8$ the table without a budget already fits the budget at
+85\% of the positions, and $\beta=1$ reproduces that table. Detection
+saturates earlier, around 97\% from $\beta=0.4$.
+
+We then compare textGrain with the three earlier watermarks. KGW follows the MarkLLM
+implementation~\cite{markllm} (half the vocabulary green,
+one token of context), MCMark follows the authors' code with 16 channels, and
+Gumbel-max uses the same context window as textGrain, each scored by its own
+detector. The $\delta$ of KGW is tuned on 320 development
+prefixes to match the KL of textGrain at $\beta=0.05$, $0.1$ and $0.2$. KGW is slightly ahead (35, 75 and 96\% against 32, 71 and 89\%), at a slightly
+higher KL and with a biased distribution, although the intervals overlap. MCMark lies
+on the textGrain curve (97\% at KL~0.384, against 97\% at 0.389 for $\beta=0.4$). Gumbel-max detects all 100 responses, but at KL~0.945 and with no
+sampling entropy left, whereas textGrain reaches 97\% with 41\% of that KL.
+
+We next vary the number of columns at $\beta=0.2$, from $m=16$ to 128
+(Figure~\ref{fig:tradeoff}, right).
+Detection stays between 86\% and 93\%, and $m=128$ gives the best point of the sweep,
+with 93\% at KL~0.185 against 89\% at 0.199 for $m=16$. Since the intervals overlap,
+we conclude only that more columns do not hurt and may help, at the cost of time: the
+watermark step grows from 13 to 54~ms per token.
+
+\begin{table}[t]
+\caption{Reward ablation: only the reward changes. The Gumbel reward detects 7 to 17
+more responses for $\beta\le0.4$ (bold: $p<0.05$); both saturate from $\beta=0.6$.
+$p$: exact two-sided McNemar test on paired detections.}
+\label{tab:reward}
+\centering
+\small
+\begin{tabular}{@{}c@{\hspace{5mm}}cc@{\hspace{5mm}}cc@{\hspace{5mm}}c@{}}
+\toprule
+ & \multicolumn{2}{c}{Mean token KL} & \multicolumn{2}{c}{Detected (of 100)} & \\
+\cmidrule(r{4mm}){2-3}\cmidrule(r{4mm}){4-5}
+$\beta$ & Gumbel & Uniform & Gumbel & Uniform & $p$ \\
+\midrule
+\tabinput{tables/tab_reward}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Finally, to test whether the Gumbel reward of textGrain matters, we keep everything
+fixed,
+including the keyed uniforms $U_{ij}$, and only replace the standardized Gumbel
+reward by the standardized uniform reward $\sqrt{12}\,(U_{ij}-\tfrac12)$. Since the
+detector reads $U_{ij}$ itself, its statistic and its null distribution remain
+unchanged. Table~\ref{tab:reward} shows that the Gumbel reward wins at small budgets:
+for $\beta\le0.4$ it detects 7 to 17 more responses at almost the same KL
+($p\le0.04$), while from $\beta=0.6$ onward both rewards saturate near 97\%.
+
+We believe the reason is that the detector adds $-\ln(1-U)$ per token and that, for
+$U$ close to 1, $-\ln(-\ln U)\approx-\ln(1-U)$: the Gumbel reward is then almost the
+detector's own score, so that maximizing the reward is close to maximizing the
+expected $S_n$. The uniform reward instead grows linearly in $U$ and gives the top
+percentiles no extra weight, so a small budget is spent less well. With a large
+budget, both tables place the mass on the best blocks and the difference disappears.
+
+\section{Conclusion}
+
+textGrain leverages the entropy budget to make a versatile watermark that is
+competitive at every KL cost, and its Gumbel reward matters most at small budgets.
+Our study is nevertheless small: it covers one model, one key, two tasks, 100 prompts
+per point and 128 tokens per response, without edited or paraphrased text, and its
+thresholds were calibrated on only 200 negative texts, so that the realized
+false-positive rates lie between 0 and 4\% (Table~\ref{tab:rules}). Two
+questions remain open: whether more columns help, given that the gain at $m=128$ is
+within the intervals, and whether the small gap to KGW at equal KL is real.
+
+% Disclosure at the foot of the last page of the main text, set like a footnote.
+\vfill
+{\footnotesize\noindent\rule{0.3\linewidth}{0.4pt}\par\vspace{1pt}
+\noindent\emph{AI assistance.} We used LLMs and coding agents to help write the
+experiment code and to refine this report.\par}
+
+\clearpage
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\clearpage
+\appendix
+
+\section*{\Large Appendix}
+
+\section{Additional numerical results}
+
+All numbers are for full responses of 128 tokens with 100 test prompts per row, where
+``Cal.''\ denotes the calibrated threshold used in the main text and ``$p<0.01$'' the
+theoretical rule from the null distribution of each detector.
+
+\begin{table}[H]
+\caption{Budget sweep with both solvers and both decision rules ($B=16$, $m=16$).
+``Used'' is the share of the total budget $\sum_t\beta H(P_t)$ that the tables
+consume, and the last two columns are the uniform-reward runs of
+Table~\ref{tab:reward}. Figure~\ref{fig:tradeoff} does not draw $\beta=0.65$ and
+$0.85$.}
+\label{tab:sweep}
+\centering
+\small
+\begin{tabular}{@{}l@{\hspace{5mm}}cc@{\hspace{5mm}}cccc@{\hspace{5mm}}cc@{}}
+\toprule
+ & \multicolumn{2}{c}{Algorithm A.1} & \multicolumn{4}{c}{Dual solver (main text)}
+ & \multicolumn{2}{c}{Uniform reward} \\
+\cmidrule(r{4mm}){2-3}\cmidrule(r{4mm}){4-7}\cmidrule{8-9}
+$\beta$ & KL & Cal. & KL & Cal. & $p<0.01$ & Used (\%) & Cal. & $p<0.01$ \\
+\midrule
+\tabinput{tables/tab_sweep}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{Calibrated against theoretical decision rule. ``Threshold'' is the
+calibrated cut on $-\ln p$, whereas the theoretical cut is $-\ln 0.01=4.61$. FPR is
+the false-positive rate in \% on the 100 unwatermarked test responses; for the
+calibrated rule, the number after the slash is the rate on the 100 reference
+answers.}
+\label{tab:rules}
+\centering
+\small
+\begin{tabular}{@{}l@{\hspace{4mm}}cc@{\hspace{5mm}}cc@{\hspace{5mm}}cc@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Detected (of 100)} & \multicolumn{2}{c}{FPR (\%)} \\
+\cmidrule(r{4mm}){4-5}\cmidrule{6-7}
+Watermark & KL & Threshold & Cal. & $p<0.01$ & Cal. & $p<0.01$ \\
+\midrule
+\tabinput{tables/tab_rules}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

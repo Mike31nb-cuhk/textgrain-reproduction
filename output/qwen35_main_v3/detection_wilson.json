@@ -1,0 +1,130 @@
+[
+  {
+    "condition": "control",
+    "hits": 2,
+    "n": 100,
+    "rate": 0.02,
+    "wilson_low": 0.005501967550162523,
+    "wilson_high": 0.07001179072854186
+  },
+  {
+    "condition": "tg_0.01",
+    "hits": 11,
+    "n": 100,
+    "rate": 0.11,
+    "wilson_low": 0.06254196357064666,
+    "wilson_high": 0.18631296503080064
+  },
+  {
+    "condition": "tg_0.025",
+    "hits": 12,
+    "n": 100,
+    "rate": 0.12,
+    "wilson_low": 0.06999406437019591,
+    "wilson_high": 0.19812099426711172
+  },
+  {
+    "condition": "tg_0.05",
+    "hits": 31,
+    "n": 100,
+    "rate": 0.31,
+    "wilson_low": 0.22779697212376243,
+    "wilson_high": 0.40626055719489135
+  },
+  {
+    "condition": "tg_0.1",
+    "hits": 70,
+    "n": 100,
+    "rate": 0.7,
+    "wilson_low": 0.604151453666536,
+    "wilson_high": 0.7810511470506705
+  },
+  {
+    "condition": "tg_0.2",
+    "hits": 89,
+    "n": 100,
+    "rate": 0.89,
+    "wilson_low": 0.8136870349691994,
+    "wilson_high": 0.9374580364293534
+  },
+  {
+    "condition": "tg_0.4",
+    "hits": 97,
+    "n": 100,
+    "rate": 0.97,
+    "wilson_low": 0.9154806357094745,
+    "wilson_high": 0.9897454759759607
+  },
+  {
+    "condition": "kgw_0.05",
+    "hits": 35,
+    "n": 100,
+    "rate": 0.35,
+    "wilson_low": 0.26364248243097743,
+    "wilson_high": 0.44745556703111766
+  },
+  {
+    "condition": "kgw_0.1",
+    "hits": 75,
+    "n": 100,
+    "rate": 0.75,
+    "wilson_low": 0.6569553645193867,
+    "wilson_high": 0.8245478863771215
+  },
+  {
+    "condition": "kgw_0.2",
+    "hits": 96,
+    "n": 100,
+    "rate": 0.96,
+    "wilson_low": 0.9016292856411229,
+    "wilson_high": 0.984336696008452
+  },
+  {
+    "condition": "mcmark",
+    "hits": 97,
+    "n": 100,
+    "rate": 0.97,
+    "wilson_low": 0.9154806357094745,
+    "wilson_high": 0.9897454759759607
+  },
+  {
+    "condition": "gumbel",
+    "hits": 100,
+    "n": 100,
+    "rate": 1.0,
+    "wilson_low": 0.9630065017930163,
+    "wilson_high": 1.0
+  },
+  {
+    "condition": "fixed",
+    "hits": 69,
+    "n": 100,
+    "rate": 0.69,
+    "wilson_low": 0.5937394428051086,
+    "wilson_high": 0.7722030278762375
+  },
+  {
+    "condition": "unregularized",
+    "hits": 97,
+    "n": 100,
+    "rate": 0.97,
+    "wilson_low": 0.9154806357094745,
+    "wilson_high": 0.9897454759759607
+  },
+  {
+    "condition": "mixture",
+    "hits": 37,
+    "n": 100,
+    "rate": 0.37,
+    "wilson_low": 0.2818236053432475,
+    "wilson_high": 0.4677947041905682
+  },
+  {
+    "condition": "soft",
+    "hits": 70,
+    "n": 100,
+    "rate": 0.7,
+    "wilson_low": 0.604151453666536,
+    "wilson_high": 0.7810511470506705
+  }
+]

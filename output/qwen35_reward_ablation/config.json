@@ -1,0 +1,32 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "revision": "main",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "thinking": false,
+  "tokens": 128,
+  "temperature": 1.0,
+  "seed": 20261115,
+  "key": "estr2018-qwen-main-v1",
+  "blocks": 16,
+  "columns": 16,
+  "context_width": 4,
+  "betas": [
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "split": {
+    "development": 20,
+    "calibration": 50,
+    "test": 50
+  },
+  "fpr": 0.01,
+  "bootstrap": 2000,
+  "bank_stride": 16,
+  "diversity_prompts": 10,
+  "diversity_repeats": 5
+}

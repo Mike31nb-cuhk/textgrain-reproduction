@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tg_0.5",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.5
+  },
+  {
+    "id": "tg_0.6",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.6
+  },
+  {
+    "id": "tg_0.8",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.8
+  },
+  {
+    "id": "tg_1",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 1.0
+  }
+]

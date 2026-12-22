@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "new_responses": 300,
+  "new_primary_scores": 600,
+  "reused_responses": 100,
+  "conditions": 4,
+  "over_budget_positions": 0,
+  "max_dual_gap": 4.514530079630097e-06,
+  "max_model_kl_replay_error": 0.0,
+  "replay_positions": 384,
+  "same_prompts_and_sampling_seeds": true,
+  "per_M_calibration_frozen_before_generation": true
+}

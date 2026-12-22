@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "responses": 600,
+  "primary_scores": 1200,
+  "conditions": 6,
+  "max_model_kl_replay_error": 0.0,
+  "max_dual_gap": 1.746365886290402e-06,
+  "over_budget_positions": 0,
+  "common_detector": "s=-log(1-U); original textgrain score and frozen thresholds; no test tuning",
+  "same_sampling_seed_and_prompt_tokens": true
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "uniform_reward_0.1",
+    "kind": "uniform_reward",
+    "family": "textgrain",
+    "value": 0.1
+  },
+  {
+    "id": "uniform_reward_0.2",
+    "kind": "uniform_reward",
+    "family": "textgrain",
+    "value": 0.2
+  },
+  {
+    "id": "uniform_reward_0.4",
+    "kind": "uniform_reward",
+    "family": "textgrain",
+    "value": 0.4
+  },
+  {
+    "id": "uniform_reward_0.6",
+    "kind": "uniform_reward",
+    "family": "textgrain",
+    "value": 0.6
+  },
+  {
+    "id": "uniform_reward_0.8",
+    "kind": "uniform_reward",
+    "family": "textgrain",
+    "value": 0.8
+  },
+  {
+    "id": "uniform_reward_1",
+    "kind": "uniform_reward",
+    "family": "textgrain",
+    "value": 1.0
+  }
+]

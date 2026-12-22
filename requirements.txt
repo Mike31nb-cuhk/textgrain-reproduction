@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+pytest
+torch
+transformers
+accelerate
+huggingface-hub
+rouge-score

@@ -1,0 +1,14 @@
+{
+  "longform": {
+    "commit": "8f3d779d66518a7b90ce1aad1fabaeb13cfca548",
+    "url": "https://raw.githubusercontent.com/THU-KEG/WaterBench/8f3d779d66518a7b90ce1aad1fabaeb13cfca548/data/WaterBench/2-1_longform_qa.jsonl",
+    "sha256": "83811e26d5a8e2a9eea49822aa41de7de9ef6f856b83d26ec5838537e7ca3f8a",
+    "template": "You are a helpful assistant, please answer the following question within 300 words:\n{context}\n{input}"
+  },
+  "finance": {
+    "commit": "8f3d779d66518a7b90ce1aad1fabaeb13cfca548",
+    "url": "https://raw.githubusercontent.com/THU-KEG/WaterBench/8f3d779d66518a7b90ce1aad1fabaeb13cfca548/data/WaterBench/2-2_finance_qa.jsonl",
+    "sha256": "343d457b48f2db0280fefdba0610391d69184ff3c86f48eda9ea52a1783bee60",
+    "template": "You are a helpful assistant, please answer the following question with financial knowledge within 300 words:\n{context}\n{input}"
+  }
+}

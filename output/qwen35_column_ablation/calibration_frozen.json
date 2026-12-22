@@ -1,0 +1,77 @@
+{
+  "values": {
+    "64": {
+      "textgrain": 5.2695257977695595,
+      "kgw": 4.7869333830657705,
+      "mcmark": 4.436025897144841,
+      "gumbel": 5.0563848569955265
+    },
+    "0": {
+      "textgrain": 4.225327306253719,
+      "kgw": 4.322695437801591,
+      "mcmark": 3.762489203231063,
+      "gumbel": 5.098889222320339
+    }
+  },
+  "by_condition": {
+    "columns_32_beta_0.2": {
+      "0": {
+        "textgrain": 4.7745304689032695
+      },
+      "64": {
+        "textgrain": 3.6653518097135307
+      }
+    },
+    "columns_64_beta_0.2": {
+      "0": {
+        "textgrain": 4.776834738399538
+      },
+      "64": {
+        "textgrain": 4.094764269327481
+      }
+    },
+    "columns_128_beta_0.2": {
+      "0": {
+        "textgrain": 3.641531088839671
+      },
+      "64": {
+        "textgrain": 4.262452217152909
+      }
+    }
+  },
+  "by_columns": {
+    "32": {
+      "0": {
+        "textgrain": 4.7745304689032695
+      },
+      "64": {
+        "textgrain": 3.6653518097135307
+      }
+    },
+    "64": {
+      "0": {
+        "textgrain": 4.776834738399538
+      },
+      "64": {
+        "textgrain": 4.094764269327481
+      }
+    },
+    "128": {
+      "0": {
+        "textgrain": 3.641531088839671
+      },
+      "64": {
+        "textgrain": 4.262452217152909
+      }
+    },
+    "16": {
+      "0": {
+        "textgrain": 4.225327306253719
+      },
+      "64": {
+        "textgrain": 5.2695257977695595
+      }
+    }
+  },
+  "rule": "Each M calibrated separately. values is legacy fallback only; by_condition is authoritative for new conditions."
+}

@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "responses": 1500,
+  "primary_scores": 3000,
+  "conditions": 15,
+  "model_kl_replays": 1920,
+  "max_model_kl_replay_error": 0.0,
+  "max_reward_dual_gap": 7.62424610628587e-06,
+  "max_marginal_error": 1.1348540753971486e-13,
+  "over_budget_positions": 0,
+  "beta1_vs_no_budget": {
+    "identical_token_sequences": 100,
+    "different_ids": [],
+    "max_position_kl_difference": 0.0
+  },
+  "failures_retained": [
+    {
+      "id": "longform_20",
+      "condition": {
+        "id": "budget_ot_0.2",
+        "kind": "budget_ot",
+        "family": "textgrain",
+        "value": 0.2
+      },
+      "split": "test",
+      "repeat": 0,
+      "error": "ArithmeticError('Uncertified KL-constrained OT: gap=1.6011620813938254e-05, budget=2.374186766814759e-05')"
+    },
+    {
+      "id": "longform_68",
+      "condition": {
+        "id": "budget_ot_0.3",
+        "kind": "budget_ot",
+        "family": "textgrain",
+        "value": 0.3
+      },
+      "split": "test",
+      "repeat": 0,
+      "error": "ArithmeticError('Uncertified KL-constrained OT: gap=3.210402579223448e-05, budget=0.0011816757353877044')"
+    },
+    {
+      "id": "longform_175",
+      "condition": {
+        "id": "budget_ot_0.7",
+        "kind": "budget_ot",
+        "family": "textgrain",
+        "value": 0.7
+      },
+      "split": "test",
+      "repeat": 0,
+      "error": "ArithmeticError('Uncertified KL-constrained OT: gap=1.2600966302400707e-05, budget=0.902092903609751')"
+    }
+  ]
+}

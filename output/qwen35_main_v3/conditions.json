@@ -1,0 +1,96 @@
+[
+  {
+    "id": "control",
+    "kind": "control",
+    "family": "textgrain",
+    "value": 0.0
+  },
+  {
+    "id": "tg_0.01",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.01
+  },
+  {
+    "id": "tg_0.025",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.025
+  },
+  {
+    "id": "tg_0.05",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.05
+  },
+  {
+    "id": "tg_0.1",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.1
+  },
+  {
+    "id": "tg_0.2",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.2
+  },
+  {
+    "id": "tg_0.4",
+    "kind": "textgrain",
+    "family": "textgrain",
+    "value": 0.4
+  },
+  {
+    "id": "kgw_0.05",
+    "kind": "kgw",
+    "family": "kgw",
+    "value": 1.0425567626953125
+  },
+  {
+    "id": "kgw_0.1",
+    "kind": "kgw",
+    "family": "kgw",
+    "value": 1.4895172119140625
+  },
+  {
+    "id": "kgw_0.2",
+    "kind": "kgw",
+    "family": "kgw",
+    "value": 2.1714019775390625
+  },
+  {
+    "id": "mcmark",
+    "kind": "mcmark",
+    "family": "mcmark"
+  },
+  {
+    "id": "gumbel",
+    "kind": "gumbel",
+    "family": "gumbel"
+  },
+  {
+    "id": "fixed",
+    "kind": "fixed",
+    "family": "textgrain",
+    "value": 1.2948837280273438
+  },
+  {
+    "id": "unregularized",
+    "kind": "unregularized",
+    "family": "textgrain",
+    "value": 0
+  },
+  {
+    "id": "mixture",
+    "kind": "mixture",
+    "family": "textgrain",
+    "value": 0.371246337890625
+  },
+  {
+    "id": "soft",
+    "kind": "soft",
+    "family": "textgrain",
+    "value": 0.6474609375
+  }
+]

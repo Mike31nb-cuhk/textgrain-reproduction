@@ -1,0 +1,5252 @@
+[
+  {
+    "condition": "control",
+    "kind": "control",
+    "beta": 0.0,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "hits": 2,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generation_ms_per_token": 24.859782512814945,
+    "generation_ci": [
+      23.93042269448901,
+      25.671889369077036
+    ],
+    "watermark_transform_ms_per_token": 0.06888487934816112,
+    "transform_ci": [
+      0.06594830628677073,
+      0.07165194939619823
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "beta": 0.0,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "hits": 1,
+    "tpr": 0.01,
+    "tpr_wilson": [
+      0.0017674320641407164,
+      0.05448619617870333
+    ],
+    "generation_ms_per_token": 24.859782512814945,
+    "generation_ci": [
+      23.93042269448901,
+      25.671889369077036
+    ],
+    "watermark_transform_ms_per_token": 0.06888487934816112,
+    "transform_ci": [
+      0.06594830628677073,
+      0.07165194939619823
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "beta": 0.0,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "hits": 1,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generation_ms_per_token": 27.485661716252707,
+    "generation_ci": [
+      27.341862512743603,
+      27.63716749049712
+    ],
+    "watermark_transform_ms_per_token": 0.07551586001227406,
+    "transform_ci": [
+      0.0721550026640898,
+      0.07887870258508656
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "beta": 0.0,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "hits": 1,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generation_ms_per_token": 27.485661716252707,
+    "generation_ci": [
+      27.341862512743603,
+      27.63716749049712
+    ],
+    "watermark_transform_ms_per_token": 0.07551586001227406,
+    "transform_ci": [
+      0.0721550026640898,
+      0.07887870258508656
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "beta": 0.0,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "hits": 1,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generation_ms_per_token": 22.233903309377183,
+    "generation_ci": [
+      20.892888808174575,
+      23.519433418597714
+    ],
+    "watermark_transform_ms_per_token": 0.06225389868404818,
+    "transform_ci": [
+      0.05851255137042699,
+      0.06606340095839869
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "control",
+    "kind": "control",
+    "beta": 0.0,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.0,
+    "kl_ci": [
+      0.0,
+      0.0
+    ],
+    "hits": 0,
+    "tpr": 0.0,
+    "tpr_wilson": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generation_ms_per_token": 22.233903309377183,
+    "generation_ci": [
+      20.892888808174575,
+      23.519433418597714
+    ],
+    "watermark_transform_ms_per_token": 0.06225389868404818,
+    "transform_ci": [
+      0.05851255137042699,
+      0.06606340095839869
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "beta": 0.01,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.009458847056147284,
+    "kl_ci": [
+      0.009037667433042105,
+      0.009898654665051188
+    ],
+    "hits": 11,
+    "tpr": 0.11,
+    "tpr_wilson": [
+      0.06254196357064666,
+      0.18631296503080064
+    ],
+    "generation_ms_per_token": 23.06862657819238,
+    "generation_ci": [
+      22.954513120621982,
+      23.191062606023138
+    ],
+    "watermark_transform_ms_per_token": 4.9250734558359,
+    "transform_ci": [
+      4.88641131282418,
+      4.965942404411095
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.009983980960293794,
+    "budget_positions": 12761,
+    "nonconverged": 39,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "beta": 0.01,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.009458847056147284,
+    "kl_ci": [
+      0.009037667433042105,
+      0.009898654665051188
+    ],
+    "hits": 0,
+    "tpr": 0.0,
+    "tpr_wilson": [
+      0.0,
+      0.036993498206983715
+    ],
+    "generation_ms_per_token": 23.06862657819238,
+    "generation_ci": [
+      22.954513120621982,
+      23.191062606023138
+    ],
+    "watermark_transform_ms_per_token": 4.9250734558359,
+    "transform_ci": [
+      4.88641131282418,
+      4.965942404411095
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.009983980960293794,
+    "budget_positions": 12761,
+    "nonconverged": 39,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "beta": 0.01,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.010381849388398267,
+    "kl_ci": [
+      0.009861328134366838,
+      0.010916443319021963
+    ],
+    "hits": 6,
+    "tpr": 0.12,
+    "tpr_wilson": [
+      0.056176001509323906,
+      0.23804817383202598
+    ],
+    "generation_ms_per_token": 22.94621378905731,
+    "generation_ci": [
+      22.826302488610224,
+      23.07298947130164
+    ],
+    "watermark_transform_ms_per_token": 4.87493199260598,
+    "transform_ci": [
+      4.834285654847292,
+      4.918932683015726
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.009990049816498406,
+    "budget_positions": 6388,
+    "nonconverged": 14,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "beta": 0.01,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.010381849388398267,
+    "kl_ci": [
+      0.009861328134366838,
+      0.010916443319021963
+    ],
+    "hits": 0,
+    "tpr": 0.0,
+    "tpr_wilson": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generation_ms_per_token": 22.94621378905731,
+    "generation_ci": [
+      22.826302488610224,
+      23.07298947130164
+    ],
+    "watermark_transform_ms_per_token": 4.87493199260598,
+    "transform_ci": [
+      4.834285654847292,
+      4.918932683015726
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.009990049816498406,
+    "budget_positions": 6388,
+    "nonconverged": 14,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "beta": 0.01,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.0085358447238963,
+    "kl_ci": [
+      0.007902447125859238,
+      0.00912896790604914
+    ],
+    "hits": 5,
+    "tpr": 0.1,
+    "tpr_wilson": [
+      0.043475764931891384,
+      0.2136023143747927
+    ],
+    "generation_ms_per_token": 23.19103936732745,
+    "generation_ci": [
+      23.02418021825929,
+      23.378478843663743
+    ],
+    "watermark_transform_ms_per_token": 4.97521491906582,
+    "transform_ci": [
+      4.917435907029983,
+      5.04359439595919
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.009977897819946223,
+    "budget_positions": 6373,
+    "nonconverged": 25,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.01",
+    "kind": "textgrain",
+    "beta": 0.01,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.0085358447238963,
+    "kl_ci": [
+      0.007902447125859238,
+      0.00912896790604914
+    ],
+    "hits": 0,
+    "tpr": 0.0,
+    "tpr_wilson": [
+      0.0,
+      0.07134759913335506
+    ],
+    "generation_ms_per_token": 23.19103936732745,
+    "generation_ci": [
+      23.02418021825929,
+      23.378478843663743
+    ],
+    "watermark_transform_ms_per_token": 4.97521491906582,
+    "transform_ci": [
+      4.917435907029983,
+      5.04359439595919
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.009977897819946223,
+    "budget_positions": 6373,
+    "nonconverged": 25,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "beta": 0.025,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.0237003904085603,
+    "kl_ci": [
+      0.022572300930911785,
+      0.02487167894814533
+    ],
+    "hits": 12,
+    "tpr": 0.12,
+    "tpr_wilson": [
+      0.06999406437019591,
+      0.19812099426711172
+    ],
+    "generation_ms_per_token": 23.46312270102544,
+    "generation_ci": [
+      23.311953516053507,
+      23.62385079808837
+    ],
+    "watermark_transform_ms_per_token": 5.107441554223442,
+    "transform_ci": [
+      5.061099590786654,
+      5.155520028589564
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.024939454185724474,
+    "budget_positions": 12776,
+    "nonconverged": 56,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "beta": 0.025,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.0237003904085603,
+    "kl_ci": [
+      0.022572300930911785,
+      0.02487167894814533
+    ],
+    "hits": 2,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.005501967550162523,
+      0.07001179072854186
+    ],
+    "generation_ms_per_token": 23.46312270102544,
+    "generation_ci": [
+      23.311953516053507,
+      23.62385079808837
+    ],
+    "watermark_transform_ms_per_token": 5.107441554223442,
+    "transform_ci": [
+      5.061099590786654,
+      5.155520028589564
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.024939454185724474,
+    "budget_positions": 12776,
+    "nonconverged": 56,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "beta": 0.025,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.026650316501749614,
+    "kl_ci": [
+      0.0251584649546526,
+      0.028205804622504153
+    ],
+    "hits": 6,
+    "tpr": 0.12,
+    "tpr_wilson": [
+      0.056176001509323906,
+      0.23804817383202598
+    ],
+    "generation_ms_per_token": 23.679596173137725,
+    "generation_ci": [
+      23.431274400095333,
+      23.947391489470135
+    ],
+    "watermark_transform_ms_per_token": 5.136445767520854,
+    "transform_ci": [
+      5.061194142574493,
+      5.216619321234589
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.024963248236357632,
+    "budget_positions": 6394,
+    "nonconverged": 21,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "beta": 0.025,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.026650316501749614,
+    "kl_ci": [
+      0.0251584649546526,
+      0.028205804622504153
+    ],
+    "hits": 1,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generation_ms_per_token": 23.679596173137725,
+    "generation_ci": [
+      23.431274400095333,
+      23.947391489470135
+    ],
+    "watermark_transform_ms_per_token": 5.136445767520854,
+    "transform_ci": [
+      5.061194142574493,
+      5.216619321234589
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.024963248236357632,
+    "budget_positions": 6394,
+    "nonconverged": 21,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "beta": 0.025,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.02075046431537098,
+    "kl_ci": [
+      0.01940539237518625,
+      0.02209818134908505
+    ],
+    "hits": 6,
+    "tpr": 0.12,
+    "tpr_wilson": [
+      0.056176001509323906,
+      0.23804817383202598
+    ],
+    "generation_ms_per_token": 23.246649228913157,
+    "generation_ci": [
+      23.07854523435043,
+      23.43203460147413
+    ],
+    "watermark_transform_ms_per_token": 5.07843734092603,
+    "transform_ci": [
+      5.025015209195999,
+      5.139058508439405
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.024915615395416042,
+    "budget_positions": 6382,
+    "nonconverged": 35,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.025",
+    "kind": "textgrain",
+    "beta": 0.025,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.02075046431537098,
+    "kl_ci": [
+      0.01940539237518625,
+      0.02209818134908505
+    ],
+    "hits": 1,
+    "tpr": 0.02,
+    "tpr_wilson": [
+      0.003539259271646375,
+      0.1049544358963745
+    ],
+    "generation_ms_per_token": 23.246649228913157,
+    "generation_ci": [
+      23.07854523435043,
+      23.43203460147413
+    ],
+    "watermark_transform_ms_per_token": 5.07843734092603,
+    "transform_ci": [
+      5.025015209195999,
+      5.139058508439405
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.024915615395416042,
+    "budget_positions": 6382,
+    "nonconverged": 35,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "beta": 0.05,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.046908196273688134,
+    "kl_ci": [
+      0.044893029076833194,
+      0.04911622211367083
+    ],
+    "hits": 31,
+    "tpr": 0.31,
+    "tpr_wilson": [
+      0.22779697212376243,
+      0.40626055719489135
+    ],
+    "generation_ms_per_token": 23.657898158210173,
+    "generation_ci": [
+      23.51404608900731,
+      23.807789091615632
+    ],
+    "watermark_transform_ms_per_token": 5.284412951108379,
+    "transform_ci": [
+      5.231593643610012,
+      5.33971959309261
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.04983715027548612,
+    "budget_positions": 12758,
+    "nonconverged": 80,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "beta": 0.05,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.046908196273688134,
+    "kl_ci": [
+      0.044893029076833194,
+      0.04911622211367083
+    ],
+    "hits": 8,
+    "tpr": 0.08,
+    "tpr_wilson": [
+      0.04109346148438136,
+      0.14998107700948496
+    ],
+    "generation_ms_per_token": 23.657898158210173,
+    "generation_ci": [
+      23.51404608900731,
+      23.807789091615632
+    ],
+    "watermark_transform_ms_per_token": 5.284412951108379,
+    "transform_ci": [
+      5.231593643610012,
+      5.33971959309261
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.04983715027548612,
+    "budget_positions": 12758,
+    "nonconverged": 80,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "beta": 0.05,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.05222133230569806,
+    "kl_ci": [
+      0.04975047321694951,
+      0.054720985911585286
+    ],
+    "hits": 19,
+    "tpr": 0.38,
+    "tpr_wilson": [
+      0.2586278931019388,
+      0.5184955306900664
+    ],
+    "generation_ms_per_token": 23.393862441414512,
+    "generation_ci": [
+      23.19888429600138,
+      23.62047347756487
+    ],
+    "watermark_transform_ms_per_token": 5.179301680998378,
+    "transform_ci": [
+      5.1086632662923535,
+      5.256457161819355
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.04989066421598691,
+    "budget_positions": 6384,
+    "nonconverged": 29,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "beta": 0.05,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.05222133230569806,
+    "kl_ci": [
+      0.04975047321694951,
+      0.054720985911585286
+    ],
+    "hits": 6,
+    "tpr": 0.12,
+    "tpr_wilson": [
+      0.056176001509323906,
+      0.23804817383202598
+    ],
+    "generation_ms_per_token": 23.393862441414512,
+    "generation_ci": [
+      23.19888429600138,
+      23.62047347756487
+    ],
+    "watermark_transform_ms_per_token": 5.179301680998378,
+    "transform_ci": [
+      5.1086632662923535,
+      5.256457161819355
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.04989066421598691,
+    "budget_positions": 6384,
+    "nonconverged": 29,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "beta": 0.05,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.041595060241678194,
+    "kl_ci": [
+      0.03866207789089326,
+      0.04452250802671478
+    ],
+    "hits": 12,
+    "tpr": 0.24,
+    "tpr_wilson": [
+      0.14297391396991932,
+      0.3741268375794252
+    ],
+    "generation_ms_per_token": 23.921933875005834,
+    "generation_ci": [
+      23.754827118598314,
+      24.0898648669276
+    ],
+    "watermark_transform_ms_per_token": 5.38952422121838,
+    "transform_ci": [
+      5.322117817740889,
+      5.455776442724812
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.04978355237837956,
+    "budget_positions": 6374,
+    "nonconverged": 51,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.05",
+    "kind": "textgrain",
+    "beta": 0.05,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.041595060241678194,
+    "kl_ci": [
+      0.03866207789089326,
+      0.04452250802671478
+    ],
+    "hits": 2,
+    "tpr": 0.04,
+    "tpr_wilson": [
+      0.011038884327620152,
+      0.1346009068750665
+    ],
+    "generation_ms_per_token": 23.921933875005834,
+    "generation_ci": [
+      23.754827118598314,
+      24.0898648669276
+    ],
+    "watermark_transform_ms_per_token": 5.38952422121838,
+    "transform_ci": [
+      5.322117817740889,
+      5.455776442724812
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.04978355237837956,
+    "budget_positions": 6374,
+    "nonconverged": 51,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "beta": 0.1,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.09772956953580786,
+    "kl_ci": [
+      0.09354415551543876,
+      0.1023268509813533
+    ],
+    "hits": 70,
+    "tpr": 0.7,
+    "tpr_wilson": [
+      0.604151453666536,
+      0.7810511470506705
+    ],
+    "generation_ms_per_token": 24.363166917653416,
+    "generation_ci": [
+      24.210780954854727,
+      24.512332912408112
+    ],
+    "watermark_transform_ms_per_token": 5.925306687394141,
+    "transform_ci": [
+      5.853049001218864,
+      5.993806252387259
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.09938103150450424,
+    "budget_positions": 12774,
+    "nonconverged": 164,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "beta": 0.1,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.09772956953580786,
+    "kl_ci": [
+      0.09354415551543876,
+      0.1023268509813533
+    ],
+    "hits": 28,
+    "tpr": 0.28,
+    "tpr_wilson": [
+      0.20139685211186398,
+      0.37488028709920884
+    ],
+    "generation_ms_per_token": 24.363166917653416,
+    "generation_ci": [
+      24.210780954854727,
+      24.512332912408112
+    ],
+    "watermark_transform_ms_per_token": 5.925306687394141,
+    "transform_ci": [
+      5.853049001218864,
+      5.993806252387259
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.09938103150450424,
+    "budget_positions": 12774,
+    "nonconverged": 164,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "beta": 0.1,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.10635862467802093,
+    "kl_ci": [
+      0.10008469191475762,
+      0.11291904453635543
+    ],
+    "hits": 37,
+    "tpr": 0.74,
+    "tpr_wilson": [
+      0.6044684273515156,
+      0.841284725064474
+    ],
+    "generation_ms_per_token": 24.27406698249797,
+    "generation_ci": [
+      24.024142164816,
+      24.527574183252113
+    ],
+    "watermark_transform_ms_per_token": 5.7947109421706955,
+    "transform_ci": [
+      5.693654904994617,
+      5.902469540649406
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.0995202217676701,
+    "budget_positions": 6390,
+    "nonconverged": 63,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "beta": 0.1,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.10635862467802093,
+    "kl_ci": [
+      0.10008469191475762,
+      0.11291904453635543
+    ],
+    "hits": 18,
+    "tpr": 0.36,
+    "tpr_wilson": [
+      0.24138749651847016,
+      0.49858983123886924
+    ],
+    "generation_ms_per_token": 24.27406698249797,
+    "generation_ci": [
+      24.024142164816,
+      24.527574183252113
+    ],
+    "watermark_transform_ms_per_token": 5.7947109421706955,
+    "transform_ci": [
+      5.693654904994617,
+      5.902469540649406
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.0995202217676701,
+    "budget_positions": 6390,
+    "nonconverged": 63,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "beta": 0.1,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.08910051439359473,
+    "kl_ci": [
+      0.08373823156539006,
+      0.09474932131141713
+    ],
+    "hits": 33,
+    "tpr": 0.66,
+    "tpr_wilson": [
+      0.52153826050233,
+      0.7756305077749965
+    ],
+    "generation_ms_per_token": 24.45226685280886,
+    "generation_ci": [
+      24.296312542933663,
+      24.628544358275633
+    ],
+    "watermark_transform_ms_per_token": 6.055902432617586,
+    "transform_ci": [
+      5.969473301300582,
+      6.147150418943113
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.09924171042342186,
+    "budget_positions": 6384,
+    "nonconverged": 101,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.1",
+    "kind": "textgrain",
+    "beta": 0.1,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.08910051439359473,
+    "kl_ci": [
+      0.08373823156539006,
+      0.09474932131141713
+    ],
+    "hits": 10,
+    "tpr": 0.2,
+    "tpr_wilson": [
+      0.11243750015776291,
+      0.3303710593222502
+    ],
+    "generation_ms_per_token": 24.45226685280886,
+    "generation_ci": [
+      24.296312542933663,
+      24.628544358275633
+    ],
+    "watermark_transform_ms_per_token": 6.055902432617586,
+    "transform_ci": [
+      5.969473301300582,
+      6.147150418943113
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.09924171042342186,
+    "budget_positions": 6384,
+    "nonconverged": 101,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "beta": 0.2,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.19926885049463255,
+    "kl_ci": [
+      0.1900841121254512,
+      0.20851615042424873
+    ],
+    "hits": 89,
+    "tpr": 0.89,
+    "tpr_wilson": [
+      0.8136870349691994,
+      0.9374580364293534
+    ],
+    "generation_ms_per_token": 26.962322641643368,
+    "generation_ci": [
+      26.68815253750529,
+      27.247752999883744
+    ],
+    "watermark_transform_ms_per_token": 8.628520400369553,
+    "transform_ci": [
+      8.396636700295517,
+      8.885951771307333
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.1964948790451855,
+    "budget_positions": 12766,
+    "nonconverged": 872,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "beta": 0.2,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.19926885049463255,
+    "kl_ci": [
+      0.1900841121254512,
+      0.20851615042424873
+    ],
+    "hits": 46,
+    "tpr": 0.46,
+    "tpr_wilson": [
+      0.3656080830902435,
+      0.5573513967663152
+    ],
+    "generation_ms_per_token": 26.962322641643368,
+    "generation_ci": [
+      26.68815253750529,
+      27.247752999883744
+    ],
+    "watermark_transform_ms_per_token": 8.628520400369553,
+    "transform_ci": [
+      8.396636700295517,
+      8.885951771307333
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.1964948790451855,
+    "budget_positions": 12766,
+    "nonconverged": 872,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "beta": 0.2,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.22216839102705907,
+    "kl_ci": [
+      0.21064917666318336,
+      0.2339665693904904
+    ],
+    "hits": 48,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.8653990931249335,
+      0.9889611156723798
+    ],
+    "generation_ms_per_token": 26.43465224265583,
+    "generation_ci": [
+      26.175022508215022,
+      26.696222479404526
+    ],
+    "watermark_transform_ms_per_token": 7.9896064908712106,
+    "transform_ci": [
+      7.776517773077728,
+      8.213149083412247
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.19731371576652917,
+    "budget_positions": 6381,
+    "nonconverged": 312,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "beta": 0.2,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.22216839102705907,
+    "kl_ci": [
+      0.21064917666318336,
+      0.2339665693904904
+    ],
+    "hits": 28,
+    "tpr": 0.56,
+    "tpr_wilson": [
+      0.4230602802165722,
+      0.6883780078874253
+    ],
+    "generation_ms_per_token": 26.43465224265583,
+    "generation_ci": [
+      26.175022508215022,
+      26.696222479404526
+    ],
+    "watermark_transform_ms_per_token": 7.9896064908712106,
+    "transform_ci": [
+      7.776517773077728,
+      8.213149083412247
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.19731371576652917,
+    "budget_positions": 6381,
+    "nonconverged": 312,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "beta": 0.2,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.17636930996220607,
+    "kl_ci": [
+      0.1658150050608528,
+      0.187356532369917
+    ],
+    "hits": 41,
+    "tpr": 0.82,
+    "tpr_wilson": [
+      0.6920394632569961,
+      0.9022980732976565
+    ],
+    "generation_ms_per_token": 27.489993040630907,
+    "generation_ci": [
+      27.039355943551868,
+      28.000738553205224
+    ],
+    "watermark_transform_ms_per_token": 9.267434309867895,
+    "transform_ci": [
+      8.92145505868342,
+      9.663724145198785
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.1956765552990784,
+    "budget_positions": 6385,
+    "nonconverged": 560,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.2",
+    "kind": "textgrain",
+    "beta": 0.2,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.17636930996220607,
+    "kl_ci": [
+      0.1658150050608528,
+      0.187356532369917
+    ],
+    "hits": 18,
+    "tpr": 0.36,
+    "tpr_wilson": [
+      0.24138749651847016,
+      0.49858983123886924
+    ],
+    "generation_ms_per_token": 27.489993040630907,
+    "generation_ci": [
+      27.039355943551868,
+      28.000738553205224
+    ],
+    "watermark_transform_ms_per_token": 9.267434309867895,
+    "transform_ci": [
+      8.92145505868342,
+      9.663724145198785
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.1956765552990784,
+    "budget_positions": 6385,
+    "nonconverged": 560,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "beta": 0.4,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.3860703574594085,
+    "kl_ci": [
+      0.36697925091815037,
+      0.4061202406028719
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 32.78792912265658,
+    "generation_ci": [
+      32.41867811093368,
+      33.16130355908811
+    ],
+    "watermark_transform_ms_per_token": 15.280945660190355,
+    "transform_ci": [
+      14.907574773753936,
+      15.658016378608608
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.36740570577144266,
+    "budget_positions": 12751,
+    "nonconverged": 3097,
+    "over_requested": 23
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "beta": 0.4,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.3860703574594085,
+    "kl_ci": [
+      0.36697925091815037,
+      0.4061202406028719
+    ],
+    "hits": 70,
+    "tpr": 0.7,
+    "tpr_wilson": [
+      0.604151453666536,
+      0.7810511470506705
+    ],
+    "generation_ms_per_token": 32.78792912265658,
+    "generation_ci": [
+      32.41867811093368,
+      33.16130355908811
+    ],
+    "watermark_transform_ms_per_token": 15.280945660190355,
+    "transform_ci": [
+      14.907574773753936,
+      15.658016378608608
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.36740570577144266,
+    "budget_positions": 12751,
+    "nonconverged": 3097,
+    "over_requested": 23
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "beta": 0.4,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.4374242866582113,
+    "kl_ci": [
+      0.41434093268723643,
+      0.46190354584807125
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 31.621212808918244,
+    "generation_ci": [
+      31.30991144522278,
+      31.95815908685546
+    ],
+    "watermark_transform_ms_per_token": 14.138647250954364,
+    "transform_ci": [
+      13.830535634251135,
+      14.474568874400802
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.37568842230898375,
+    "budget_positions": 6383,
+    "nonconverged": 1258,
+    "over_requested": 12
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "beta": 0.4,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.4374242866582113,
+    "kl_ci": [
+      0.41434093268723643,
+      0.46190354584807125
+    ],
+    "hits": 46,
+    "tpr": 0.92,
+    "tpr_wilson": [
+      0.8116175308165755,
+      0.9684504859114064
+    ],
+    "generation_ms_per_token": 31.621212808918244,
+    "generation_ci": [
+      31.30991144522278,
+      31.95815908685546
+    ],
+    "watermark_transform_ms_per_token": 14.138647250954364,
+    "transform_ci": [
+      13.830535634251135,
+      14.474568874400802
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.37568842230898375,
+    "budget_positions": 6383,
+    "nonconverged": 1258,
+    "over_requested": 12
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "beta": 0.4,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.3347164282606058,
+    "kl_ci": [
+      0.3087393839760018,
+      0.36188113481033585
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 33.95464543639491,
+    "generation_ci": [
+      33.46952014231772,
+      34.45588410812155
+    ],
+    "watermark_transform_ms_per_token": 16.423244069426346,
+    "transform_ci": [
+      15.927750653537487,
+      16.93283103799905
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.35910347906617807,
+    "budget_positions": 6368,
+    "nonconverged": 1839,
+    "over_requested": 11
+  },
+  {
+    "condition": "tg_0.4",
+    "kind": "textgrain",
+    "beta": 0.4,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.3347164282606058,
+    "kl_ci": [
+      0.3087393839760018,
+      0.36188113481033585
+    ],
+    "hits": 24,
+    "tpr": 0.48,
+    "tpr_wilson": [
+      0.3479713528657838,
+      0.6148825510995504
+    ],
+    "generation_ms_per_token": 33.95464543639491,
+    "generation_ci": [
+      33.46952014231772,
+      34.45588410812155
+    ],
+    "watermark_transform_ms_per_token": 16.423244069426346,
+    "transform_ci": [
+      15.927750653537487,
+      16.93283103799905
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.35910347906617807,
+    "budget_positions": 6368,
+    "nonconverged": 1839,
+    "over_requested": 11
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.0519414389440608,
+    "kl_ci": [
+      0.0501586415195077,
+      0.053749208482032414
+    ],
+    "hits": 35,
+    "tpr": 0.35,
+    "tpr_wilson": [
+      0.26364248243097743,
+      0.44745556703111766
+    ],
+    "generation_ms_per_token": 19.316200806249526,
+    "generation_ci": [
+      19.239451727322717,
+      19.404780796616677
+    ],
+    "watermark_transform_ms_per_token": 1.7208777280598042,
+    "transform_ci": [
+      1.7070802479279905,
+      1.736026943162443
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.0519414389440608,
+    "kl_ci": [
+      0.0501586415195077,
+      0.053749208482032414
+    ],
+    "hits": 15,
+    "tpr": 0.15,
+    "tpr_wilson": [
+      0.09305985283656756,
+      0.23283559590832106
+    ],
+    "generation_ms_per_token": 19.316200806249526,
+    "generation_ci": [
+      19.239451727322717,
+      19.404780796616677
+    ],
+    "watermark_transform_ms_per_token": 1.7208777280598042,
+    "transform_ci": [
+      1.7070802479279905,
+      1.736026943162443
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.05617308997335206,
+    "kl_ci": [
+      0.05400445829120547,
+      0.05831240887097862
+    ],
+    "hits": 18,
+    "tpr": 0.36,
+    "tpr_wilson": [
+      0.24138749651847016,
+      0.49858983123886924
+    ],
+    "generation_ms_per_token": 19.382276473118054,
+    "generation_ci": [
+      19.265108869041967,
+      19.52617455758275
+    ],
+    "watermark_transform_ms_per_token": 1.7310627006736468,
+    "transform_ci": [
+      1.7091944917308979,
+      1.7567008917635007
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.05617308997335206,
+    "kl_ci": [
+      0.05400445829120547,
+      0.05831240887097862
+    ],
+    "hits": 7,
+    "tpr": 0.14,
+    "tpr_wilson": [
+      0.06950833427016426,
+      0.2618619371058515
+    ],
+    "generation_ms_per_token": 19.382276473118054,
+    "generation_ci": [
+      19.265108869041967,
+      19.52617455758275
+    ],
+    "watermark_transform_ms_per_token": 1.7310627006736468,
+    "transform_ci": [
+      1.7091944917308979,
+      1.7567008917635007
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.047709787914769534,
+    "kl_ci": [
+      0.0453854449627888,
+      0.05004360147199142
+    ],
+    "hits": 17,
+    "tpr": 0.34,
+    "tpr_wilson": [
+      0.22436949222500358,
+      0.4784617394976701
+    ],
+    "generation_ms_per_token": 19.250125139380998,
+    "generation_ci": [
+      19.16077530104434,
+      19.360262975116143
+    ],
+    "watermark_transform_ms_per_token": 1.7106927554459617,
+    "transform_ci": [
+      1.6962330210680534,
+      1.7268785058938647
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.05",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.047709787914769534,
+    "kl_ci": [
+      0.0453854449627888,
+      0.05004360147199142
+    ],
+    "hits": 8,
+    "tpr": 0.16,
+    "tpr_wilson": [
+      0.08337420678033552,
+      0.2851421606303459
+    ],
+    "generation_ms_per_token": 19.250125139380998,
+    "generation_ci": [
+      19.16077530104434,
+      19.360262975116143
+    ],
+    "watermark_transform_ms_per_token": 1.7106927554459617,
+    "transform_ci": [
+      1.6962330210680534,
+      1.7268785058938647
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.10136146693186772,
+    "kl_ci": [
+      0.09773151850782842,
+      0.10488889334436932
+    ],
+    "hits": 75,
+    "tpr": 0.75,
+    "tpr_wilson": [
+      0.6569553645193867,
+      0.8245478863771215
+    ],
+    "generation_ms_per_token": 18.942533923823248,
+    "generation_ci": [
+      18.896138939205287,
+      18.993296305933796
+    ],
+    "watermark_transform_ms_per_token": 1.694463648451574,
+    "transform_ci": [
+      1.6869628523474773,
+      1.703292903828384
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.10136146693186772,
+    "kl_ci": [
+      0.09773151850782842,
+      0.10488889334436932
+    ],
+    "hits": 36,
+    "tpr": 0.36,
+    "tpr_wilson": [
+      0.2727122040140455,
+      0.45764597548390995
+    ],
+    "generation_ms_per_token": 18.942533923823248,
+    "generation_ci": [
+      18.896138939205287,
+      18.993296305933796
+    ],
+    "watermark_transform_ms_per_token": 1.694463648451574,
+    "transform_ci": [
+      1.6869628523474773,
+      1.703292903828384
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.10957901420525969,
+    "kl_ci": [
+      0.1058442727193365,
+      0.11322545078413308
+    ],
+    "hits": 40,
+    "tpr": 0.8,
+    "tpr_wilson": [
+      0.6696289406777499,
+      0.8875624998422372
+    ],
+    "generation_ms_per_token": 18.89325206436979,
+    "generation_ci": [
+      18.828476820244873,
+      18.968233988079987
+    ],
+    "watermark_transform_ms_per_token": 1.6879891489270449,
+    "transform_ci": [
+      1.6802996641992536,
+      1.6982393111172769
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.10957901420525969,
+    "kl_ci": [
+      0.1058442727193365,
+      0.11322545078413308
+    ],
+    "hits": 22,
+    "tpr": 0.44,
+    "tpr_wilson": [
+      0.31162199211257485,
+      0.5769397197834278
+    ],
+    "generation_ms_per_token": 18.89325206436979,
+    "generation_ci": [
+      18.828476820244873,
+      18.968233988079987
+    ],
+    "watermark_transform_ms_per_token": 1.6879891489270449,
+    "transform_ci": [
+      1.6802996641992536,
+      1.6982393111172769
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.09314391965847575,
+    "kl_ci": [
+      0.08784709866741484,
+      0.09828638843892715
+    ],
+    "hits": 35,
+    "tpr": 0.7,
+    "tpr_wilson": [
+      0.5624964953554699,
+      0.808964464991188
+    ],
+    "generation_ms_per_token": 18.991815783276706,
+    "generation_ci": [
+      18.930854446462547,
+      19.057080357168104
+    ],
+    "watermark_transform_ms_per_token": 1.7009381479761032,
+    "transform_ci": [
+      1.6892303216442315,
+      1.7144966185939552
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.1",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.09314391965847575,
+    "kl_ci": [
+      0.08784709866741484,
+      0.09828638843892715
+    ],
+    "hits": 14,
+    "tpr": 0.28,
+    "tpr_wilson": [
+      0.17474170665911457,
+      0.41665123695956163
+    ],
+    "generation_ms_per_token": 18.991815783276706,
+    "generation_ci": [
+      18.930854446462547,
+      19.057080357168104
+    ],
+    "watermark_transform_ms_per_token": 1.7009381479761032,
+    "transform_ci": [
+      1.6892303216442315,
+      1.7144966185939552
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.20974647548649908,
+    "kl_ci": [
+      0.20319760151576563,
+      0.2165985289214884
+    ],
+    "hits": 96,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.9016292856411229,
+      0.984336696008452
+    ],
+    "generation_ms_per_token": 20.005870744214462,
+    "generation_ci": [
+      19.814034505575933,
+      20.209782066359992
+    ],
+    "watermark_transform_ms_per_token": 1.8509103883172884,
+    "transform_ci": [
+      1.812844375521422,
+      1.8944516579597916
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.20974647548649908,
+    "kl_ci": [
+      0.20319760151576563,
+      0.2165985289214884
+    ],
+    "hits": 65,
+    "tpr": 0.65,
+    "tpr_wilson": [
+      0.5525444329688823,
+      0.7363575175690226
+    ],
+    "generation_ms_per_token": 20.005870744214462,
+    "generation_ci": [
+      19.814034505575933,
+      20.209782066359992
+    ],
+    "watermark_transform_ms_per_token": 1.8509103883172884,
+    "transform_ci": [
+      1.812844375521422,
+      1.8944516579597916
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.22379122519885716,
+    "kl_ci": [
+      0.215729033939583,
+      0.2318740756146267
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 20.193397235620978,
+    "generation_ci": [
+      19.874919280476888,
+      20.509580354482466
+    ],
+    "watermark_transform_ms_per_token": 1.8863541349810475,
+    "transform_ci": [
+      1.8197453046371947,
+      1.9610920446532987
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.22379122519885716,
+    "kl_ci": [
+      0.215729033939583,
+      0.2318740756146267
+    ],
+    "hits": 40,
+    "tpr": 0.8,
+    "tpr_wilson": [
+      0.6696289406777499,
+      0.8875624998422372
+    ],
+    "generation_ms_per_token": 20.193397235620978,
+    "generation_ci": [
+      19.874919280476888,
+      20.509580354482466
+    ],
+    "watermark_transform_ms_per_token": 1.8863541349810475,
+    "transform_ci": [
+      1.8197453046371947,
+      1.9610920446532987
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.19570172577414094,
+    "kl_ci": [
+      0.18610429617643406,
+      0.20646577515244294
+    ],
+    "hits": 46,
+    "tpr": 0.92,
+    "tpr_wilson": [
+      0.8116175308165755,
+      0.9684504859114064
+    ],
+    "generation_ms_per_token": 19.818344252807947,
+    "generation_ci": [
+      19.622851735177164,
+      20.02106762933238
+    ],
+    "watermark_transform_ms_per_token": 1.8154666416535292,
+    "transform_ci": [
+      1.7831129368424854,
+      1.8506381460281887
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "kgw_0.2",
+    "kind": "kgw",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.19570172577414094,
+    "kl_ci": [
+      0.18610429617643406,
+      0.20646577515244294
+    ],
+    "hits": 25,
+    "tpr": 0.5,
+    "tpr_wilson": [
+      0.36644514316828924,
+      0.6335548568317108
+    ],
+    "generation_ms_per_token": 19.818344252807947,
+    "generation_ci": [
+      19.622851735177164,
+      20.02106762933238
+    ],
+    "watermark_transform_ms_per_token": 1.8154666416535292,
+    "transform_ci": [
+      1.7831129368424854,
+      1.8506381460281887
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.38422421570191256,
+    "kl_ci": [
+      0.3650953309101281,
+      0.4052148957486057
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 20.671100675549496,
+    "generation_ci": [
+      20.5788186123346,
+      20.776700458589005
+    ],
+    "watermark_transform_ms_per_token": 1.547177641101598,
+    "transform_ci": [
+      1.5276504235295363,
+      1.5710700191969238
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.38422421570191256,
+    "kl_ci": [
+      0.3650953309101281,
+      0.4052148957486057
+    ],
+    "hits": 79,
+    "tpr": 0.79,
+    "tpr_wilson": [
+      0.700200311659104,
+      0.8583434593808454
+    ],
+    "generation_ms_per_token": 20.671100675549496,
+    "generation_ci": [
+      20.5788186123346,
+      20.776700458589005
+    ],
+    "watermark_transform_ms_per_token": 1.547177641101598,
+    "transform_ci": [
+      1.5276504235295363,
+      1.5710700191969238
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.41241320816641086,
+    "kl_ci": [
+      0.38760355317369904,
+      0.43589757748474206
+    ],
+    "hits": 49,
+    "tpr": 0.98,
+    "tpr_wilson": [
+      0.8950455641036255,
+      0.9964607407283537
+    ],
+    "generation_ms_per_token": 20.71605630968861,
+    "generation_ci": [
+      20.580990156395956,
+      20.871570609153082
+    ],
+    "watermark_transform_ms_per_token": 1.5552369573197211,
+    "transform_ci": [
+      1.5210537112779434,
+      1.595851558541085
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.41241320816641086,
+    "kl_ci": [
+      0.38760355317369904,
+      0.43589757748474206
+    ],
+    "hits": 44,
+    "tpr": 0.88,
+    "tpr_wilson": [
+      0.7619518261679741,
+      0.9438239984906762
+    ],
+    "generation_ms_per_token": 20.71605630968861,
+    "generation_ci": [
+      20.580990156395956,
+      20.871570609153082
+    ],
+    "watermark_transform_ms_per_token": 1.5552369573197211,
+    "transform_ci": [
+      1.5210537112779434,
+      1.595851558541085
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.3560352232374143,
+    "kl_ci": [
+      0.32520348630233925,
+      0.38621875033130665
+    ],
+    "hits": 48,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.8653990931249335,
+      0.9889611156723798
+    ],
+    "generation_ms_per_token": 20.626145041410382,
+    "generation_ci": [
+      20.506583915511044,
+      20.754929876193387
+    ],
+    "watermark_transform_ms_per_token": 1.539118324883475,
+    "transform_ci": [
+      1.5194099638641774,
+      1.5631829608096268
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mcmark",
+    "kind": "mcmark",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.3560352232374143,
+    "kl_ci": [
+      0.32520348630233925,
+      0.38621875033130665
+    ],
+    "hits": 35,
+    "tpr": 0.7,
+    "tpr_wilson": [
+      0.5624964953554699,
+      0.808964464991188
+    ],
+    "generation_ms_per_token": 20.626145041410382,
+    "generation_ci": [
+      20.506583915511044,
+      20.754929876193387
+    ],
+    "watermark_transform_ms_per_token": 1.539118324883475,
+    "transform_ci": [
+      1.5194099638641774,
+      1.5631829608096268
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.9446364569092186,
+    "kl_ci": [
+      0.9006491001036588,
+      0.9910731447697545
+    ],
+    "hits": 100,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.9630065017930163,
+      1.0
+    ],
+    "generation_ms_per_token": 19.63683212663682,
+    "generation_ci": [
+      19.503950947572093,
+      19.768901484275375
+    ],
+    "watermark_transform_ms_per_token": 1.981797962764631,
+    "transform_ci": [
+      1.9513002539242166,
+      2.013066690621997
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.9446364569092186,
+    "kl_ci": [
+      0.9006491001036588,
+      0.9910731447697545
+    ],
+    "hits": 96,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.9016292856411229,
+      0.984336696008452
+    ],
+    "generation_ms_per_token": 19.63683212663682,
+    "generation_ci": [
+      19.503950947572093,
+      19.768901484275375
+    ],
+    "watermark_transform_ms_per_token": 1.981797962764631,
+    "transform_ci": [
+      1.9513002539242166,
+      2.013066690621997
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 1.0171068489935018,
+    "kl_ci": [
+      0.96258525537815,
+      1.0726420183504033
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 19.85892505609172,
+    "generation_ci": [
+      19.67268664456691,
+      20.06005912386354
+    ],
+    "watermark_transform_ms_per_token": 2.029601159838421,
+    "transform_ci": [
+      1.9848234100360855,
+      2.076738594548033
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 1.0171068489935018,
+    "kl_ci": [
+      0.96258525537815,
+      1.0726420183504033
+    ],
+    "hits": 48,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.8653990931249335,
+      0.9889611156723798
+    ],
+    "generation_ms_per_token": 19.85892505609172,
+    "generation_ci": [
+      19.67268664456691,
+      20.06005912386354
+    ],
+    "watermark_transform_ms_per_token": 2.029601159838421,
+    "transform_ci": [
+      1.9848234100360855,
+      2.076738594548033
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.8721660648249352,
+    "kl_ci": [
+      0.8078698588289731,
+      0.9423417721193211
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 19.414739197181916,
+    "generation_ci": [
+      19.255136205647318,
+      19.583589323144963
+    ],
+    "watermark_transform_ms_per_token": 1.9339947656908407,
+    "transform_ci": [
+      1.8992934858193848,
+      1.9721666651910255
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "gumbel",
+    "kind": "gumbel",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.8721660648249352,
+    "kl_ci": [
+      0.8078698588289731,
+      0.9423417721193211
+    ],
+    "hits": 48,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.8653990931249335,
+      0.9889611156723798
+    ],
+    "generation_ms_per_token": 19.414739197181916,
+    "generation_ci": [
+      19.255136205647318,
+      19.583589323144963
+    ],
+    "watermark_transform_ms_per_token": 1.9339947656908407,
+    "transform_ci": [
+      1.8992934858193848,
+      1.9721666651910255
+    ],
+    "generated_fpr": 0.04,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.09389343677429524,
+    "kl_ci": [
+      0.08955890170956408,
+      0.09834954460533564
+    ],
+    "hits": 69,
+    "tpr": 0.69,
+    "tpr_wilson": [
+      0.5937394428051086,
+      0.7722030278762375
+    ],
+    "generation_ms_per_token": 22.199438687099473,
+    "generation_ci": [
+      22.15265911032597,
+      22.251139919734385
+    ],
+    "watermark_transform_ms_per_token": 4.691318088479193,
+    "transform_ci": [
+      4.6684586409251665,
+      4.71122653182249
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.09389343677429524,
+    "kl_ci": [
+      0.08955890170956408,
+      0.09834954460533564
+    ],
+    "hits": 24,
+    "tpr": 0.24,
+    "tpr_wilson": [
+      0.16691325556948947,
+      0.33232336349814207
+    ],
+    "generation_ms_per_token": 22.199438687099473,
+    "generation_ci": [
+      22.15265911032597,
+      22.251139919734385
+    ],
+    "watermark_transform_ms_per_token": 4.691318088479193,
+    "transform_ci": [
+      4.6684586409251665,
+      4.71122653182249
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.10267529632917206,
+    "kl_ci": [
+      0.09739846201067245,
+      0.10771092170273568
+    ],
+    "hits": 38,
+    "tpr": 0.76,
+    "tpr_wilson": [
+      0.6258731624205748,
+      0.8570260860300806
+    ],
+    "generation_ms_per_token": 22.24684104920925,
+    "generation_ci": [
+      22.17960318036603,
+      22.314309507075393
+    ],
+    "watermark_transform_ms_per_token": 4.72221075801599,
+    "transform_ci": [
+      4.696568343126785,
+      4.744393239279077
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.10267529632917206,
+    "kl_ci": [
+      0.09739846201067245,
+      0.10771092170273568
+    ],
+    "hits": 19,
+    "tpr": 0.38,
+    "tpr_wilson": [
+      0.2586278931019388,
+      0.5184955306900664
+    ],
+    "generation_ms_per_token": 22.24684104920925,
+    "generation_ci": [
+      22.17960318036603,
+      22.314309507075393
+    ],
+    "watermark_transform_ms_per_token": 4.72221075801599,
+    "transform_ci": [
+      4.696568343126785,
+      4.744393239279077
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.08511157721941842,
+    "kl_ci": [
+      0.07898783910210948,
+      0.0911914254634137
+    ],
+    "hits": 31,
+    "tpr": 0.62,
+    "tpr_wilson": [
+      0.48150446930993357,
+      0.7413721068980612
+    ],
+    "generation_ms_per_token": 22.152036324989695,
+    "generation_ci": [
+      22.09087761125693,
+      22.215268466826785
+    ],
+    "watermark_transform_ms_per_token": 4.6604254189423955,
+    "transform_ci": [
+      4.625655828763854,
+      4.689744022469313
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "fixed",
+    "kind": "fixed",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.08511157721941842,
+    "kl_ci": [
+      0.07898783910210948,
+      0.0911914254634137
+    ],
+    "hits": 5,
+    "tpr": 0.1,
+    "tpr_wilson": [
+      0.043475764931891384,
+      0.2136023143747927
+    ],
+    "generation_ms_per_token": 22.152036324989695,
+    "generation_ci": [
+      22.09087761125693,
+      22.215268466826785
+    ],
+    "watermark_transform_ms_per_token": 4.6604254189423955,
+    "transform_ci": [
+      4.625655828763854,
+      4.689744022469313
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.6552241668156087,
+    "kl_ci": [
+      0.6308411226610791,
+      0.682409352393249
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 25.255838901323386,
+    "generation_ci": [
+      24.989423413492432,
+      25.523926414371033
+    ],
+    "watermark_transform_ms_per_token": 5.517560794662586,
+    "transform_ci": [
+      5.43349309849998,
+      5.601113236170789
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.6552241668156087,
+    "kl_ci": [
+      0.6308411226610791,
+      0.682409352393249
+    ],
+    "hits": 77,
+    "tpr": 0.77,
+    "tpr_wilson": [
+      0.6784561697712649,
+      0.8415673411969639
+    ],
+    "generation_ms_per_token": 25.255838901323386,
+    "generation_ci": [
+      24.989423413492432,
+      25.523926414371033
+    ],
+    "watermark_transform_ms_per_token": 5.517560794662586,
+    "transform_ci": [
+      5.43349309849998,
+      5.601113236170789
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.718348030850012,
+    "kl_ci": [
+      0.6935528411718868,
+      0.7451147126679464
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 24.407714105773266,
+    "generation_ci": [
+      24.242398759322555,
+      24.61699788195682
+    ],
+    "watermark_transform_ms_per_token": 5.316052040946033,
+    "transform_ci": [
+      5.2636219258207575,
+      5.384893203571835
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.718348030850012,
+    "kl_ci": [
+      0.6935528411718868,
+      0.7451147126679464
+    ],
+    "hits": 42,
+    "tpr": 0.84,
+    "tpr_wilson": [
+      0.7148578393696541,
+      0.9166257932196644
+    ],
+    "generation_ms_per_token": 24.407714105773266,
+    "generation_ci": [
+      24.242398759322555,
+      24.61699788195682
+    ],
+    "watermark_transform_ms_per_token": 5.316052040946033,
+    "transform_ci": [
+      5.2636219258207575,
+      5.384893203571835
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5921003027812053,
+    "kl_ci": [
+      0.5573713183196972,
+      0.6320949098425833
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 26.103963696873507,
+    "generation_ci": [
+      25.736584995491967,
+      26.497738587234608
+    ],
+    "watermark_transform_ms_per_token": 5.719069548379139,
+    "transform_ci": [
+      5.5840512891277285,
+      5.864455527171913
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "unregularized",
+    "kind": "unregularized",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5921003027812053,
+    "kl_ci": [
+      0.5573713183196972,
+      0.6320949098425833
+    ],
+    "hits": 35,
+    "tpr": 0.7,
+    "tpr_wilson": [
+      0.5624964953554699,
+      0.808964464991188
+    ],
+    "generation_ms_per_token": 26.103963696873507,
+    "generation_ci": [
+      25.736584995491967,
+      26.497738587234608
+    ],
+    "watermark_transform_ms_per_token": 5.719069548379139,
+    "transform_ci": [
+      5.5840512891277285,
+      5.864455527171913
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.09148848775398769,
+    "kl_ci": [
+      0.08729748740165733,
+      0.09563937695237452
+    ],
+    "hits": 37,
+    "tpr": 0.37,
+    "tpr_wilson": [
+      0.2818236053432475,
+      0.4677947041905682
+    ],
+    "generation_ms_per_token": 24.50280555156496,
+    "generation_ci": [
+      24.34384031467792,
+      24.682689493148416
+    ],
+    "watermark_transform_ms_per_token": 5.681391673061853,
+    "transform_ci": [
+      5.6273953262241605,
+      5.7416790952076155
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.09148848775398769,
+    "kl_ci": [
+      0.08729748740165733,
+      0.09563937695237452
+    ],
+    "hits": 16,
+    "tpr": 0.16,
+    "tpr_wilson": [
+      0.10095288488804913,
+      0.24420269389269986
+    ],
+    "generation_ms_per_token": 24.50280555156496,
+    "generation_ci": [
+      24.34384031467792,
+      24.682689493148416
+    ],
+    "watermark_transform_ms_per_token": 5.681391673061853,
+    "transform_ci": [
+      5.6273953262241605,
+      5.7416790952076155
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.10134571593363764,
+    "kl_ci": [
+      0.09696343823648718,
+      0.10586867613797232
+    ],
+    "hits": 24,
+    "tpr": 0.48,
+    "tpr_wilson": [
+      0.3479713528657838,
+      0.6148825510995504
+    ],
+    "generation_ms_per_token": 24.459235799847647,
+    "generation_ci": [
+      24.28585558776416,
+      24.680386365565084
+    ],
+    "watermark_transform_ms_per_token": 5.682904384614176,
+    "transform_ci": [
+      5.625723459964888,
+      5.753990502128545
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.10134571593363764,
+    "kl_ci": [
+      0.09696343823648718,
+      0.10586867613797232
+    ],
+    "hits": 12,
+    "tpr": 0.24,
+    "tpr_wilson": [
+      0.14297391396991932,
+      0.3741268375794252
+    ],
+    "generation_ms_per_token": 24.459235799847647,
+    "generation_ci": [
+      24.28585558776416,
+      24.680386365565084
+    ],
+    "watermark_transform_ms_per_token": 5.682904384614176,
+    "transform_ci": [
+      5.625723459964888,
+      5.753990502128545
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.08163125957433774,
+    "kl_ci": [
+      0.07609628961398215,
+      0.08751878003126552
+    ],
+    "hits": 13,
+    "tpr": 0.26,
+    "tpr_wilson": [
+      0.15871527493552606,
+      0.3955315726484844
+    ],
+    "generation_ms_per_token": 24.546375303282275,
+    "generation_ci": [
+      24.289685042958013,
+      24.8199904418384
+    ],
+    "watermark_transform_ms_per_token": 5.67987896150953,
+    "transform_ci": [
+      5.590430640288048,
+      5.775713049329852
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "mixture",
+    "kind": "mixture",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.08163125957433774,
+    "kl_ci": [
+      0.07609628961398215,
+      0.08751878003126552
+    ],
+    "hits": 4,
+    "tpr": 0.08,
+    "tpr_wilson": [
+      0.031549514088593744,
+      0.18838246918342452
+    ],
+    "generation_ms_per_token": 24.546375303282275,
+    "generation_ci": [
+      24.289685042958013,
+      24.8199904418384
+    ],
+    "watermark_transform_ms_per_token": 5.67987896150953,
+    "transform_ci": [
+      5.590430640288048,
+      5.775713049329852
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "beta": null,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.08923683721699777,
+    "kl_ci": [
+      0.08525872067028056,
+      0.09357281896764004
+    ],
+    "hits": 70,
+    "tpr": 0.7,
+    "tpr_wilson": [
+      0.604151453666536,
+      0.7810511470506705
+    ],
+    "generation_ms_per_token": 22.4941230646823,
+    "generation_ci": [
+      22.369986932298588,
+      22.62335618753704
+    ],
+    "watermark_transform_ms_per_token": 4.205398279336805,
+    "transform_ci": [
+      4.17776746678922,
+      4.232925686537584
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "beta": null,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.08923683721699777,
+    "kl_ci": [
+      0.08525872067028056,
+      0.09357281896764004
+    ],
+    "hits": 27,
+    "tpr": 0.27,
+    "tpr_wilson": [
+      0.1926958414957653,
+      0.3643211676794473
+    ],
+    "generation_ms_per_token": 22.4941230646823,
+    "generation_ci": [
+      22.369986932298588,
+      22.62335618753704
+    ],
+    "watermark_transform_ms_per_token": 4.205398279336805,
+    "transform_ci": [
+      4.17776746678922,
+      4.232925686537584
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "beta": null,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.09922683052830371,
+    "kl_ci": [
+      0.09431696908132887,
+      0.10448980113049595
+    ],
+    "hits": 36,
+    "tpr": 0.72,
+    "tpr_wilson": [
+      0.5833487630404384,
+      0.8252582933408854
+    ],
+    "generation_ms_per_token": 22.71138386546454,
+    "generation_ci": [
+      22.520614475189802,
+      22.908888465179245
+    ],
+    "watermark_transform_ms_per_token": 4.23603517960828,
+    "transform_ci": [
+      4.195158985002081,
+      4.2794569504487185
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "beta": null,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.09922683052830371,
+    "kl_ci": [
+      0.09431696908132887,
+      0.10448980113049595
+    ],
+    "hits": 15,
+    "tpr": 0.3,
+    "tpr_wilson": [
+      0.19103553500881199,
+      0.43750350464453014
+    ],
+    "generation_ms_per_token": 22.71138386546454,
+    "generation_ci": [
+      22.520614475189802,
+      22.908888465179245
+    ],
+    "watermark_transform_ms_per_token": 4.23603517960828,
+    "transform_ci": [
+      4.195158985002081,
+      4.2794569504487185
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "beta": null,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.07924684390569185,
+    "kl_ci": [
+      0.07397662109423195,
+      0.08445396078202251
+    ],
+    "hits": 34,
+    "tpr": 0.68,
+    "tpr_wilson": [
+      0.5418970269185632,
+      0.792417837393429
+    ],
+    "generation_ms_per_token": 22.276862263900057,
+    "generation_ci": [
+      22.137813664816974,
+      22.417258403050937
+    ],
+    "watermark_transform_ms_per_token": 4.17476137906533,
+    "transform_ci": [
+      4.140316233945555,
+      4.210032052784754
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "soft",
+    "kind": "soft",
+    "beta": null,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.07924684390569185,
+    "kl_ci": [
+      0.07397662109423195,
+      0.08445396078202251
+    ],
+    "hits": 12,
+    "tpr": 0.24,
+    "tpr_wilson": [
+      0.14297391396991932,
+      0.3741268375794252
+    ],
+    "generation_ms_per_token": 22.276862263900057,
+    "generation_ci": [
+      22.137813664816974,
+      22.417258403050937
+    ],
+    "watermark_transform_ms_per_token": 4.17476137906533,
+    "transform_ci": [
+      4.140316233945555,
+      4.210032052784754
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": null,
+    "budget_positions": 0,
+    "nonconverged": 0,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.5",
+    "kind": "textgrain",
+    "beta": 0.5,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.4840374105191846,
+    "kl_ci": [
+      0.46012278920947164,
+      0.5093903763885064
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 38.67324456874371,
+    "generation_ci": [
+      38.33537694902148,
+      38.99775618970955
+    ],
+    "watermark_transform_ms_per_token": 20.4448285440742,
+    "transform_ci": [
+      20.140495675206353,
+      20.731621067781134
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.43999785848651857,
+    "budget_positions": 12762,
+    "nonconverged": 4442,
+    "over_requested": 212
+  },
+  {
+    "condition": "tg_0.5",
+    "kind": "textgrain",
+    "beta": 0.5,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.4840374105191846,
+    "kl_ci": [
+      0.46012278920947164,
+      0.5093903763885064
+    ],
+    "hits": 73,
+    "tpr": 0.73,
+    "tpr_wilson": [
+      0.6356788323205528,
+      0.8073041585042348
+    ],
+    "generation_ms_per_token": 38.67324456874371,
+    "generation_ci": [
+      38.33537694902148,
+      38.99775618970955
+    ],
+    "watermark_transform_ms_per_token": 20.4448285440742,
+    "transform_ci": [
+      20.140495675206353,
+      20.731621067781134
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.43999785848651857,
+    "budget_positions": 12762,
+    "nonconverged": 4442,
+    "over_requested": 212
+  },
+  {
+    "condition": "tg_0.5",
+    "kind": "textgrain",
+    "beta": 0.5,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5550699770956077,
+    "kl_ci": [
+      0.5248220884772077,
+      0.5858638149804818
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 37.83108624124225,
+    "generation_ci": [
+      37.39069301705882,
+      38.26235423767781
+    ],
+    "watermark_transform_ms_per_token": 19.643415118600842,
+    "transform_ci": [
+      19.267313001816945,
+      20.03068810075837
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.45311373108146347,
+    "budget_positions": 6389,
+    "nonconverged": 1938,
+    "over_requested": 127
+  },
+  {
+    "condition": "tg_0.5",
+    "kind": "textgrain",
+    "beta": 0.5,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5550699770956077,
+    "kl_ci": [
+      0.5248220884772077,
+      0.5858638149804818
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 37.83108624124225,
+    "generation_ci": [
+      37.39069301705882,
+      38.26235423767781
+    ],
+    "watermark_transform_ms_per_token": 19.643415118600842,
+    "transform_ci": [
+      19.267313001816945,
+      20.03068810075837
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.45311373108146347,
+    "budget_positions": 6389,
+    "nonconverged": 1938,
+    "over_requested": 127
+  },
+  {
+    "condition": "tg_0.5",
+    "kind": "textgrain",
+    "beta": 0.5,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.4130048439427616,
+    "kl_ci": [
+      0.38593850436188243,
+      0.43954870400522555
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 39.51540289624518,
+    "generation_ci": [
+      39.143742816992074,
+      39.8847526846796
+    ],
+    "watermark_transform_ms_per_token": 21.246241969547555,
+    "transform_ci": [
+      20.910504026675994,
+      21.575661411373062
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.42684905729255923,
+    "budget_positions": 6373,
+    "nonconverged": 2504,
+    "over_requested": 85
+  },
+  {
+    "condition": "tg_0.5",
+    "kind": "textgrain",
+    "beta": 0.5,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.4130048439427616,
+    "kl_ci": [
+      0.38593850436188243,
+      0.43954870400522555
+    ],
+    "hits": 26,
+    "tpr": 0.52,
+    "tpr_wilson": [
+      0.38511744890044963,
+      0.6520286471342163
+    ],
+    "generation_ms_per_token": 39.51540289624518,
+    "generation_ci": [
+      39.143742816992074,
+      39.8847526846796
+    ],
+    "watermark_transform_ms_per_token": 21.246241969547555,
+    "transform_ci": [
+      20.910504026675994,
+      21.575661411373062
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.42684905729255923,
+    "budget_positions": 6373,
+    "nonconverged": 2504,
+    "over_requested": 85
+  },
+  {
+    "condition": "tg_0.6",
+    "kind": "textgrain",
+    "beta": 0.6,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.5551334709029629,
+    "kl_ci": [
+      0.532266321291208,
+      0.5788528821726745
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 43.95271609907013,
+    "generation_ci": [
+      43.70367748049159,
+      44.192905410516516
+    ],
+    "watermark_transform_ms_per_token": 25.998922275933865,
+    "transform_ci": [
+      25.758531299647387,
+      26.232659876823305
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.5017947196083616,
+    "budget_positions": 12764,
+    "nonconverged": 6779,
+    "over_requested": 644
+  },
+  {
+    "condition": "tg_0.6",
+    "kind": "textgrain",
+    "beta": 0.6,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.5551334709029629,
+    "kl_ci": [
+      0.532266321291208,
+      0.5788528821726745
+    ],
+    "hits": 74,
+    "tpr": 0.74,
+    "tpr_wilson": [
+      0.6462901055081309,
+      0.815953015352517
+    ],
+    "generation_ms_per_token": 43.95271609907013,
+    "generation_ci": [
+      43.70367748049159,
+      44.192905410516516
+    ],
+    "watermark_transform_ms_per_token": 25.998922275933865,
+    "transform_ci": [
+      25.758531299647387,
+      26.232659876823305
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.5017947196083616,
+    "budget_positions": 12764,
+    "nonconverged": 6779,
+    "over_requested": 644
+  },
+  {
+    "condition": "tg_0.6",
+    "kind": "textgrain",
+    "beta": 0.6,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.61242438189972,
+    "kl_ci": [
+      0.5816227661050518,
+      0.6430729232893324
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 43.72089903249844,
+    "generation_ci": [
+      43.368019216164214,
+      44.07413083929049
+    ],
+    "watermark_transform_ms_per_token": 25.74998202764391,
+    "transform_ci": [
+      25.405504013813243,
+      26.096949623765
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5167380935074537,
+    "budget_positions": 6389,
+    "nonconverged": 3261,
+    "over_requested": 361
+  },
+  {
+    "condition": "tg_0.6",
+    "kind": "textgrain",
+    "beta": 0.6,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.61242438189972,
+    "kl_ci": [
+      0.5816227661050518,
+      0.6430729232893324
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 43.72089903249844,
+    "generation_ci": [
+      43.368019216164214,
+      44.07413083929049
+    ],
+    "watermark_transform_ms_per_token": 25.74998202764391,
+    "transform_ci": [
+      25.405504013813243,
+      26.096949623765
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.5167380935074537,
+    "budget_positions": 6389,
+    "nonconverged": 3261,
+    "over_requested": 361
+  },
+  {
+    "condition": "tg_0.6",
+    "kind": "textgrain",
+    "beta": 0.6,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.49784255990620613,
+    "kl_ci": [
+      0.4685243465598715,
+      0.5271441482676016
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 44.184533165641824,
+    "generation_ci": [
+      43.876128750368935,
+      44.47890468680174
+    ],
+    "watermark_transform_ms_per_token": 26.24786252422382,
+    "transform_ci": [
+      25.947511381946185,
+      26.527950357943894
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.4868185288881579,
+    "budget_positions": 6375,
+    "nonconverged": 3518,
+    "over_requested": 283
+  },
+  {
+    "condition": "tg_0.6",
+    "kind": "textgrain",
+    "beta": 0.6,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.49784255990620613,
+    "kl_ci": [
+      0.4685243465598715,
+      0.5271441482676016
+    ],
+    "hits": 27,
+    "tpr": 0.54,
+    "tpr_wilson": [
+      0.4039887139915783,
+      0.6703034780777533
+    ],
+    "generation_ms_per_token": 44.184533165641824,
+    "generation_ci": [
+      43.876128750368935,
+      44.47890468680174
+    ],
+    "watermark_transform_ms_per_token": 26.24786252422382,
+    "transform_ci": [
+      25.947511381946185,
+      26.527950357943894
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.4868185288881579,
+    "budget_positions": 6375,
+    "nonconverged": 3518,
+    "over_requested": 283
+  },
+  {
+    "condition": "tg_0.8",
+    "kind": "textgrain",
+    "beta": 0.8,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.6238157286435794,
+    "kl_ci": [
+      0.5988216453218685,
+      0.6500558582239326
+    ],
+    "hits": 96,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.9016292856411229,
+      0.984336696008452
+    ],
+    "generation_ms_per_token": 52.16102372413957,
+    "generation_ci": [
+      52.03028756072203,
+      52.2852851083143
+    ],
+    "watermark_transform_ms_per_token": 34.088616469230146,
+    "transform_ci": [
+      33.96256375882291,
+      34.20628878657004
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.5661725209402831,
+    "budget_positions": 12752,
+    "nonconverged": 11867,
+    "over_requested": 675
+  },
+  {
+    "condition": "tg_0.8",
+    "kind": "textgrain",
+    "beta": 0.8,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.6238157286435794,
+    "kl_ci": [
+      0.5988216453218685,
+      0.6500558582239326
+    ],
+    "hits": 73,
+    "tpr": 0.73,
+    "tpr_wilson": [
+      0.6356788323205528,
+      0.8073041585042348
+    ],
+    "generation_ms_per_token": 52.16102372413957,
+    "generation_ci": [
+      52.03028756072203,
+      52.2852851083143
+    ],
+    "watermark_transform_ms_per_token": 34.088616469230146,
+    "transform_ci": [
+      33.96256375882291,
+      34.20628878657004
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.5661725209402831,
+    "budget_positions": 12752,
+    "nonconverged": 11867,
+    "over_requested": 675
+  },
+  {
+    "condition": "tg_0.8",
+    "kind": "textgrain",
+    "beta": 0.8,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.6925912172034959,
+    "kl_ci": [
+      0.6644235444930534,
+      0.7223875827023848
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 52.38224619999983,
+    "generation_ci": [
+      52.260810521052406,
+      52.497141276403056
+    ],
+    "watermark_transform_ms_per_token": 34.28294153864954,
+    "transform_ci": [
+      34.1740073168794,
+      34.38827601873243
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.583917702873508,
+    "budget_positions": 6389,
+    "nonconverged": 5992,
+    "over_requested": 305
+  },
+  {
+    "condition": "tg_0.8",
+    "kind": "textgrain",
+    "beta": 0.8,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.6925912172034959,
+    "kl_ci": [
+      0.6644235444930534,
+      0.7223875827023848
+    ],
+    "hits": 43,
+    "tpr": 0.86,
+    "tpr_wilson": [
+      0.7381380628941486,
+      0.9304916657298358
+    ],
+    "generation_ms_per_token": 52.38224619999983,
+    "generation_ci": [
+      52.260810521052406,
+      52.497141276403056
+    ],
+    "watermark_transform_ms_per_token": 34.28294153864954,
+    "transform_ci": [
+      34.1740073168794,
+      34.38827601873243
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.583917702873508,
+    "budget_positions": 6389,
+    "nonconverged": 5992,
+    "over_requested": 305
+  },
+  {
+    "condition": "tg_0.8",
+    "kind": "textgrain",
+    "beta": 0.8,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5550402400836628,
+    "kl_ci": [
+      0.522208097087719,
+      0.5893949856379205
+    ],
+    "hits": 46,
+    "tpr": 0.92,
+    "tpr_wilson": [
+      0.8116175308165755,
+      0.9684504859114064
+    ],
+    "generation_ms_per_token": 51.93980124827931,
+    "generation_ci": [
+      51.72427624958607,
+      52.134573974261286
+    ],
+    "watermark_transform_ms_per_token": 33.894291399810754,
+    "transform_ci": [
+      33.67309947280472,
+      34.089705059433925
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.5483548300128318,
+    "budget_positions": 6363,
+    "nonconverged": 5875,
+    "over_requested": 370
+  },
+  {
+    "condition": "tg_0.8",
+    "kind": "textgrain",
+    "beta": 0.8,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5550402400836628,
+    "kl_ci": [
+      0.522208097087719,
+      0.5893949856379205
+    ],
+    "hits": 30,
+    "tpr": 0.6,
+    "tpr_wilson": [
+      0.4618143774758974,
+      0.7239161026974317
+    ],
+    "generation_ms_per_token": 51.93980124827931,
+    "generation_ci": [
+      51.72427624958607,
+      52.134573974261286
+    ],
+    "watermark_transform_ms_per_token": 33.894291399810754,
+    "transform_ci": [
+      33.67309947280472,
+      34.089705059433925
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5483548300128318,
+    "budget_positions": 6363,
+    "nonconverged": 5875,
+    "over_requested": 370
+  },
+  {
+    "condition": "tg_1",
+    "kind": "textgrain",
+    "beta": 1.0,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.6290259598857213,
+    "kl_ci": [
+      0.6037831418315383,
+      0.6550892875362394
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 53.1142354982012,
+    "generation_ci": [
+      53.02422069452186,
+      53.193644313459345
+    ],
+    "watermark_transform_ms_per_token": 34.96232310193932,
+    "transform_ci": [
+      34.880767122309635,
+      35.03549518752257
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.5683227000417941,
+    "budget_positions": 12746,
+    "nonconverged": 12746,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_1",
+    "kind": "textgrain",
+    "beta": 1.0,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.6290259598857213,
+    "kl_ci": [
+      0.6037831418315383,
+      0.6550892875362394
+    ],
+    "hits": 73,
+    "tpr": 0.73,
+    "tpr_wilson": [
+      0.6356788323205528,
+      0.8073041585042348
+    ],
+    "generation_ms_per_token": 53.1142354982012,
+    "generation_ci": [
+      53.02422069452186,
+      53.193644313459345
+    ],
+    "watermark_transform_ms_per_token": 34.96232310193932,
+    "transform_ci": [
+      34.880767122309635,
+      35.03549518752257
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.5683227000417941,
+    "budget_positions": 12746,
+    "nonconverged": 12746,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_1",
+    "kind": "textgrain",
+    "beta": 1.0,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.6983018126839116,
+    "kl_ci": [
+      0.670172869794801,
+      0.7275156268162948
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 53.16974133421809,
+    "generation_ci": [
+      53.09517129750981,
+      53.235807047976664
+    ],
+    "watermark_transform_ms_per_token": 34.998490523769306,
+    "transform_ci": [
+      34.92496246745549,
+      35.05589680587792
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5832180471356909,
+    "budget_positions": 6384,
+    "nonconverged": 6384,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_1",
+    "kind": "textgrain",
+    "beta": 1.0,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.6983018126839116,
+    "kl_ci": [
+      0.670172869794801,
+      0.7275156268162948
+    ],
+    "hits": 42,
+    "tpr": 0.84,
+    "tpr_wilson": [
+      0.7148578393696541,
+      0.9166257932196644
+    ],
+    "generation_ms_per_token": 53.16974133421809,
+    "generation_ci": [
+      53.09517129750981,
+      53.235807047976664
+    ],
+    "watermark_transform_ms_per_token": 34.998490523769306,
+    "transform_ci": [
+      34.92496246745549,
+      35.05589680587792
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.5832180471356909,
+    "budget_positions": 6384,
+    "nonconverged": 6384,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_1",
+    "kind": "textgrain",
+    "beta": 1.0,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.559750107087531,
+    "kl_ci": [
+      0.5255858697583448,
+      0.5961075367918645
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 53.058729662184305,
+    "generation_ci": [
+      52.897458324338515,
+      53.19882400352776
+    ],
+    "watermark_transform_ms_per_token": 34.92615568010933,
+    "transform_ci": [
+      34.77810458141971,
+      35.05312997017023
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.5533758443600214,
+    "budget_positions": 6362,
+    "nonconverged": 6362,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_1",
+    "kind": "textgrain",
+    "beta": 1.0,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.559750107087531,
+    "kl_ci": [
+      0.5255858697583448,
+      0.5961075367918645
+    ],
+    "hits": 31,
+    "tpr": 0.62,
+    "tpr_wilson": [
+      0.48150446930993357,
+      0.7413721068980612
+    ],
+    "generation_ms_per_token": 53.058729662184305,
+    "generation_ci": [
+      52.897458324338515,
+      53.19882400352776
+    ],
+    "watermark_transform_ms_per_token": 34.92615568010933,
+    "transform_ci": [
+      34.77810458141971,
+      35.05312997017023
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5533758443600214,
+    "budget_positions": 6362,
+    "nonconverged": 6362,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.65",
+    "kind": "textgrain",
+    "beta": 0.65,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.5855896256177986,
+    "kl_ci": [
+      0.560660033546047,
+      0.6113441054999749
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 47.2454952202213,
+    "generation_ci": [
+      47.027081901815336,
+      47.47381423437358
+    ],
+    "watermark_transform_ms_per_token": 29.192449329681267,
+    "transform_ci": [
+      28.9766038581472,
+      29.416466119323502
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.5237586538216001,
+    "budget_positions": 12765,
+    "nonconverged": 8423,
+    "over_requested": 831
+  },
+  {
+    "condition": "tg_0.65",
+    "kind": "textgrain",
+    "beta": 0.65,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.5855896256177986,
+    "kl_ci": [
+      0.560660033546047,
+      0.6113441054999749
+    ],
+    "hits": 78,
+    "tpr": 0.78,
+    "tpr_wilson": [
+      0.6892964648501447,
+      0.8499871761539444
+    ],
+    "generation_ms_per_token": 47.2454952202213,
+    "generation_ci": [
+      47.027081901815336,
+      47.47381423437358
+    ],
+    "watermark_transform_ms_per_token": 29.192449329681267,
+    "transform_ci": [
+      28.9766038581472,
+      29.416466119323502
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.5237586538216001,
+    "budget_positions": 12765,
+    "nonconverged": 8423,
+    "over_requested": 831
+  },
+  {
+    "condition": "tg_0.65",
+    "kind": "textgrain",
+    "beta": 0.65,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.6491715561078655,
+    "kl_ci": [
+      0.6213091894076017,
+      0.6772913295376323
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 47.289566754518546,
+    "generation_ci": [
+      46.92376445413299,
+      47.64739082396625
+    ],
+    "watermark_transform_ms_per_token": 29.220039107440243,
+    "transform_ci": [
+      28.85760600504068,
+      29.56573779274987
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5405730325136302,
+    "budget_positions": 6384,
+    "nonconverged": 4186,
+    "over_requested": 460
+  },
+  {
+    "condition": "tg_0.65",
+    "kind": "textgrain",
+    "beta": 0.65,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.6491715561078655,
+    "kl_ci": [
+      0.6213091894076017,
+      0.6772913295376323
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 47.289566754518546,
+    "generation_ci": [
+      46.92376445413299,
+      47.64739082396625
+    ],
+    "watermark_transform_ms_per_token": 29.220039107440243,
+    "transform_ci": [
+      28.85760600504068,
+      29.56573779274987
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.5405730325136302,
+    "budget_positions": 6384,
+    "nonconverged": 4186,
+    "over_requested": 460
+  },
+  {
+    "condition": "tg_0.65",
+    "kind": "textgrain",
+    "beta": 0.65,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5220076951277318,
+    "kl_ci": [
+      0.48787860103444286,
+      0.5588213870144493
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 47.201423685924055,
+    "generation_ci": [
+      46.917964503692474,
+      47.47428844537973
+    ],
+    "watermark_transform_ms_per_token": 29.16485955192229,
+    "transform_ci": [
+      28.887005320844764,
+      29.42680172182918
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.5069363699209702,
+    "budget_positions": 6381,
+    "nonconverged": 4237,
+    "over_requested": 371
+  },
+  {
+    "condition": "tg_0.65",
+    "kind": "textgrain",
+    "beta": 0.65,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5220076951277318,
+    "kl_ci": [
+      0.48787860103444286,
+      0.5588213870144493
+    ],
+    "hits": 31,
+    "tpr": 0.62,
+    "tpr_wilson": [
+      0.48150446930993357,
+      0.7413721068980612
+    ],
+    "generation_ms_per_token": 47.201423685924055,
+    "generation_ci": [
+      46.917964503692474,
+      47.47428844537973
+    ],
+    "watermark_transform_ms_per_token": 29.16485955192229,
+    "transform_ci": [
+      28.887005320844764,
+      29.42680172182918
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5069363699209702,
+    "budget_positions": 6381,
+    "nonconverged": 4237,
+    "over_requested": 371
+  },
+  {
+    "condition": "tg_0.7",
+    "kind": "textgrain",
+    "beta": 0.7,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.6012706144744154,
+    "kl_ci": [
+      0.5769973021431829,
+      0.6264870773830833
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 49.45939771522717,
+    "generation_ci": [
+      49.242323307351114,
+      49.67065155440099
+    ],
+    "watermark_transform_ms_per_token": 31.375348132849012,
+    "transform_ci": [
+      31.161518254544603,
+      31.581952948081096
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.5439948079682002,
+    "budget_positions": 12751,
+    "nonconverged": 9800,
+    "over_requested": 910
+  },
+  {
+    "condition": "tg_0.7",
+    "kind": "textgrain",
+    "beta": 0.7,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.6012706144744154,
+    "kl_ci": [
+      0.5769973021431829,
+      0.6264870773830833
+    ],
+    "hits": 78,
+    "tpr": 0.78,
+    "tpr_wilson": [
+      0.6892964648501447,
+      0.8499871761539444
+    ],
+    "generation_ms_per_token": 49.45939771522717,
+    "generation_ci": [
+      49.242323307351114,
+      49.67065155440099
+    ],
+    "watermark_transform_ms_per_token": 31.375348132849012,
+    "transform_ci": [
+      31.161518254544603,
+      31.581952948081096
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.5439948079682002,
+    "budget_positions": 12751,
+    "nonconverged": 9800,
+    "over_requested": 910
+  },
+  {
+    "condition": "tg_0.7",
+    "kind": "textgrain",
+    "beta": 0.7,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.6688168703992255,
+    "kl_ci": [
+      0.6427552983341662,
+      0.6960445601292744
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 49.6770286976448,
+    "generation_ci": [
+      49.378833527670395,
+      49.95748377912986
+    ],
+    "watermark_transform_ms_per_token": 31.587408788986977,
+    "transform_ci": [
+      31.298014593196683,
+      31.86307513379529
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5591906571227694,
+    "budget_positions": 6382,
+    "nonconverged": 4956,
+    "over_requested": 503
+  },
+  {
+    "condition": "tg_0.7",
+    "kind": "textgrain",
+    "beta": 0.7,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.6688168703992255,
+    "kl_ci": [
+      0.6427552983341662,
+      0.6960445601292744
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 49.6770286976448,
+    "generation_ci": [
+      49.378833527670395,
+      49.95748377912986
+    ],
+    "watermark_transform_ms_per_token": 31.587408788986977,
+    "transform_ci": [
+      31.298014593196683,
+      31.86307513379529
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.5591906571227694,
+    "budget_positions": 6382,
+    "nonconverged": 4956,
+    "over_requested": 503
+  },
+  {
+    "condition": "tg_0.7",
+    "kind": "textgrain",
+    "beta": 0.7,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5337243585496054,
+    "kl_ci": [
+      0.5015310745241337,
+      0.567440369792634
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 49.24176673280954,
+    "generation_ci": [
+      48.943702806034594,
+      49.52792487786962
+    ],
+    "watermark_transform_ms_per_token": 31.163287476711048,
+    "transform_ci": [
+      30.872528447966772,
+      31.43718879875115
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.5287679420073805,
+    "budget_positions": 6369,
+    "nonconverged": 4844,
+    "over_requested": 407
+  },
+  {
+    "condition": "tg_0.7",
+    "kind": "textgrain",
+    "beta": 0.7,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5337243585496054,
+    "kl_ci": [
+      0.5015310745241337,
+      0.567440369792634
+    ],
+    "hits": 31,
+    "tpr": 0.62,
+    "tpr_wilson": [
+      0.48150446930993357,
+      0.7413721068980612
+    ],
+    "generation_ms_per_token": 49.24176673280954,
+    "generation_ci": [
+      48.943702806034594,
+      49.52792487786962
+    ],
+    "watermark_transform_ms_per_token": 31.163287476711048,
+    "transform_ci": [
+      30.872528447966772,
+      31.43718879875115
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5287679420073805,
+    "budget_positions": 6369,
+    "nonconverged": 4844,
+    "over_requested": 407
+  },
+  {
+    "condition": "tg_0.85",
+    "kind": "textgrain",
+    "beta": 0.85,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.62427176316856,
+    "kl_ci": [
+      0.5981789063075414,
+      0.6510129581679162
+    ],
+    "hits": 96,
+    "tpr": 0.96,
+    "tpr_wilson": [
+      0.9016292856411229,
+      0.984336696008452
+    ],
+    "generation_ms_per_token": 52.91431234156562,
+    "generation_ci": [
+      52.81083926085503,
+      53.005912072018305
+    ],
+    "watermark_transform_ms_per_token": 34.752763000033156,
+    "transform_ci": [
+      34.65652281653459,
+      34.83921747701663
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.568082929454268,
+    "budget_positions": 12744,
+    "nonconverged": 12430,
+    "over_requested": 430
+  },
+  {
+    "condition": "tg_0.85",
+    "kind": "textgrain",
+    "beta": 0.85,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.62427176316856,
+    "kl_ci": [
+      0.5981789063075414,
+      0.6510129581679162
+    ],
+    "hits": 75,
+    "tpr": 0.75,
+    "tpr_wilson": [
+      0.6569553645193867,
+      0.8245478863771215
+    ],
+    "generation_ms_per_token": 52.91431234156562,
+    "generation_ci": [
+      52.81083926085503,
+      53.005912072018305
+    ],
+    "watermark_transform_ms_per_token": 34.752763000033156,
+    "transform_ci": [
+      34.65652281653459,
+      34.83921747701663
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.568082929454268,
+    "budget_positions": 12744,
+    "nonconverged": 12430,
+    "over_requested": 430
+  },
+  {
+    "condition": "tg_0.85",
+    "kind": "textgrain",
+    "beta": 0.85,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.6934193691032822,
+    "kl_ci": [
+      0.6652870695602306,
+      0.7233888823569139
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 53.05455496452396,
+    "generation_ci": [
+      52.97710695296206,
+      53.12912568890147
+    ],
+    "watermark_transform_ms_per_token": 34.88007788953155,
+    "transform_ci": [
+      34.80290117373579,
+      34.95048565414993
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5851070225248438,
+    "budget_positions": 6386,
+    "nonconverged": 6252,
+    "over_requested": 181
+  },
+  {
+    "condition": "tg_0.85",
+    "kind": "textgrain",
+    "beta": 0.85,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.6934193691032822,
+    "kl_ci": [
+      0.6652870695602306,
+      0.7233888823569139
+    ],
+    "hits": 43,
+    "tpr": 0.86,
+    "tpr_wilson": [
+      0.7381380628941486,
+      0.9304916657298358
+    ],
+    "generation_ms_per_token": 53.05455496452396,
+    "generation_ci": [
+      52.97710695296206,
+      53.12912568890147
+    ],
+    "watermark_transform_ms_per_token": 34.88007788953155,
+    "transform_ci": [
+      34.80290117373579,
+      34.95048565414993
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.5851070225248438,
+    "budget_positions": 6386,
+    "nonconverged": 6252,
+    "over_requested": 181
+  },
+  {
+    "condition": "tg_0.85",
+    "kind": "textgrain",
+    "beta": 0.85,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5551241572338379,
+    "kl_ci": [
+      0.5205054020796491,
+      0.5909471318532628
+    ],
+    "hits": 46,
+    "tpr": 0.92,
+    "tpr_wilson": [
+      0.8116175308165755,
+      0.9684504859114064
+    ],
+    "generation_ms_per_token": 52.77406971860728,
+    "generation_ci": [
+      52.5936398977849,
+      52.93617179422523
+    ],
+    "watermark_transform_ms_per_token": 34.62544811053476,
+    "transform_ci": [
+      34.451184558693626,
+      34.77804193494546
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.5509838639700437,
+    "budget_positions": 6358,
+    "nonconverged": 6178,
+    "over_requested": 249
+  },
+  {
+    "condition": "tg_0.85",
+    "kind": "textgrain",
+    "beta": 0.85,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5551241572338379,
+    "kl_ci": [
+      0.5205054020796491,
+      0.5909471318532628
+    ],
+    "hits": 32,
+    "tpr": 0.64,
+    "tpr_wilson": [
+      0.5014101687611308,
+      0.7586125034815299
+    ],
+    "generation_ms_per_token": 52.77406971860728,
+    "generation_ci": [
+      52.5936398977849,
+      52.93617179422523
+    ],
+    "watermark_transform_ms_per_token": 34.62544811053476,
+    "transform_ci": [
+      34.451184558693626,
+      34.77804193494546
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5509838639700437,
+    "budget_positions": 6358,
+    "nonconverged": 6178,
+    "over_requested": 249
+  },
+  {
+    "condition": "tg_0.9",
+    "kind": "textgrain",
+    "beta": 0.9,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.6277385623891363,
+    "kl_ci": [
+      0.6021494752668788,
+      0.6538768716082325
+    ],
+    "hits": 97,
+    "tpr": 0.97,
+    "tpr_wilson": [
+      0.9154806357094745,
+      0.9897454759759607
+    ],
+    "generation_ms_per_token": 53.186868230935715,
+    "generation_ci": [
+      53.09851744033827,
+      53.26592916816796
+    ],
+    "watermark_transform_ms_per_token": 35.00661250426333,
+    "transform_ci": [
+      34.92404462730113,
+      35.0792302378662
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.5686716939588331,
+    "budget_positions": 12746,
+    "nonconverged": 12678,
+    "over_requested": 173
+  },
+  {
+    "condition": "tg_0.9",
+    "kind": "textgrain",
+    "beta": 0.9,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.6277385623891363,
+    "kl_ci": [
+      0.6021494752668788,
+      0.6538768716082325
+    ],
+    "hits": 73,
+    "tpr": 0.73,
+    "tpr_wilson": [
+      0.6356788323205528,
+      0.8073041585042348
+    ],
+    "generation_ms_per_token": 53.186868230935715,
+    "generation_ci": [
+      53.09851744033827,
+      53.26592916816796
+    ],
+    "watermark_transform_ms_per_token": 35.00661250426333,
+    "transform_ci": [
+      34.92404462730113,
+      35.0792302378662
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.5686716939588331,
+    "budget_positions": 12746,
+    "nonconverged": 12678,
+    "over_requested": 173
+  },
+  {
+    "condition": "tg_0.9",
+    "kind": "textgrain",
+    "beta": 0.9,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.6965103329513654,
+    "kl_ci": [
+      0.6673713305777093,
+      0.7261534067895439
+    ],
+    "hits": 50,
+    "tpr": 1.0,
+    "tpr_wilson": [
+      0.928652400866645,
+      1.0
+    ],
+    "generation_ms_per_token": 53.243880127965895,
+    "generation_ci": [
+      53.164141383295714,
+      53.309618196784925
+    ],
+    "watermark_transform_ms_per_token": 35.06391421717353,
+    "transform_ci": [
+      34.98993729591547,
+      35.12580208240024
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.584532800646536,
+    "budget_positions": 6384,
+    "nonconverged": 6358,
+    "over_requested": 70
+  },
+  {
+    "condition": "tg_0.9",
+    "kind": "textgrain",
+    "beta": 0.9,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.6965103329513654,
+    "kl_ci": [
+      0.6673713305777093,
+      0.7261534067895439
+    ],
+    "hits": 42,
+    "tpr": 0.84,
+    "tpr_wilson": [
+      0.7148578393696541,
+      0.9166257932196644
+    ],
+    "generation_ms_per_token": 53.243880127965895,
+    "generation_ci": [
+      53.164141383295714,
+      53.309618196784925
+    ],
+    "watermark_transform_ms_per_token": 35.06391421717353,
+    "transform_ci": [
+      34.98993729591547,
+      35.12580208240024
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.584532800646536,
+    "budget_positions": 6384,
+    "nonconverged": 6358,
+    "over_requested": 70
+  },
+  {
+    "condition": "tg_0.9",
+    "kind": "textgrain",
+    "beta": 0.9,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.5589667918269072,
+    "kl_ci": [
+      0.5250147781406121,
+      0.5951668970204536
+    ],
+    "hits": 47,
+    "tpr": 0.94,
+    "tpr_wilson": [
+      0.8378290831116221,
+      0.9793850296510255
+    ],
+    "generation_ms_per_token": 53.129856333905536,
+    "generation_ci": [
+      52.97207624432491,
+      53.26333966037629
+    ],
+    "watermark_transform_ms_per_token": 34.94931079135313,
+    "transform_ci": [
+      34.80370048363102,
+      35.07192583945135
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.5527557390556115,
+    "budget_positions": 6362,
+    "nonconverged": 6320,
+    "over_requested": 103
+  },
+  {
+    "condition": "tg_0.9",
+    "kind": "textgrain",
+    "beta": 0.9,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.5589667918269072,
+    "kl_ci": [
+      0.5250147781406121,
+      0.5951668970204536
+    ],
+    "hits": 31,
+    "tpr": 0.62,
+    "tpr_wilson": [
+      0.48150446930993357,
+      0.7413721068980612
+    ],
+    "generation_ms_per_token": 53.129856333905536,
+    "generation_ci": [
+      52.97207624432491,
+      53.26333966037629
+    ],
+    "watermark_transform_ms_per_token": 34.94931079135313,
+    "transform_ci": [
+      34.80370048363102,
+      35.07192583945135
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.5527557390556115,
+    "budget_positions": 6362,
+    "nonconverged": 6320,
+    "over_requested": 103
+  },
+  {
+    "condition": "tg_0.3",
+    "kind": "textgrain",
+    "beta": 0.3,
+    "domain": "all",
+    "length": "0",
+    "n": 100,
+    "mean_token_kl": 0.2913026440882558,
+    "kl_ci": [
+      0.2777494968443871,
+      0.3066026417584719
+    ],
+    "hits": 91,
+    "tpr": 0.91,
+    "tpr_wilson": [
+      0.8377378714728394,
+      0.9519274599974341
+    ],
+    "generation_ms_per_token": 40.59494713750155,
+    "generation_ci": [
+      40.19041030005644,
+      41.04003756549025
+    ],
+    "watermark_transform_ms_per_token": 13.10993618872999,
+    "transform_ci": [
+      12.756384651045096,
+      13.48769552240185
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.03,
+    "mean_achieved_beta": 0.28531002613719064,
+    "budget_positions": 12771,
+    "nonconverged": 2108,
+    "over_requested": 1
+  },
+  {
+    "condition": "tg_0.3",
+    "kind": "textgrain",
+    "beta": 0.3,
+    "domain": "all",
+    "length": "64",
+    "n": 100,
+    "mean_token_kl": 0.2913026440882558,
+    "kl_ci": [
+      0.2777494968443871,
+      0.3066026417584719
+    ],
+    "hits": 59,
+    "tpr": 0.59,
+    "tpr_wilson": [
+      0.49201430053411044,
+      0.6813268697886323
+    ],
+    "generation_ms_per_token": 40.59494713750155,
+    "generation_ci": [
+      40.19041030005644,
+      41.04003756549025
+    ],
+    "watermark_transform_ms_per_token": 13.10993618872999,
+    "transform_ci": [
+      12.756384651045096,
+      13.48769552240185
+    ],
+    "generated_fpr": 0.01,
+    "reference_fpr": 0.01,
+    "mean_achieved_beta": 0.28531002613719064,
+    "budget_positions": 12771,
+    "nonconverged": 2108,
+    "over_requested": 1
+  },
+  {
+    "condition": "tg_0.3",
+    "kind": "textgrain",
+    "beta": 0.3,
+    "domain": "longform",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.3291217861447832,
+    "kl_ci": [
+      0.3111162697075251,
+      0.34931809972636835
+    ],
+    "hits": 49,
+    "tpr": 0.98,
+    "tpr_wilson": [
+      0.8950455641036255,
+      0.9964607407283537
+    ],
+    "generation_ms_per_token": 39.44280366562907,
+    "generation_ci": [
+      39.10689142254057,
+      39.79067068288032
+    ],
+    "watermark_transform_ms_per_token": 12.091353412283752,
+    "transform_ci": [
+      11.832339348348114,
+      12.36146662599947
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.28850141577335325,
+    "budget_positions": 6395,
+    "nonconverged": 843,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.3",
+    "kind": "textgrain",
+    "beta": 0.3,
+    "domain": "longform",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.3291217861447832,
+    "kl_ci": [
+      0.3111162697075251,
+      0.34931809972636835
+    ],
+    "hits": 36,
+    "tpr": 0.72,
+    "tpr_wilson": [
+      0.5833487630404384,
+      0.8252582933408854
+    ],
+    "generation_ms_per_token": 39.44280366562907,
+    "generation_ci": [
+      39.10689142254057,
+      39.79067068288032
+    ],
+    "watermark_transform_ms_per_token": 12.091353412283752,
+    "transform_ci": [
+      11.832339348348114,
+      12.36146662599947
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.0,
+    "mean_achieved_beta": 0.28850141577335325,
+    "budget_positions": 6395,
+    "nonconverged": 843,
+    "over_requested": 0
+  },
+  {
+    "condition": "tg_0.3",
+    "kind": "textgrain",
+    "beta": 0.3,
+    "domain": "finance",
+    "length": "0",
+    "n": 50,
+    "mean_token_kl": 0.2534835020317285,
+    "kl_ci": [
+      0.23896638886161498,
+      0.2684350027071153
+    ],
+    "hits": 42,
+    "tpr": 0.84,
+    "tpr_wilson": [
+      0.7148578393696541,
+      0.9166257932196644
+    ],
+    "generation_ms_per_token": 41.74709060937403,
+    "generation_ci": [
+      41.16960189599615,
+      42.35499685719935
+    ],
+    "watermark_transform_ms_per_token": 14.128518965176227,
+    "transform_ci": [
+      13.60821849876993,
+      14.659160959362111
+    ],
+    "generated_fpr": 0.02,
+    "reference_fpr": 0.04,
+    "mean_achieved_beta": 0.28210912640016744,
+    "budget_positions": 6376,
+    "nonconverged": 1265,
+    "over_requested": 1
+  },
+  {
+    "condition": "tg_0.3",
+    "kind": "textgrain",
+    "beta": 0.3,
+    "domain": "finance",
+    "length": "64",
+    "n": 50,
+    "mean_token_kl": 0.2534835020317285,
+    "kl_ci": [
+      0.23896638886161498,
+      0.2684350027071153
+    ],
+    "hits": 23,
+    "tpr": 0.46,
+    "tpr_wilson": [
+      0.32969652192224674,
+      0.5960112860084218
+    ],
+    "generation_ms_per_token": 41.74709060937403,
+    "generation_ci": [
+      41.16960189599615,
+      42.35499685719935
+    ],
+    "watermark_transform_ms_per_token": 14.128518965176227,
+    "transform_ci": [
+      13.60821849876993,
+      14.659160959362111
+    ],
+    "generated_fpr": 0.0,
+    "reference_fpr": 0.02,
+    "mean_achieved_beta": 0.28210912640016744,
+    "budget_positions": 6376,
+    "nonconverged": 1265,
+    "over_requested": 1
+  }
+]
