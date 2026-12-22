@@ -84,8 +84,9 @@ textGrain is a novel watermark framework for language-model text, introduced in 
 technical report by OpenAI in October 2026. The original report explains the method
 with couplings, mutual information and regularized optimal transport; since this
 machinery is beyond our background, we re-derive it with the tools of a first
-probability course. We implement it on Qwen3.5-9B (to our knowledge, there is no
-public implementation) and test it on a subset of WaterBench (100 prompts). We
+probability course. We implement it on Qwen3.5-9B, independently of the reference
+code that OpenAI released later, and test it on a subset of WaterBench (100
+prompts). We
 perform a hyperparameter sweep on the entropy budget $\beta$, which takes the
 watermark from invisible to strong, and observe the KL-detection dynamics: the mean
 token KL goes from 0.01 to 0.65 nats and the detection rate from 10\% to 97\%. We
@@ -174,12 +175,13 @@ whose columns average to $P_t$. Dividing this table by $m$ gives a joint distrib
 $\pi(w,j)$ of the token and the keyed value with two fixed marginals, $P_t$ for the
 token and the uniform distribution for $j$; such a joint distribution is called a
 \emph{coupling}. If each pair is assigned a reward $R(w,j)$, the evidence that the
-detector collects when it observes $w$ under keyed value $j$, then the most
-detectable unbiased watermark is the coupling with the largest expected reward
-$\sum_{w,j}\pi(w,j)R(w,j)$. This is an optimal transport (OT) problem~\cite{peyre},
+detector collects when it observes $w$ under keyed value $j$, then a natural way to
+make an unbiased watermark detectable is to choose the coupling with the largest
+expected reward $\sum_{w,j}\pi(w,j)R(w,j)$. This is an optimal transport (OT) problem~\cite{peyre},
 in which the mass of $P_t$ is moved onto $m$ columns so that it lands where the
-reward is high. Without further constraints the optimal table is almost deterministic
-in every column, as in Gumbel-max. textGrain therefore adds two ingredients: it
+reward is high. Without further constraints the optimal table removes as much
+randomness as its marginals allow, and with many columns it approaches a
+deterministic choice, as in Gumbel-max. textGrain therefore adds two ingredients: it
 transports blocks of tokens, which keeps the problem small, and it limits how much
 randomness the table may remove.
 
@@ -262,9 +264,9 @@ column.}
 the key and the context window split $\mathcal V$ at random into $B$ blocks
 $B_1,\dots,B_B$ of equal size, where $g(w)$ denotes the block of token $w$ and block
 $i$ has probability $\rho_i=P(B_i)=\sum_{w\in B_i}P(w)$. The watermark only decides
-between blocks and keeps the proportions of the model inside each block, so that once
-block $i$ is chosen the token is drawn from $P(w\mid B_i)=P(w)/\rho_i$. For
-Qwen3.5-9B, a table with 248{,}320 rows thus shrinks to 16.
+between blocks and keeps the model's proportions inside each block, so that once
+block $i$ is chosen the token is drawn from $P(w\mid B_i)=P(w)/\rho_i$; for
+Qwen3.5-9B, 248{,}320 rows thus shrink to 16.
 
 \lead{A column} is a vector with one entry per block (Figure~\ref{fig:method}a). The
 block probabilities form the \emph{native column} $\rho$, and the key and the context
@@ -348,7 +350,7 @@ The report obtains \eqref{eq:budget} as a mutual information between the token a
 the column~\cite{textgrain,cover}, which the lines above avoid.
 
 The solution of \eqref{eq:ot} is a second softmax. With multipliers
-$\lambda\ge0$ for the budget and $a_i$ for \eqref{eq:star}, setting the derivative of
+$\lambda>0$ for the budget and $a_i$ for \eqref{eq:star}, setting the derivative of
 the Lagrangian to zero and normalizing each column gives
 \begin{equation}
   Q_{ij}=\softmax_i\!\Big(\ln\rho_i+\frac{R_{ij}-a_i}{\lambda}\Big),
@@ -362,16 +364,17 @@ changes: the boost is graded rather than $0$ or $\delta$, and the offsets $a_i$ 
 set such that the columns still average to $\rho$, which removes the bias. As
 $\lambda\to\infty$ every column returns to $\rho$, and as $\lambda\to0$ every column
 concentrates on its best blocks, as Gumbel-max does with tokens. The multiplier
-$\lambda$ is solved for at every position, as the value at which \eqref{eq:budget} holds with equality
-unless the budget is slack.
+$\lambda$ is solved for at every position, as the value at which \eqref{eq:budget}
+holds with equality; if the budget is slack, the table is the linear-program optimum
+without a budget.
 
 The detector requires the key and the text, but neither the model nor $\beta$. For
 each position $t$, it rebuilds the blocks, the uniforms $U_{ij}$ and the selected
 column $j_t$ from the key and the context window, finds the block $i_t$ that contains
 the observed token, and reads $X_t=U_{i_tj_t}\in[0,1]$, its reward percentile. Under $H_0$ the token does not depend on
 the table, so that $X_t\sim\mathrm{Uniform}(0,1)$ and $-\ln(1-X_t)$ is exponential
-with mean~1, because $\Pr[-\ln(1-X_t)>y]=\Pr[X_t>1-e^{-y}]=e^{-y}$. As distinct
-context windows use independent table entries, under $H_0$
+with mean~1, because $\Pr[-\ln(1-X_t)>y]=\Pr[X_t>1-e^{-y}]=e^{-y}$. Treating the
+keyed entries of distinct context windows as independent, under $H_0$
 \begin{equation}
   S_n=\sum_{t=1}^{n}-\ln(1-X_t)\;\sim\;\mathrm{Gamma}(n,1),
   \qquad \mathbb E[S_n]=n,\quad \sigma(S_n)=\sqrt n .
@@ -387,8 +390,9 @@ the terms independent.
 \section{Implementation}
 \label{sec:impl}
 
-We implement the generator and the detector in Python, using NumPy and SciPy for the
-watermark and PyTorch for the model. At each generation step, a forward pass with the
+We implement the generator and the detector in Python with NumPy, SciPy and PyTorch.
+Our code predates OpenAI's reference implementation~\cite{textgraincode}, which we
+have not compared against. At each generation step, a forward pass with the
 key-value cache returns the logits of the last position, a vector of length
 $|\mathcal V|=248{,}320$ computed with bfloat16 (BF16) weights. We cast them to
 32-bit floats, divide by $T$, mask the 260 special and unused token ids
@@ -438,8 +442,8 @@ still exceeds the budget, and accept it only if its reward is within $10^{-5}$ o
 $D$, which bounds the distance to the optimum; when the linear program without a
 budget already meets it, we use its optimum directly. With this solver no
 position in any run exceeds its budget and the largest gap is $7.6\times10^{-6}$,
-while both solvers give nearly the same curve (Table~\ref{tab:sweep}). At $m=16$ the
-watermark adds 5 to 13~ms per token, on top of 25~ms without it.
+while both solvers give nearly the same curve (Table~\ref{tab:sweep}). At $m=16$ a
+token takes 23 to 32~ms, of which the watermark step takes 5 to 13~ms.
 
 Detection operates on text: we decode the generated tokens, tokenize the resulting
 string again, and score it without the prompt, so that the first $L$ tokens only
@@ -467,21 +471,20 @@ entropy of $P_t$ averages 0.96~nats on these prompts. The \emph{detection rate} 
 the share of the 100 responses that are flagged, and all intervals are 95\% Wilson
 intervals.
 
-We first sweep the entropy budget over 13 values from $\beta=0.01$ to $1$
-(Figure~\ref{fig:tradeoff}, left). The budget alone moves the watermark across the
+We first sweep the entropy budget over 15 values from $\beta=0.01$ to $1$
+(Table~\ref{tab:sweep}; Figure~\ref{fig:tradeoff}, left, shows 13). The budget alone moves the watermark across the
 whole range, with the KL going from 0.009
 to 0.655 and the detection rate from 10\% to 97\%. Up to $\beta\approx0.6$ the KL
 stays close to $\beta$ times the mean entropy (0.098, 0.199 and 0.389 at
-$\beta=0.1$, $0.2$ and $0.4$), as the budget is almost fully used. Beyond that, the
+$\beta=0.1$, $0.2$ and $0.4$), as the budget is nearly exhausted. Beyond that, the
 KL saturates: at $\beta=0.8$ the table without a budget already fits the budget at
-85\% of the positions, and $\beta=1$ reproduces that table. Detection
-saturates earlier, around 97\% from $\beta=0.4$.
+85\% of positions, and $\beta=1$ reproduces that table. Detection saturates
+earlier, near 97\% from $\beta=0.4$.
 
-We then compare textGrain with the three earlier watermarks. KGW follows the MarkLLM
-implementation~\cite{markllm} (half the vocabulary green,
-one token of context), MCMark follows the authors' code with 16 channels, and
-Gumbel-max uses the same context window as textGrain, each scored by its own
-detector. The $\delta$ of KGW is tuned on 320 development
+We then compare textGrain with the three earlier watermarks. KGW follows
+MarkLLM~\cite{markllm} (half the vocabulary green, one token of context), MCMark the
+authors' code with 16 channels, and Gumbel-max uses the context window of textGrain,
+each with its own detector. The $\delta$ of KGW is tuned on 320 development
 prefixes to match the KL of textGrain at $\beta=0.05$, $0.1$ and $0.2$. KGW is slightly ahead (35, 75 and 96\% against 32, 71 and 89\%), at a slightly
 higher KL and with a biased distribution, although the intervals overlap. MCMark lies
 on the textGrain curve (97\% at KL~0.384, against 97\% at 0.389 for $\beta=0.4$). Gumbel-max detects all 100 responses, but at KL~0.945 and with no
@@ -490,14 +493,16 @@ sampling entropy left, whereas textGrain reaches 97\% with 41\% of that KL.
 We next vary the number of columns at $\beta=0.2$, from $m=16$ to 128
 (Figure~\ref{fig:tradeoff}, right).
 Detection stays between 86\% and 93\%, and $m=128$ gives the best point of the sweep,
-with 93\% at KL~0.185 against 89\% at 0.199 for $m=16$. Since the intervals overlap,
-we conclude only that more columns do not hurt and may help, at the cost of time: the
-watermark step grows from 13 to 54~ms per token.
+with 93\% at KL~0.185 against 89\% at 0.199 for $m=16$. However, the intervals overlap, and under the
+theoretical rule the four settings detect 89, 87, 90 and 88 responses
+(Table~\ref{tab:rules}), so the gain at $m=128$ reflects its lower calibrated
+threshold. More columns thus do not hurt, but cost time: the watermark step grows
+from 13 to 54~ms per token.
 
 \begin{table}[t]
 \caption{Reward ablation: only the reward changes. The Gumbel reward detects 7 to 17
 more responses for $\beta\le0.4$ (bold: $p<0.05$); both saturate from $\beta=0.6$.
-$p$: exact two-sided McNemar test on paired detections.}
+$p$: exact two-sided McNemar test, uncorrected.}
 \label{tab:reward}
 \centering
 \small
@@ -519,7 +524,7 @@ reward by the standardized uniform reward $\sqrt{12}\,(U_{ij}-\tfrac12)$. Since 
 detector reads $U_{ij}$ itself, its statistic and its null distribution remain
 unchanged. Table~\ref{tab:reward} shows that the Gumbel reward wins at small budgets:
 for $\beta\le0.4$ it detects 7 to 17 more responses at almost the same KL
-($p\le0.04$), while from $\beta=0.6$ onward both rewards saturate near 97\%.
+(uncorrected $p\le0.04$), while from $\beta=0.6$ onward both rewards saturate near 97\%.
 
 We believe the reason is that the detector adds $-\ln(1-U)$ per token and that, for
 $U$ close to 1, $-\ln(-\ln U)\approx-\ln(1-U)$: the Gumbel reward is then almost the

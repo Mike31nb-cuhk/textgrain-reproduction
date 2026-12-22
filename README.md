@@ -5,7 +5,9 @@ Course project for ESTR2018 Probability for Engineers (CUHK), by Feifan Yang and
 textGrain is a watermark for language-model text described in an OpenAI technical
 report (October 2026). This repository holds our own implementation of its generator
 and detector, the experiments we ran on Qwen3.5-9B, and the project report.
-It is not affiliated with OpenAI.
+It is not affiliated with OpenAI. OpenAI released a
+[reference implementation](https://github.com/openai/textgrain) in December 2026;
+our code was written before it and has not been compared against it.
 
 **Report:** [`report/ESTR2018_Report_YangFeifan_LiQiwan.pdf`](report/ESTR2018_Report_YangFeifan_LiQiwan.pdf)
 
