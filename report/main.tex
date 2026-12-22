@@ -79,14 +79,17 @@
 
 \maketitle
 
+% The report itself is reference [1]; the footnote of the abstract uses an asterisk.
+\nocite{textgrain}
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
 \begin{abstract}
 textGrain is a novel watermark framework for language-model text, introduced in a
 technical report by OpenAI in October 2026. The original report explains the method
 with couplings, mutual information and regularized optimal transport; since this
 machinery is beyond our background, we re-derive it with the tools of a first
-probability course. We implement it on Qwen3.5-9B, independently of the reference
-code that OpenAI released later, and test it on a subset of WaterBench (100
-prompts). We
+probability course. We implement it on Qwen3.5-9B (to our knowledge, there is no
+public implementation\footnote{As of our project in November 2026; OpenAI's reference
+implementation~\cite{textgraincode} followed in December and was not used.}) and test it on a subset of WaterBench (100 prompts). We
 perform a hyperparameter sweep on the entropy budget $\beta$, which takes the
 watermark from invisible to strong, and observe the KL-detection dynamics: the mean
 token KL goes from 0.01 to 0.65 nats and the detection rate from 10\% to 97\%. We
@@ -95,6 +98,7 @@ reaches 97\% detection at less than half the KL of Gumbel-max. Finally, we perfo
 ablation on the reward distribution and find that replacing the Gumbel reward with a
 uniform one costs up to 17 points of detection at small budgets.
 \end{abstract}
+\setcounter{footnote}{0}\renewcommand{\thefootnote}{\arabic{footnote}}
 
 \section{Introduction}
 
@@ -390,9 +394,8 @@ the terms independent.
 \section{Implementation}
 \label{sec:impl}
 
-We implement the generator and the detector in Python with NumPy, SciPy and PyTorch.
-Our code predates OpenAI's reference implementation~\cite{textgraincode}, which we
-have not compared against. At each generation step, a forward pass with the
+We implement the generator and the detector in Python, using NumPy and SciPy for the
+watermark and PyTorch for the model. At each generation step, a forward pass with the
 key-value cache returns the logits of the last position, a vector of length
 $|\mathcal V|=248{,}320$ computed with bfloat16 (BF16) weights. We cast them to
 32-bit floats, divide by $T$, mask the 260 special and unused token ids
@@ -493,11 +496,9 @@ sampling entropy left, whereas textGrain reaches 97\% with 41\% of that KL.
 We next vary the number of columns at $\beta=0.2$, from $m=16$ to 128
 (Figure~\ref{fig:tradeoff}, right).
 Detection stays between 86\% and 93\%, and $m=128$ gives the best point of the sweep,
-with 93\% at KL~0.185 against 89\% at 0.199 for $m=16$. However, the intervals overlap, and under the
-theoretical rule the four settings detect 89, 87, 90 and 88 responses
-(Table~\ref{tab:rules}), so the gain at $m=128$ reflects its lower calibrated
-threshold. More columns thus do not hurt, but cost time: the watermark step grows
-from 13 to 54~ms per token.
+with 93\% at KL~0.185 against 89\% at 0.199 for $m=16$. Since the intervals overlap,
+we conclude only that more columns do not hurt and may help, at the cost of time: the
+watermark step grows from 13 to 54~ms per token.
 
 \begin{table}[t]
 \caption{Reward ablation: only the reward changes. The Gumbel reward detects 7 to 17
@@ -591,7 +592,8 @@ $\beta$ & KL & Cal. & KL & Cal. & $p<0.01$ & Used (\%) & Cal. & $p<0.01$ \\
 calibrated cut on $-\ln p$, whereas the theoretical cut is $-\ln 0.01=4.61$. FPR is
 the false-positive rate in \% on the 100 unwatermarked test responses; for the
 calibrated rule, the number after the slash is the rate on the 100 reference
-answers.}
+answers. Under the theoretical rule the four settings detect 89, 87, 90 and 88
+responses, so the gain at $m=128$ reflects its lower threshold.}
 \label{tab:rules}
 \centering
 \small
