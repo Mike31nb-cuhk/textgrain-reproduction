@@ -95,6 +95,12 @@ cd report && tectonic -X compile main.tex
 - Prompts and reference answers come from [WaterBench](https://github.com/THU-KEG/WaterBench) (MIT).
 - The MCMark transform follows [the authors' code](https://github.com/RayRuiboChen/MCMark).
 
+## License
+
+Our code and report are released under the MIT License (see `LICENSE`).
+`experiments_qwen/vendor/kgw.py` keeps its Apache-2.0 license, and
+`report/neurips_2026.sty` is the NeurIPS 2026 style file.
+
 ## AI assistance
 
 We used LLMs and coding agents to help write the experiment code and to refine the report.
