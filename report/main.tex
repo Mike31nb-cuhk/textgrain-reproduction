@@ -21,9 +21,9 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc}
 
-% Footer of the first page: this is a course report, not a preprint.
+% First page: no separate template notice; the course line is a footnote (see after the abstract).
 \makeatletter
-\renewcommand{\@noticestring}{ESTR2018 Probability for Engineers, The Chinese University of Hong Kong. Project report, December 2026.}
+\renewcommand{\@notice}{}
 % \input inside a tabular must be the primitive, or \bottomrule fails after it.
 \newcommand{\tabinput}[1]{\@@input #1 }
 \makeatother
@@ -88,8 +88,9 @@ technical report by OpenAI in October 2026. The original report explains the met
 with couplings, mutual information and regularized optimal transport; since this
 machinery is beyond our background, we re-derive it with the tools of a first
 probability course. We implement it on Qwen3.5-9B (to our knowledge, there is no
-public implementation\footnote{As of our project in November 2026; OpenAI's reference
-implementation~\cite{textgraincode} followed in December and was not used.}) and test it on a subset of WaterBench (100 prompts). We
+public implementation\footnote{As of November 2026, when we did this project; OpenAI
+released its reference implementation~\cite{textgraincode} in December 2026.})
+and test it on a subset of WaterBench (100 prompts). We
 perform a hyperparameter sweep on the entropy budget $\beta$, which takes the
 watermark from invisible to strong, and observe the KL-detection dynamics: the mean
 token KL goes from 0.01 to 0.65 nats and the detection rate from 10\% to 97\%. We
@@ -98,6 +99,8 @@ reaches 97\% detection at less than half the KL of Gumbel-max. Finally, we perfo
 ablation on the reward distribution and find that replacing the Gumbel reward with a
 uniform one costs up to 17 points of detection at small budgets.
 \end{abstract}
+{\let\thefootnote\relax\footnotetext{ESTR2018 Probability for Engineers, The Chinese
+University of Hong Kong. Project report, December 2026.}}
 \setcounter{footnote}{0}\renewcommand{\thefootnote}{\arabic{footnote}}
 
 \section{Introduction}
