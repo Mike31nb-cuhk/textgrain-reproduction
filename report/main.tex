@@ -21,7 +21,7 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc}
 
-% First page: no separate template notice; the course line is a footnote (see after the abstract).
+% First page: no template notice at the bottom.
 \makeatletter
 \renewcommand{\@notice}{}
 % \input inside a tabular must be the primitive, or \bottomrule fails after it.
@@ -99,8 +99,6 @@ reaches 97\% detection at less than half the KL of Gumbel-max. Finally, we perfo
 ablation on the reward distribution and find that replacing the Gumbel reward with a
 uniform one costs up to 17 points of detection at small budgets.
 \end{abstract}
-{\let\thefootnote\relax\footnotetext{ESTR2018 Probability for Engineers, The Chinese
-University of Hong Kong. Project report, December 2026.}}
 \setcounter{footnote}{0}\renewcommand{\thefootnote}{\arabic{footnote}}
 
 \section{Introduction}
